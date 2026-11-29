@@ -412,6 +412,10 @@
    "first_seen": "2026-11-16",
    "fp": "varbergagatan 180|2|7895"
   },
+  "obo:AN-23146": {
+   "first_seen": "2026-11-29",
+   "fp": "björkrisvägen 29k|2|7082"
+  },
   "obo:AN-23211": {
    "first_seen": "2026-11-19",
    "fp": "varbergagatan 137|2|7746"
@@ -1256,6 +1260,10 @@
    "first_seen": "2026-11-21",
    "fp": "strofgatan 19c|2|6150"
   },
+  "obo:AN-24888": {
+   "first_seen": "2026-11-29",
+   "fp": "poesigatan 4h|1|6165"
+  },
   "obo:AN-24893": {
    "first_seen": "2026-11-19",
    "fp": "strofgatan 19b|2|6398"
@@ -1367,6 +1375,10 @@
   "obo:AN-24959": {
    "first_seen": "2026-11-23",
    "fp": "örnsköldsgatan 53|3|7594"
+  },
+  "obo:AN-24964": {
+   "first_seen": "2026-11-29",
+   "fp": "lyrikgatan 5c|4|10829"
   },
   "obo:AN-24965": {
    "first_seen": "2026-11-24",
