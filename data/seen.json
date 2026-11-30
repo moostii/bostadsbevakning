@@ -420,6 +420,10 @@
    "first_seen": "2026-11-19",
    "fp": "varbergagatan 137|2|7746"
   },
+  "obo:AN-23267": {
+   "first_seen": "2026-11-30",
+   "fp": "krönikegatan 21a|3|10295"
+  },
   "obo:AN-23268": {
    "first_seen": "2026-11-12",
    "fp": "visgatan 17|2|8947"
@@ -532,6 +536,10 @@
    "first_seen": "2026-11-27",
    "fp": "lyrikgatan 17a|3|10346"
   },
+  "obo:AN-23860": {
+   "first_seen": "2026-11-30",
+   "fp": "lyrikgatan 3a|2|8513"
+  },
   "obo:AN-23913": {
    "first_seen": "2026-11-20",
    "fp": "versgatan 10c|2|7498"
@@ -552,6 +560,10 @@
    "first_seen": "2026-11-17",
    "fp": "lertagsgatan 56|3|11220"
   },
+  "obo:AN-24056": {
+   "first_seen": "2026-11-30",
+   "fp": "tengvallsgatan 44|3|7954"
+  },
   "obo:AN-24057": {
    "first_seen": "2026-11-12",
    "fp": "hjalmar bergmans väg 34|3|6862"
@@ -563,6 +575,10 @@
   "obo:AN-24067": {
    "first_seen": "2026-11-17",
    "fp": "torgvägen 4a|3|10813"
+  },
+  "obo:AN-24135": {
+   "first_seen": "2026-11-30",
+   "fp": "versgatan 10c|2|7488"
   },
   "obo:AN-24156": {
    "first_seen": "2026-11-17",
@@ -1560,6 +1576,10 @@
    "first_seen": "2026-11-26",
    "fp": "östra vintergatan 48|3|9492"
   },
+  "obo:AN-25103": {
+   "first_seen": "2026-11-30",
+   "fp": "granrisvägen 30p|2|6812"
+  },
   "obo:AN-25106": {
    "first_seen": "2026-11-28",
    "fp": "lertagsgatan 43|3|9164"
@@ -1579,6 +1599,58 @@
   "obo:AN-25118": {
    "first_seen": "2026-11-27",
    "fp": "varbergagatan 106|2|8907"
+  },
+  "obo:AN-25143": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 190|3|9513"
+  },
+  "obo:AN-25146": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 192|4|10864"
+  },
+  "obo:AN-25157": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 138|2|9618"
+  },
+  "obo:AN-25164": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 135|2|7642"
+  },
+  "obo:AN-25165": {
+   "first_seen": "2026-11-30",
+   "fp": "hindergårdsgatan 12b|2|10653"
+  },
+  "obo:AN-25166": {
+   "first_seen": "2026-11-30",
+   "fp": "hindergårdsgatan 12c|3|12410"
+  },
+  "obo:AN-25167": {
+   "first_seen": "2026-11-30",
+   "fp": "honolulugatan 4|1|8684"
+  },
+  "obo:AN-25168": {
+   "first_seen": "2026-11-30",
+   "fp": "honolulugatan 6|4|14142"
+  },
+  "obo:AN-25169": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 140|2|8706"
+  },
+  "obo:AN-25171": {
+   "first_seen": "2026-11-30",
+   "fp": "varbergagatan 117|1|6477"
+  },
+  "obo:AN-25172": {
+   "first_seen": "2026-11-30",
+   "fp": "södermalmsallén 10a|2|9435"
+  },
+  "obo:AN-25192": {
+   "first_seen": "2026-11-30",
+   "fp": "lars wivallius väg 49|3|7090"
+  },
+  "obo:AN-25197": {
+   "first_seen": "2026-11-30",
+   "fp": "visgatan 12c|2|8191"
   }
  },
  "version": 1,
