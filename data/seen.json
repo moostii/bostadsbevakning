@@ -4,6 +4,10 @@
   "obo"
  ],
  "seen": {
+  "boio:asplunds-fastigheter-momentum:4tdMhGpRF4rTmPYbtvprMPJ6": {
+   "first_seen": "2026-12-01",
+   "fp": "storgatan 45|3|11731"
+  },
   "boio:asplunds-fastigheter-momentum:7D7k7cG8PcPpM4CxffqgXyFJ": {
    "first_seen": "2026-11-19",
    "fp": "storgatan 41|2|8107"
@@ -36,9 +40,21 @@
    "first_seen": "2026-11-26",
    "fp": "järnvägsgatan 17|4|13322"
   },
+  "boio:asplunds-fastigheter-momentum:b6ggJGw8kdtQDCHBqVhCVytP": {
+   "first_seen": "2026-12-01",
+   "fp": "björkbacken 3|2|9516"
+  },
   "boio:asplunds-fastigheter-momentum:dfh9GMwxvpCbkDrW8TyCVVHT": {
    "first_seen": "2026-11-25",
    "fp": "universitetsgatan 7|3|10151"
+  },
+  "boio:asplunds-fastigheter-momentum:fbwhR96q6dVygrGxpkGyGXxk": {
+   "first_seen": "2026-12-01",
+   "fp": "sahlefeldtgatan 3|2|9578"
+  },
+  "boio:asplunds-fastigheter-momentum:hkmWFrYcCPF9pt7CqHkMw6vW": {
+   "first_seen": "2026-12-01",
+   "fp": "björkbacken 6|1|7614"
   },
   "boio:asplunds-fastigheter-momentum:jrmQP8KGTdgQhkCwJWYhq9vK": {
    "first_seen": "2026-11-18",
@@ -60,9 +76,17 @@
    "first_seen": "2026-11-20",
    "fp": "karlsdalsallén 58c|1|6417"
   },
+  "boio:botrygg-momentum:99gGTkHhcCBgxCCQpxvhTckR": {
+   "first_seen": "2026-12-01",
+   "fp": "karlsdalsallén 58a|1|5265"
+  },
   "boio:botrygg-momentum:MGdvHjHT789xJbGYrVPYqWWJ": {
    "first_seen": "2026-11-12",
    "fp": "karlsdalsallén 58c|1|7370"
+  },
+  "boio:botrygg-momentum:RHX6gTd9Pd6HMgQYYMTYPRmr": {
+   "first_seen": "2026-12-01",
+   "fp": "karlsdalsallén 21|2|8832"
   },
   "boio:botrygg-momentum:jpFctqbvYmbRdyQJttHfCQcJ": {
    "first_seen": "2026-11-13",
@@ -75,6 +99,10 @@
   "boio:botrygg-momentum:td7rVpbXVmVXpB7yrgdjwTjP": {
    "first_seen": "2026-11-12",
    "fp": "karlsdalsallén 58a|1|5142"
+  },
+  "boio:botrygg-momentum:wfqhVBrPyDyhfmGvk76rQxTH": {
+   "first_seen": "2026-12-01",
+   "fp": "karlsdalsallén 58b|1|5093"
   },
   "boio:finfast-momentum:4HwMwgtmMBkGtPwxWdRWGMcX": {
    "first_seen": "2026-11-20",
@@ -107,6 +135,10 @@
   "boio:finfast-momentum:cpr4q9cGq4BDkKTQyTCykK46": {
    "first_seen": "2026-11-28",
    "fp": "landbotorpsallén 27d|1|7898"
+  },
+  "boio:finfast-momentum:j6fWj6xVV68qF8tyh8j4MpmQ": {
+   "first_seen": "2026-12-01",
+   "fp": "landbotorpsallén 9b|5|16792"
   },
   "boio:finfast-momentum:r4wdbcFBxQkmhYQPb4VcFGWf": {
    "first_seen": "2026-11-19",
@@ -179,6 +211,10 @@
   "boio:lansgarden-vitec:1003-0115": {
    "first_seen": "2026-11-12",
    "fp": "slussgatan 4|1|5714"
+  },
+  "boio:lundbergs-orebro:61375fc1-e9d2-f111-a05a-7c1e52fb160e": {
+   "first_seen": "2026-12-01",
+   "fp": "markgatan 23c|2|8900"
   },
   "boio:lundbergs-orebro:6b790a76-efe3-f111-84e8-70a8a57aa9e2": {
    "first_seen": "2026-11-20",
@@ -575,6 +611,10 @@
   "obo:AN-24067": {
    "first_seen": "2026-11-17",
    "fp": "torgvägen 4a|3|10813"
+  },
+  "obo:AN-24083": {
+   "first_seen": "2026-12-01",
+   "fp": "hjalmar bergmans väg 76|3|7256"
   },
   "obo:AN-24135": {
    "first_seen": "2026-11-30",
@@ -1648,9 +1688,17 @@
    "first_seen": "2026-11-30",
    "fp": "lars wivallius väg 49|3|7090"
   },
+  "obo:AN-25196": {
+   "first_seen": "2026-12-01",
+   "fp": "visgatan 13b|3|11221"
+  },
   "obo:AN-25197": {
    "first_seen": "2026-11-30",
    "fp": "visgatan 12c|2|8191"
+  },
+  "obo:AN-25220": {
+   "first_seen": "2026-12-01",
+   "fp": "visgatan 18c|3|10019"
   }
  },
  "version": 1,
