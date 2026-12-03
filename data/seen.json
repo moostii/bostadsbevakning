@@ -28,6 +28,10 @@
    "first_seen": "2026-11-13",
    "fp": "norrbackavägen 4|2|7994"
   },
+  "boio:asplunds-fastigheter-momentum:GC9b4fTRbpRhdkGkGGqxyyMg": {
+   "first_seen": "2026-12-03",
+   "fp": "universitetsgatan 11a|4|14944"
+  },
   "boio:asplunds-fastigheter-momentum:MvDpVKgqbxQj4hF9y8GxhHJx": {
    "first_seen": "2026-11-15",
    "fp": "köpmangatan 9|3|13225"
@@ -372,6 +376,10 @@
    "first_seen": "2026-11-14",
    "fp": "tallrisvägen 17l|2|9825"
   },
+  "boio:victoria-park-vitec:7021-024-31402": {
+   "first_seen": "2026-12-03",
+   "fp": "tallrisvägen 8p|2|9719"
+  },
   "obo:AN-20469": {
    "first_seen": "2026-11-17",
    "fp": "tengvallsgatan 28|3|10888"
@@ -599,6 +607,10 @@
   "obo:AN-23860": {
    "first_seen": "2026-11-30",
    "fp": "lyrikgatan 3a|2|8513"
+  },
+  "obo:AN-23861": {
+   "first_seen": "2026-12-03",
+   "fp": "lyrikgatan 12b|2|8692"
   },
   "obo:AN-23913": {
    "first_seen": "2026-11-20",
@@ -1759,6 +1771,90 @@
   "obo:AN-25267": {
    "first_seen": "2026-12-02",
    "fp": "versgatan 28c|2|7220"
+  },
+  "obo:AN-25279": {
+   "first_seen": "2026-12-03",
+   "fp": "tornfalkgatan 69|2|6630"
+  },
+  "obo:AN-25283": {
+   "first_seen": "2026-12-03",
+   "fp": "stånggatan 10c|3|10367"
+  },
+  "obo:AN-25284": {
+   "first_seen": "2026-12-03",
+   "fp": "varbergagatan 129|3|10101"
+  },
+  "obo:AN-25285": {
+   "first_seen": "2026-12-03",
+   "fp": "tunnbindargränd 11|3|10596"
+  },
+  "obo:AN-25286": {
+   "first_seen": "2026-12-03",
+   "fp": "varberga torg 5|3|12769"
+  },
+  "obo:AN-25299": {
+   "first_seen": "2026-12-03",
+   "fp": "krönikegatan 20a|2|7289"
+  },
+  "obo:AN-25300": {
+   "first_seen": "2026-12-03",
+   "fp": "västra vintergatan 202|2|6786"
+  },
+  "obo:AN-25301": {
+   "first_seen": "2026-12-03",
+   "fp": "granrisvägen 10c|3|8345"
+  },
+  "obo:AN-25303": {
+   "first_seen": "2026-12-03",
+   "fp": "honolulugatan 8|2|9359"
+  },
+  "obo:AN-25313": {
+   "first_seen": "2026-12-03",
+   "fp": "varbergagatan 197|3|6887"
+  },
+  "obo:AN-25314": {
+   "first_seen": "2026-12-03",
+   "fp": "varbergagatan 197|2|4791"
+  },
+  "obo:AN-25315": {
+   "first_seen": "2026-12-03",
+   "fp": "poesigatan 14c|2|6148"
+  },
+  "obo:AN-25325": {
+   "first_seen": "2026-12-03",
+   "fp": "tengvallsgatan 2|2|8847"
+  },
+  "obo:AN-25327": {
+   "first_seen": "2026-12-03",
+   "fp": "norrgatan 17b|2|6742"
+  },
+  "obo:AN-25328": {
+   "first_seen": "2026-12-03",
+   "fp": "tengvallsgatan 80|2|6740"
+  },
+  "obo:AN-25330": {
+   "first_seen": "2026-12-03",
+   "fp": "örnsköldsgatan 149|3|12626"
+  },
+  "obo:AN-25334": {
+   "first_seen": "2026-12-03",
+   "fp": "örnsköldsgatan 37|2|6062"
+  },
+  "obo:AN-25345": {
+   "first_seen": "2026-12-03",
+   "fp": "varbergagatan 113|3|9752"
+  },
+  "obo:AN-25349": {
+   "first_seen": "2026-12-03",
+   "fp": "spannlandsgatan 29d|4|12660"
+  },
+  "obo:AN-25357": {
+   "first_seen": "2026-12-03",
+   "fp": "hertig karls allé 50b|2|8019"
+  },
+  "obo:AN-25358": {
+   "first_seen": "2026-12-03",
+   "fp": "metallvägen 12|2|6394"
   }
  },
  "version": 1,
