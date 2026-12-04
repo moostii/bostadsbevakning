@@ -780,6 +780,10 @@
    "first_seen": "2026-11-12",
    "fp": "varbergagatan 177|2|8086"
   },
+  "obo:AN-24477": {
+   "first_seen": "2026-12-04",
+   "fp": "varbergagatan 186|3|10285"
+  },
   "obo:AN-24481": {
    "first_seen": "2026-11-22",
    "fp": "varbergagatan 188|1|5978"
@@ -1424,6 +1428,10 @@
    "first_seen": "2026-11-19",
    "fp": "balladgatan 17a|2|6560"
   },
+  "obo:AN-24899": {
+   "first_seen": "2026-12-04",
+   "fp": "versgatan 28b|2|7335"
+  },
   "obo:AN-24900": {
    "first_seen": "2026-11-19",
    "fp": "ekängsgatan 27|2|8868"
@@ -1975,6 +1983,46 @@
   "obo:AN-25423": {
    "first_seen": "2026-12-04",
    "fp": "spannlandsgatan 44b|4|12737"
+  },
+  "obo:AN-25424": {
+   "first_seen": "2026-12-04",
+   "fp": "prosagatan 4d|2|6182"
+  },
+  "obo:AN-25425": {
+   "first_seen": "2026-12-04",
+   "fp": "versgatan 8a|2|8296"
+  },
+  "obo:AN-25426": {
+   "first_seen": "2026-12-04",
+   "fp": "strofgatan 5c|5|11917"
+  },
+  "obo:AN-25427": {
+   "first_seen": "2026-12-04",
+   "fp": "västra vintergatan 210|2|7329"
+  },
+  "obo:AN-25428": {
+   "first_seen": "2026-12-04",
+   "fp": "västra vintergatan 192|2|7643"
+  },
+  "obo:AN-25431": {
+   "first_seen": "2026-12-04",
+   "fp": "lertagsgatan 61|1|5997"
+  },
+  "obo:AN-25432": {
+   "first_seen": "2026-12-04",
+   "fp": "älvtomtagatan 53|2|7713"
+  },
+  "obo:AN-25434": {
+   "first_seen": "2026-12-04",
+   "fp": "lertagsgatan 59|3|9172"
+  },
+  "obo:AN-25435": {
+   "first_seen": "2026-12-04",
+   "fp": "fogdegatan 4|2|8628"
+  },
+  "obo:AN-25440": {
+   "first_seen": "2026-12-04",
+   "fp": "granrisvägen 5k|2|6820"
   }
  },
  "version": 1,
