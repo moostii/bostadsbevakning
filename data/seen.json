@@ -720,6 +720,14 @@
    "first_seen": "2026-12-04",
    "fp": "hjalmar bergmans väg 52|3|11405"
   },
+  "obo:AN-24167": {
+   "first_seen": "2026-12-06",
+   "fp": "hjalmar bergmans väg 52|2|8211"
+  },
+  "obo:AN-24169": {
+   "first_seen": "2026-12-06",
+   "fp": "krönikegatan 5c|4|10753"
+  },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
    "fp": "peppargatan 16|2|9332"
@@ -1971,6 +1979,10 @@
   "obo:AN-25395": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 134|3|9671"
+  },
+  "obo:AN-25397": {
+   "first_seen": "2026-12-06",
+   "fp": "varbergagatan 185|2|7895"
   },
   "obo:AN-25401": {
    "first_seen": "2026-12-04",
