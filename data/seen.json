@@ -432,6 +432,10 @@
    "first_seen": "2026-11-20",
    "fp": "höglundagatan 40|3|10918"
   },
+  "obo:AN-21821": {
+   "first_seen": "2026-12-08",
+   "fp": "höglundagatan 40|2|9287"
+  },
   "obo:AN-21822": {
    "first_seen": "2026-11-12",
    "fp": "höglundagatan 40|2|9012"
@@ -1184,6 +1188,10 @@
    "first_seen": "2026-11-16",
    "fp": "varbergagatan 86|2|8363"
   },
+  "obo:AN-24775": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 35|2|8699"
+  },
   "obo:AN-24776": {
    "first_seen": "2026-11-16",
    "fp": "drottninggatan 39|1|7047"
@@ -1500,6 +1508,10 @@
    "first_seen": "2026-11-21",
    "fp": "tengvallsgatan 22|3|10541"
   },
+  "obo:AN-24920": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 26|2|9584"
+  },
   "obo:AN-24921": {
    "first_seen": "2026-11-21",
    "fp": "varbergagatan 187|1|5978"
@@ -1764,6 +1776,10 @@
    "first_seen": "2026-11-27",
    "fp": "varbergagatan 106|2|8907"
   },
+  "obo:AN-25126": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 26|3|11220"
+  },
   "obo:AN-25143": {
    "first_seen": "2026-11-30",
    "fp": "varbergagatan 190|3|9513"
@@ -1775,6 +1791,14 @@
   "obo:AN-25146": {
    "first_seen": "2026-11-30",
    "fp": "varbergagatan 192|4|10864"
+  },
+  "obo:AN-25148": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 191|3|9513"
+  },
+  "obo:AN-25149": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 191|3|9320"
   },
   "obo:AN-25157": {
    "first_seen": "2026-11-30",
@@ -1892,6 +1916,10 @@
    "first_seen": "2026-12-03",
    "fp": "honolulugatan 8|2|9359"
   },
+  "obo:AN-25304": {
+   "first_seen": "2026-12-08",
+   "fp": "visgatan 17|3|10707"
+  },
   "obo:AN-25313": {
    "first_seen": "2026-12-03",
    "fp": "varbergagatan 197|3|6887"
@@ -1928,6 +1956,14 @@
    "first_seen": "2026-12-03",
    "fp": "varbergagatan 113|3|9752"
   },
+  "obo:AN-25347": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 26|3|10863"
+  },
+  "obo:AN-25348": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 18|3|10505"
+  },
   "obo:AN-25349": {
    "first_seen": "2026-12-03",
    "fp": "spannlandsgatan 29d|4|12660"
@@ -1935,6 +1971,14 @@
   "obo:AN-25350": {
    "first_seen": "2026-12-04",
    "fp": "tengvallsgatan 18|3|10541"
+  },
+  "obo:AN-25352": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 22|3|10863"
+  },
+  "obo:AN-25355": {
+   "first_seen": "2026-12-08",
+   "fp": "poesigatan 2j|2|8503"
   },
   "obo:AN-25357": {
    "first_seen": "2026-12-03",
@@ -1991,6 +2035,18 @@
   "obo:AN-25401": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 63|3|10049"
+  },
+  "obo:AN-25402": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 26|2|9054"
+  },
+  "obo:AN-25404": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 34|2|9027"
+  },
+  "obo:AN-25407": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 128|2|8577"
   },
   "obo:AN-25418": {
    "first_seen": "2026-12-04",
@@ -2052,6 +2108,10 @@
    "first_seen": "2026-12-04",
    "fp": "granrisvägen 5k|2|6820"
   },
+  "obo:AN-25442": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 16|3|11061"
+  },
   "obo:AN-25443": {
    "first_seen": "2026-12-07",
    "fp": "majorsgatan 4|3|8338"
@@ -2059,6 +2119,54 @@
   "obo:AN-25447": {
    "first_seen": "2026-12-07",
    "fp": "stortorget 19a|3|13222"
+  },
+  "obo:AN-25448": {
+   "first_seen": "2026-12-08",
+   "fp": "trädgårdsgränd 1b|3|13981"
+  },
+  "obo:AN-25454": {
+   "first_seen": "2026-12-08",
+   "fp": "lars wivallius väg 51|4|9690"
+  },
+  "obo:AN-25456": {
+   "first_seen": "2026-12-08",
+   "fp": "midgårdsvägen 11|2|8165"
+  },
+  "obo:AN-25458": {
+   "first_seen": "2026-12-08",
+   "fp": "ruddammsvägen 3a|3|7608"
+  },
+  "obo:AN-25459": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 238|3|7104"
+  },
+  "obo:AN-25465": {
+   "first_seen": "2026-12-08",
+   "fp": "gäddestavägen 4b|4|14992"
+  },
+  "obo:AN-25466": {
+   "first_seen": "2026-12-08",
+   "fp": "örnsköldsgatan 131|3|7420"
+  },
+  "obo:AN-25467": {
+   "first_seen": "2026-12-08",
+   "fp": "örnsköldsgatan 89|2|6717"
+  },
+  "obo:AN-25468": {
+   "first_seen": "2026-12-08",
+   "fp": "änggatan 20a|2|8222"
+  },
+  "obo:AN-25469": {
+   "first_seen": "2026-12-08",
+   "fp": "lertagsgatan 56|2|10915"
+  },
+  "obo:AN-25470": {
+   "first_seen": "2026-12-08",
+   "fp": "tengvallsgatan 10|3|11228"
+  },
+  "obo:AN-25472": {
+   "first_seen": "2026-12-08",
+   "fp": "varbergagatan 187|1|6107"
   }
  },
  "version": 1,
