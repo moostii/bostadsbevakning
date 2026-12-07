@@ -796,6 +796,10 @@
    "first_seen": "2026-11-12",
    "fp": "varbergagatan 177|2|8086"
   },
+  "obo:AN-24475": {
+   "first_seen": "2026-12-07",
+   "fp": "varbergagatan 178|2|8086"
+  },
   "obo:AN-24477": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 186|3|10285"
@@ -2051,6 +2055,10 @@
   "obo:AN-25443": {
    "first_seen": "2026-12-07",
    "fp": "majorsgatan 4|3|8338"
+  },
+  "obo:AN-25447": {
+   "first_seen": "2026-12-07",
+   "fp": "stortorget 19a|3|13222"
   }
  },
  "version": 1,
