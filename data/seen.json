@@ -16,6 +16,10 @@
    "first_seen": "2026-11-13",
    "fp": "universitetsgatan 11b|4|14751"
   },
+  "boio:asplunds-fastigheter-momentum:8jj8hCQCJDRfH8bcrW77FJxJ": {
+   "first_seen": "2026-12-08",
+   "fp": "björkbacken 1|1|6910"
+  },
   "boio:asplunds-fastigheter-momentum:BYGV7x9Yk6tjRgFW9BjtwkyG": {
    "first_seen": "2026-11-17",
    "fp": "björkbacken 1|2|8580"
@@ -75,6 +79,10 @@
   "boio:asplunds-fastigheter-momentum:mJmPDrCkVcvgYKqrKTv6XBqv": {
    "first_seen": "2026-11-25",
    "fp": "köpmangatan 13a|3|11627"
+  },
+  "boio:asplunds-fastigheter-momentum:pXDxyF6y9GkcGt4pQwyR6RWf": {
+   "first_seen": "2026-12-08",
+   "fp": "alnängsgatan 21|2|7312"
   },
   "boio:asplunds-fastigheter-momentum:tyG8xqbYPMwf8J7cKkGKXq9T": {
    "first_seen": "2026-11-27",
@@ -156,9 +164,17 @@
    "first_seen": "2026-12-01",
    "fp": "landbotorpsallén 9b|5|16792"
   },
+  "boio:finfast-momentum:pppmqQxfYrTyqgTGMhvDtk74": {
+   "first_seen": "2026-12-08",
+   "fp": "pålsbodagatan 23|3|13432"
+  },
   "boio:finfast-momentum:qMhCRQm97mtRhQqhcXCw6qJj": {
    "first_seen": "2026-12-05",
    "fp": "lars wivallius väg 89|4|7693"
+  },
+  "boio:finfast-momentum:qRb7YgpPJw8YBPq4vd7t4cCD": {
+   "first_seen": "2026-12-08",
+   "fp": "pålsbodagatan 29|3|11665"
   },
   "boio:finfast-momentum:r4wdbcFBxQkmhYQPb4VcFGWf": {
    "first_seen": "2026-11-19",
@@ -380,6 +396,10 @@
    "first_seen": "2026-11-17",
    "fp": "västra bangatan 23|4|9469"
   },
+  "boio:victoria-park-vitec:7019-009-66198": {
+   "first_seen": "2026-12-08",
+   "fp": "björkrisvägen 6l|4|13439"
+  },
   "boio:victoria-park-vitec:7019-012-14199": {
    "first_seen": "2026-11-12",
    "fp": "björkrisvägen 14h|2|9863"
@@ -399,6 +419,14 @@
   "boio:victoria-park-vitec:7021-024-31402": {
    "first_seen": "2026-12-03",
    "fp": "tallrisvägen 8p|2|9719"
+  },
+  "boio:victoria-park-vitec:7021-025-70302": {
+   "first_seen": "2026-12-08",
+   "fp": "tallrisvägen 12p|2|6976"
+  },
+  "boio:victoria-park-vitec:7021-026-10802": {
+   "first_seen": "2026-12-08",
+   "fp": "tallrisvägen 14h|2|9909"
   },
   "obo:AN-20469": {
    "first_seen": "2026-11-17",
@@ -479,6 +507,10 @@
   "obo:AN-22184": {
    "first_seen": "2026-11-17",
    "fp": "höglundagatan 50|3|10751"
+  },
+  "obo:AN-22186": {
+   "first_seen": "2026-12-08",
+   "fp": "höglundagatan 54|2|9656"
   },
   "obo:AN-22402": {
    "first_seen": "2026-11-17",
