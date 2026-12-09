@@ -236,6 +236,10 @@
    "first_seen": "2026-11-19",
    "fp": "segelgatan 1|2|7271"
   },
+  "boio:k2a-senior-momentum:YhfkpCF8b4HwYj48Jbf9frct": {
+   "first_seen": "2026-12-09",
+   "fp": "gyrogatan 5|1|5836"
+  },
   "boio:k2a-senior-momentum:YkCPW9xftV7HcMfJdPDqQg6t": {
    "first_seen": "2026-12-02",
    "fp": "karlsdalsallén 29|1|5394"
@@ -256,6 +260,10 @@
    "first_seen": "2026-11-19",
    "fp": "gyrogatan 5|3|12478"
   },
+  "boio:k2a-senior-momentum:t7RwC77TKXkb77wtYw7fh9cg": {
+   "first_seen": "2026-12-09",
+   "fp": "gyrogatan 5|1|5792"
+  },
   "boio:k2a-senior-momentum:tHY6TChHQtMYTrbTKkwrPjC4": {
    "first_seen": "2026-12-02",
    "fp": "klaffgatan 4|2|7626"
@@ -271,6 +279,10 @@
   "boio:k2a-senior-momentum:yTBFTmJphM9wBCk4jcyW9QDx": {
    "first_seen": "2026-11-13",
    "fp": "karlsdalsallén 27|2|8097"
+  },
+  "boio:lansgarden-vitec:1003-0112": {
+   "first_seen": "2026-12-09",
+   "fp": "slussgatan 4|2|6286"
   },
   "boio:lansgarden-vitec:1003-0115": {
    "first_seen": "2026-11-12",
@@ -411,6 +423,10 @@
   "boio:victoria-park-vitec:7020-028-99250": {
    "first_seen": "2026-11-14",
    "fp": "varbergagatan 155|2|9119"
+  },
+  "boio:victoria-park-vitec:7021-013-10601": {
+   "first_seen": "2026-12-09",
+   "fp": "tallrisvägen 1f|3|7700"
   },
   "boio:victoria-park-vitec:7021-020-70602": {
    "first_seen": "2026-11-14",
