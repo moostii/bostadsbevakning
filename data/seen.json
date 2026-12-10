@@ -336,6 +336,10 @@
    "first_seen": "2026-11-26",
    "fp": "hjortstorpsvägen 25|2|9687"
   },
+  "boio:ragnfast-momentum:phfmGPWvxYgpfW9YQVVVCPgB": {
+   "first_seen": "2026-12-10",
+   "fp": "karlsgatan 4b|3|5034"
+  },
   "boio:ragnfast-momentum:tbQdJdwcrCdqRXwp9jXh89rT": {
    "first_seen": "2026-11-25",
    "fp": "slottsgatan 12|1|6287"
@@ -399,6 +403,10 @@
   "boio:soderberg-fastigheter-momentum:r6CwdjbVPRgkDVymkJf8QH4R": {
    "first_seen": "2026-11-26",
    "fp": "faktorigatan 11|3|9172"
+  },
+  "boio:soderberg-fastigheter-momentum:vKhrvtQtfThqgX4HwqX7myGQ": {
+   "first_seen": "2026-12-10",
+   "fp": "alnängsgatan 6c|1|6543"
   },
   "boio:soderberg-fastigheter-momentum:vgVJXKxx7xKxFBJXthcHw7MQ": {
    "first_seen": "2026-11-24",
@@ -1624,6 +1632,10 @@
    "first_seen": "2026-11-25",
    "fp": "lyrikgatan 12c|2|8722"
   },
+  "obo:AN-24951": {
+   "first_seen": "2026-12-10",
+   "fp": "lyrikgatan 9a|2|8900"
+  },
   "obo:AN-24956": {
    "first_seen": "2026-11-23",
    "fp": "lyrikgatan 11c|5|14624"
@@ -2443,6 +2455,14 @@
   "obo:AN-25555": {
    "first_seen": "2026-12-09",
    "fp": "ekängsgatan 17|5|14201"
+  },
+  "obo:AN-25556": {
+   "first_seen": "2026-12-10",
+   "fp": "pålsbodagatan 13|2|11253"
+  },
+  "obo:AN-25559": {
+   "first_seen": "2026-12-10",
+   "fp": "skäpplandsgatan 7|2|6990"
   }
  },
  "version": 1,
