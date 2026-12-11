@@ -236,6 +236,10 @@
    "first_seen": "2026-11-19",
    "fp": "segelgatan 1|2|7271"
   },
+  "boio:k2a-senior-momentum:XDRB9xvCMJyx9FHhQ87pr6qb": {
+   "first_seen": "2026-12-11",
+   "fp": "gyrogatan 5|1|6002"
+  },
   "boio:k2a-senior-momentum:YhfkpCF8b4HwYj48Jbf9frct": {
    "first_seen": "2026-12-09",
    "fp": "gyrogatan 5|1|5836"
@@ -287,6 +291,10 @@
   "boio:lansgarden-vitec:1003-0115": {
    "first_seen": "2026-11-12",
    "fp": "slussgatan 4|1|5714"
+  },
+  "boio:lansgarden-vitec:1003-0320": {
+   "first_seen": "2026-12-11",
+   "fp": "wadköpingsvägen 33|1|4034"
   },
   "boio:lundbergs-orebro:61375fc1-e9d2-f111-a05a-7c1e52fb160e": {
    "first_seen": "2026-12-01",
@@ -2128,6 +2136,10 @@
    "first_seen": "2026-12-04",
    "fp": "tallrisvägen 41l|2|6679"
   },
+  "obo:AN-25375": {
+   "first_seen": "2026-12-11",
+   "fp": "varbergagatan 48|3|8958"
+  },
   "obo:AN-25385": {
    "first_seen": "2026-12-04",
    "fp": "majorsgatan 2|3|8338"
@@ -2559,6 +2571,86 @@
   "obo:AN-25598": {
    "first_seen": "2026-12-11",
    "fp": "lertagsgatan 61|2|8086"
+  },
+  "obo:AN-25603": {
+   "first_seen": "2026-12-11",
+   "fp": "varbergagatan 177|2|8260"
+  },
+  "obo:AN-25605": {
+   "first_seen": "2026-12-11",
+   "fp": "strofgatan 7b|5|13336"
+  },
+  "obo:AN-25613": {
+   "first_seen": "2026-12-11",
+   "fp": "örnsköldsgatan 17|3|6913"
+  },
+  "obo:AN-25614": {
+   "first_seen": "2026-12-11",
+   "fp": "hjortstorpsvägen 4|2|6545"
+  },
+  "obo:AN-25615": {
+   "first_seen": "2026-12-11",
+   "fp": "lertagsgatan 33|3|8757"
+  },
+  "obo:AN-25616": {
+   "first_seen": "2026-12-11",
+   "fp": "varbergagatan 118|6|14748"
+  },
+  "obo:AN-25617": {
+   "first_seen": "2026-12-11",
+   "fp": "drakenbergsgatan 26|5|11737"
+  },
+  "obo:AN-25618": {
+   "first_seen": "2026-12-11",
+   "fp": "hemmansvägen 50|2|6246"
+  },
+  "obo:AN-25619": {
+   "first_seen": "2026-12-11",
+   "fp": "kabingatan 9|4|12809"
+  },
+  "obo:AN-25620": {
+   "first_seen": "2026-12-11",
+   "fp": "adolf mörners plan 5|2|10717"
+  },
+  "obo:AN-25621": {
+   "first_seen": "2026-12-11",
+   "fp": "peppargatan 20|2|10055"
+  },
+  "obo:AN-25622": {
+   "first_seen": "2026-12-11",
+   "fp": "restalundsvägen 41|2|8500"
+  },
+  "obo:AN-25623": {
+   "first_seen": "2026-12-11",
+   "fp": "restalundsvägen 36|2|11008"
+  },
+  "obo:AN-25624": {
+   "first_seen": "2026-12-11",
+   "fp": "stallgatan 8|3|10734"
+  },
+  "obo:AN-25625": {
+   "first_seen": "2026-12-11",
+   "fp": "drakenbergsgatan 18|2|7129"
+  },
+  "obo:AN-25626": {
+   "first_seen": "2026-12-11",
+   "fp": "restalundsvägen 47|1|6283"
+  },
+  "obo:AN-25627": {
+   "first_seen": "2026-12-11",
+   "fp": "restalundsvägen 42|2|10568"
+  },
+  "obo:AN-25628": {
+   "first_seen": "2026-12-11",
+   "fp": "drakenbergsgatan 73|3|8221"
+  },
+  "obo:AN-25629": {
+   "first_seen": "2026-12-11",
+   "fp": "drakenbergsgatan 11|3|8207"
+  },
+  "obo:AN-25630": {
+   "first_seen": "2026-12-11",
+   "fp": "drakenbergsgatan 6|3|9127"
   }
  },
  "version": 1,
