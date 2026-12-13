@@ -1696,6 +1696,10 @@
    "first_seen": "2026-12-10",
    "fp": "lyrikgatan 9a|2|8900"
   },
+  "obo:AN-24952": {
+   "first_seen": "2026-12-13",
+   "fp": "lyrikgatan 11b|2|8915"
+  },
   "obo:AN-24956": {
    "first_seen": "2026-11-23",
    "fp": "lyrikgatan 11c|5|14624"
@@ -2068,6 +2072,10 @@
    "first_seen": "2026-12-13",
    "fp": "visgatan 17|2|9255"
   },
+  "obo:AN-25307": {
+   "first_seen": "2026-12-13",
+   "fp": "visgatan 2b|2|8379"
+  },
   "obo:AN-25313": {
    "first_seen": "2026-12-03",
    "fp": "varbergagatan 197|3|6887"
@@ -2107,6 +2115,10 @@
   "obo:AN-25338": {
    "first_seen": "2026-12-13",
    "fp": "balladgatan 22a|2|6657"
+  },
+  "obo:AN-25339": {
+   "first_seen": "2026-12-13",
+   "fp": "poesigatan 13a|2|6372"
   },
   "obo:AN-25342": {
    "first_seen": "2026-12-08",
@@ -2191,6 +2203,10 @@
   "obo:AN-25375": {
    "first_seen": "2026-12-11",
    "fp": "varbergagatan 48|3|8958"
+  },
+  "obo:AN-25376": {
+   "first_seen": "2026-12-13",
+   "fp": "varbergagatan 9|3|8772"
   },
   "obo:AN-25385": {
    "first_seen": "2026-12-04",
