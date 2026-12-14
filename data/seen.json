@@ -920,6 +920,10 @@
    "first_seen": "2026-12-07",
    "fp": "varbergagatan 178|2|8086"
   },
+  "obo:AN-24476": {
+   "first_seen": "2026-12-15",
+   "fp": "varbergagatan 181|2|8260"
+  },
   "obo:AN-24477": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 186|3|10285"
@@ -2739,6 +2743,58 @@
   "obo:AN-25630": {
    "first_seen": "2026-12-11",
    "fp": "drakenbergsgatan 6|3|9127"
+  },
+  "obo:AN-25631": {
+   "first_seen": "2026-12-15",
+   "fp": "gäddestavägen 4b|3|12956"
+  },
+  "obo:AN-25632": {
+   "first_seen": "2026-12-15",
+   "fp": "varbergagatan 128|3|10067"
+  },
+  "obo:AN-25633": {
+   "first_seen": "2026-12-15",
+   "fp": "örnsköldsgatan 149|3|14614"
+  },
+  "obo:AN-25635": {
+   "first_seen": "2026-12-15",
+   "fp": "varbergagatan 22|4|13406"
+  },
+  "obo:AN-25637": {
+   "first_seen": "2026-12-15",
+   "fp": "fatbursgatan 15|4|13308"
+  },
+  "obo:AN-25638": {
+   "first_seen": "2026-12-15",
+   "fp": "norrgatan 22|2|6428"
+  },
+  "obo:AN-25641": {
+   "first_seen": "2026-12-15",
+   "fp": "wallinvägen 3l|3|7812"
+  },
+  "obo:AN-25642": {
+   "first_seen": "2026-12-15",
+   "fp": "tornfalkgatan 156|1|5213"
+  },
+  "obo:AN-25645": {
+   "first_seen": "2026-12-15",
+   "fp": "varbergagatan 42|3|9793"
+  },
+  "obo:AN-25655": {
+   "first_seen": "2026-12-15",
+   "fp": "höglundagatan 44|2|9645"
+  },
+  "obo:AN-25658": {
+   "first_seen": "2026-12-15",
+   "fp": "skäpplandsgatan 13|2|7547"
+  },
+  "obo:AN-25661": {
+   "first_seen": "2026-12-15",
+   "fp": "varbergagatan 189|2|8787"
+  },
+  "obo:AN-25662": {
+   "first_seen": "2026-12-15",
+   "fp": "tengvallsgatan 48|3|8336"
   }
  },
  "version": 1,
