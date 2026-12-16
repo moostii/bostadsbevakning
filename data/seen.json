@@ -328,6 +328,10 @@
    "first_seen": "2026-11-20",
    "fp": "peppargatan 11|2|9417"
   },
+  "boio:lundbergs-orebro:d36028ef-82f8-f111-a2d0-70a8a57dca2a": {
+   "first_seen": "2026-12-16",
+   "fp": "markgatan 23c|2|9460"
+  },
   "boio:lundbergs-orebro:ee3ee639-e6dc-f111-84e8-7c1e523671af": {
    "first_seen": "2026-11-12",
    "fp": "angelgatan 2|2|8084"
@@ -383,6 +387,10 @@
   "boio:sbs-student:basilikavagen-12-lgh-1204-2": {
    "first_seen": "2026-11-24",
    "fp": "basilikavägen 12|1|6338"
+  },
+  "boio:sbs-student:basilikavagen-12-lgh-1207": {
+   "first_seen": "2026-12-16",
+   "fp": "basilikavägen 12|1|6532"
   },
   "boio:soderberg-fastigheter-momentum:GF6MCdFTXDpCQjWTwq7cpFDr": {
    "first_seen": "2026-11-17",
@@ -488,6 +496,10 @@
    "first_seen": "2026-11-12",
    "fp": "björkrisvägen 14h|2|9863"
   },
+  "boio:victoria-park-vitec:7020-028-77340": {
+   "first_seen": "2026-12-16",
+   "fp": "varbergagatan 153|2|9039"
+  },
   "boio:victoria-park-vitec:7020-028-88347": {
    "first_seen": "2026-11-17",
    "fp": "varbergagatan 154|3|10347"
@@ -495,6 +507,10 @@
   "boio:victoria-park-vitec:7020-028-99250": {
    "first_seen": "2026-11-14",
    "fp": "varbergagatan 155|2|9119"
+  },
+  "boio:victoria-park-vitec:7020-029-13391": {
+   "first_seen": "2026-12-16",
+   "fp": "varbergagatan 159|2|7588"
   },
   "boio:victoria-park-vitec:7021-013-10601": {
    "first_seen": "2026-12-09",
@@ -1723,6 +1739,10 @@
   "obo:AN-24952": {
    "first_seen": "2026-12-13",
    "fp": "lyrikgatan 11b|2|8915"
+  },
+  "obo:AN-24953": {
+   "first_seen": "2026-12-16",
+   "fp": "lyrikgatan 4a|2|9264"
   },
   "obo:AN-24956": {
    "first_seen": "2026-11-23",
