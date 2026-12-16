@@ -884,6 +884,10 @@
    "first_seen": "2026-12-13",
    "fp": "krönikegatan 6b|2|8916"
   },
+  "obo:AN-24172": {
+   "first_seen": "2026-12-16",
+   "fp": "krönikegatan 9a|4|11977"
+  },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
    "fp": "peppargatan 16|2|9332"
@@ -2076,6 +2080,10 @@
    "first_seen": "2026-12-13",
    "fp": "varbergagatan 115|3|10171"
   },
+  "obo:AN-25243": {
+   "first_seen": "2026-12-16",
+   "fp": "varbergagatan 64|3|9581"
+  },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 131|3|9565"
@@ -2899,6 +2907,62 @@
   "obo:AN-25710": {
    "first_seen": "2026-12-15",
    "fp": "varbergagatan 132|2|7602"
+  },
+  "obo:AN-25714": {
+   "first_seen": "2026-12-16",
+   "fp": "örnsköldsgatan 149|3|14609"
+  },
+  "obo:AN-25716": {
+   "first_seen": "2026-12-16",
+   "fp": "örnsköldsgatan 151|3|12676"
+  },
+  "obo:AN-25728": {
+   "first_seen": "2026-12-16",
+   "fp": "västra vintergatan 148|2|7668"
+  },
+  "obo:AN-25736": {
+   "first_seen": "2026-12-16",
+   "fp": "versgatan 26b|2|7436"
+  },
+  "obo:AN-25737": {
+   "first_seen": "2026-12-16",
+   "fp": "björkrisvägen 29j|2|7103"
+  },
+  "obo:AN-25739": {
+   "first_seen": "2026-12-16",
+   "fp": "björkrisvägen 23d|2|6843"
+  },
+  "obo:AN-25740": {
+   "first_seen": "2026-12-16",
+   "fp": "aspnäsgatan 9|1|7077"
+  },
+  "obo:AN-25743": {
+   "first_seen": "2026-12-16",
+   "fp": "norrbygatan 14|2|7976"
+  },
+  "obo:AN-25748": {
+   "first_seen": "2026-12-16",
+   "fp": "honolulugatan 6|3|12179"
+  },
+  "obo:AN-25749": {
+   "first_seen": "2026-12-16",
+   "fp": "stortorget 19b|4|18322"
+  },
+  "obo:AN-25750": {
+   "first_seen": "2026-12-16",
+   "fp": "hovstavägen 25|3|10238"
+  },
+  "obo:AN-25754": {
+   "first_seen": "2026-12-16",
+   "fp": "trädgårdsgränd 1b|3|14144"
+  },
+  "obo:AN-25755": {
+   "first_seen": "2026-12-16",
+   "fp": "lertagsgatan 43|3|9444"
+  },
+  "obo:AN-25759": {
+   "first_seen": "2026-12-16",
+   "fp": "tornfalkgatan 120|3|8832"
   }
  },
  "version": 1,
