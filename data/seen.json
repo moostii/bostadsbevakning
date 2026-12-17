@@ -2995,6 +2995,26 @@
   "obo:AN-25759": {
    "first_seen": "2026-12-16",
    "fp": "tornfalkgatan 120|3|8832"
+  },
+  "obo:AN-25778": {
+   "first_seen": "2026-12-17",
+   "fp": "granrisvägen 10j|3|8529"
+  },
+  "obo:AN-25813": {
+   "first_seen": "2026-12-17",
+   "fp": "hindergårdsgatan 12b|2|10882"
+  },
+  "obo:AN-25814": {
+   "first_seen": "2026-12-17",
+   "fp": "hindergårdsgatan 12c|3|12677"
+  },
+  "obo:AN-25815": {
+   "first_seen": "2026-12-17",
+   "fp": "poesigatan 2d|5|12557"
+  },
+  "obo:AN-25839": {
+   "first_seen": "2026-12-17",
+   "fp": "restalundsvägen 26|3|14280"
   }
  },
  "version": 1,
