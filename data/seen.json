@@ -2224,6 +2224,10 @@
    "first_seen": "2026-12-15",
    "fp": "versgatan 24d|2|7841"
   },
+  "obo:AN-25341": {
+   "first_seen": "2026-12-17",
+   "fp": "vivallaringen 2s|2|7043"
+  },
   "obo:AN-25342": {
    "first_seen": "2026-12-08",
    "fp": "tengvallsgatan 24|3|11419"
@@ -2251,6 +2255,10 @@
   "obo:AN-25350": {
    "first_seen": "2026-12-04",
    "fp": "tengvallsgatan 18|3|10541"
+  },
+  "obo:AN-25351": {
+   "first_seen": "2026-12-17",
+   "fp": "hjalmar bergmans väg 34|3|7071"
   },
   "obo:AN-25352": {
    "first_seen": "2026-12-08",
@@ -3015,6 +3023,26 @@
   "obo:AN-25839": {
    "first_seen": "2026-12-17",
    "fp": "restalundsvägen 26|3|14280"
+  },
+  "obo:AN-25851": {
+   "first_seen": "2026-12-17",
+   "fp": "ringvägsplan 12|2|5882"
+  },
+  "obo:AN-25852": {
+   "first_seen": "2026-12-17",
+   "fp": "varbergagatan 109|6|16430"
+  },
+  "obo:AN-25859": {
+   "first_seen": "2026-12-17",
+   "fp": "hertig karls allé 93|1|3717"
+  },
+  "obo:AN-25860": {
+   "first_seen": "2026-12-17",
+   "fp": "honolulugatan 8|2|9702"
+  },
+  "obo:AN-25861": {
+   "first_seen": "2026-12-17",
+   "fp": "västra vintergatan 202|2|6993"
   }
  },
  "version": 1,
