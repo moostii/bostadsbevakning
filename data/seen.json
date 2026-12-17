@@ -136,9 +136,17 @@
    "first_seen": "2026-11-12",
    "fp": "lars wivallius väg 129|3|6170"
   },
+  "boio:finfast-momentum:8cyYyjjG88VhRrK4dXVMFGKy": {
+   "first_seen": "2026-12-17",
+   "fp": "landbotorpsallén 40a|2|7153"
+  },
   "boio:finfast-momentum:96MCm4mWCV4bdchJbHBQvg7m": {
    "first_seen": "2026-11-12",
    "fp": "lars wivallius väg 95|2|5888"
+  },
+  "boio:finfast-momentum:JFcHPfXxtwTwftXyWXcbhmTP": {
+   "first_seen": "2026-12-17",
+   "fp": "lars wivallius väg 85|4|7012"
   },
   "boio:finfast-momentum:TVVDt7Df97gYjR6w6rfW6VXp": {
    "first_seen": "2026-12-02",
@@ -215,6 +223,10 @@
   "boio:k-fastigheter:2142-1025": {
    "first_seen": "2026-12-12",
    "fp": "fållgränd 5|4|18150"
+  },
+  "boio:k-fastigheter:2142-1029": {
+   "first_seen": "2026-12-17",
+   "fp": "fållgränd 3|2|11900"
   },
   "boio:k2a-senior-momentum:7FVJ4Tc4gwGQ4RGxbjjYGcv8": {
    "first_seen": "2026-11-17",
@@ -392,6 +404,14 @@
    "first_seen": "2026-12-16",
    "fp": "basilikavägen 12|1|6532"
   },
+  "boio:soderberg-fastigheter-momentum:DJTfXKhHxMy9pjRGbpPgYcfJ": {
+   "first_seen": "2026-12-17",
+   "fp": "tornfalkgatan 153|1|6395"
+  },
+  "boio:soderberg-fastigheter-momentum:F9qKVXyWPVXKfhVXXtBtFWWt": {
+   "first_seen": "2026-12-17",
+   "fp": "tornfalkgatan 161|4|9101"
+  },
   "boio:soderberg-fastigheter-momentum:GF6MCdFTXDpCQjWTwq7cpFDr": {
    "first_seen": "2026-11-17",
    "fp": "engelbrektsgatan 27a|3|11650"
@@ -411,6 +431,14 @@
   "boio:soderberg-fastigheter-momentum:WhX6WWvDGXWPjM69frDqkR79": {
    "first_seen": "2026-12-15",
    "fp": "rostagatan 5|3|10712"
+  },
+  "boio:soderberg-fastigheter-momentum:Ww9Xtm9kC4vtTWrWyvmDMxR9": {
+   "first_seen": "2026-12-17",
+   "fp": "tornfalkgatan 141|3|8802"
+  },
+  "boio:soderberg-fastigheter-momentum:XY4TJtPdTFdjWVk8GYhqHFvm": {
+   "first_seen": "2026-12-17",
+   "fp": "södra allén 29a|2|8728"
   },
   "boio:soderberg-fastigheter-momentum:XgjBpKYjBgymWTk7dJ9hY4xg": {
    "first_seen": "2026-11-14",
