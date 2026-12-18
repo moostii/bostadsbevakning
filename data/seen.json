@@ -3091,6 +3091,22 @@
   "obo:AN-25891": {
    "first_seen": "2026-12-18",
    "fp": "västra vintergatan 19|2|7596"
+  },
+  "obo:AN-25898": {
+   "first_seen": "2026-12-18",
+   "fp": "varbergagatan 183|2|6665"
+  },
+  "obo:AN-25899": {
+   "first_seen": "2026-12-18",
+   "fp": "drakenbergsgatan 33|2|7016"
+  },
+  "obo:AN-25901": {
+   "first_seen": "2026-12-18",
+   "fp": "varbergagatan 121|2|8561"
+  },
+  "obo:AN-25902": {
+   "first_seen": "2026-12-18",
+   "fp": "höglundagatan 40|3|11251"
   }
  },
  "version": 1,
