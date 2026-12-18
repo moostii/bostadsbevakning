@@ -1736,6 +1736,10 @@
    "first_seen": "2026-11-20",
    "fp": "rudbecksgatan 18|3|9942"
   },
+  "obo:AN-24932": {
+   "first_seen": "2026-12-18",
+   "fp": "varberga torg 5|3|12736"
+  },
   "obo:AN-24935": {
    "first_seen": "2026-11-20",
    "fp": "höglundagatan 31|2|6653"
@@ -3003,6 +3007,10 @@
   "obo:AN-25759": {
    "first_seen": "2026-12-16",
    "fp": "tornfalkgatan 120|3|8832"
+  },
+  "obo:AN-25770": {
+   "first_seen": "2026-12-18",
+   "fp": "änggatan 14a|2|9604"
   },
   "obo:AN-25778": {
    "first_seen": "2026-12-17",
