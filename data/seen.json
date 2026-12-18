@@ -88,6 +88,10 @@
    "first_seen": "2026-12-08",
    "fp": "alnängsgatan 21|2|7312"
   },
+  "boio:asplunds-fastigheter-momentum:qRHQQ8hDjRcwMYwtbGrPBJqv": {
+   "first_seen": "2026-12-18",
+   "fp": "järnvägsgatan 28a|2|7825"
+  },
   "boio:asplunds-fastigheter-momentum:tyG8xqbYPMwf8J7cKkGKXq9T": {
    "first_seen": "2026-11-27",
    "fp": "alnängsgatan 21|3|10031"
@@ -144,9 +148,17 @@
    "first_seen": "2026-11-12",
    "fp": "lars wivallius väg 95|2|5888"
   },
+  "boio:finfast-momentum:D4xmgfyRDGxHPfCDMtKMJk9H": {
+   "first_seen": "2026-12-18",
+   "fp": "loftbodsgatan 10|3.5|11053"
+  },
   "boio:finfast-momentum:JFcHPfXxtwTwftXyWXcbhmTP": {
    "first_seen": "2026-12-17",
    "fp": "lars wivallius väg 85|4|7012"
+  },
+  "boio:finfast-momentum:P6VhMQMb77bcP47VgpdrVFCD": {
+   "first_seen": "2026-12-18",
+   "fp": "landbotorpsallén 44|6|16029"
   },
   "boio:finfast-momentum:TVVDt7Df97gYjR6w6rfW6VXp": {
    "first_seen": "2026-12-02",
@@ -155,6 +167,10 @@
   "boio:finfast-momentum:TbG44fq8hWvMJFxHYkX7X6cm": {
    "first_seen": "2026-12-04",
    "fp": "lars wivallius väg 135|1|4255"
+  },
+  "boio:finfast-momentum:WCJWJwBwdYbtv9XwpB78tCF6": {
+   "first_seen": "2026-12-18",
+   "fp": "landbotorpsallén 27a|3|12257"
   },
   "boio:finfast-momentum:YBXMBGTpqphpjXcJh69tqmX6": {
    "first_seen": "2026-11-17",
@@ -1783,6 +1799,10 @@
   "obo:AN-24953": {
    "first_seen": "2026-12-16",
    "fp": "lyrikgatan 4a|2|9264"
+  },
+  "obo:AN-24954": {
+   "first_seen": "2026-12-18",
+   "fp": "lyrikgatan 3c|2|8696"
   },
   "obo:AN-24956": {
    "first_seen": "2026-11-23",
