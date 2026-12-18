@@ -868,6 +868,10 @@
    "first_seen": "2026-11-12",
    "fp": "hjalmar bergmans väg 34|3|6862"
   },
+  "obo:AN-24062": {
+   "first_seen": "2026-12-18",
+   "fp": "grankottevägen 6|1|6536"
+  },
   "obo:AN-24063": {
    "first_seen": "2026-11-16",
    "fp": "grankottevägen 6|2|7976"
@@ -1755,6 +1759,14 @@
   "obo:AN-24932": {
    "first_seen": "2026-12-18",
    "fp": "varberga torg 5|3|12736"
+  },
+  "obo:AN-24933": {
+   "first_seen": "2026-12-18",
+   "fp": "varbergagatan 91|2|8593"
+  },
+  "obo:AN-24934": {
+   "first_seen": "2026-12-18",
+   "fp": "varbergagatan 93|3|9587"
   },
   "obo:AN-24935": {
    "first_seen": "2026-11-20",
@@ -3071,6 +3083,14 @@
   "obo:AN-25861": {
    "first_seen": "2026-12-17",
    "fp": "västra vintergatan 202|2|6993"
+  },
+  "obo:AN-25880": {
+   "first_seen": "2026-12-18",
+   "fp": "åbylundsgatan 2f|3|9737"
+  },
+  "obo:AN-25891": {
+   "first_seen": "2026-12-18",
+   "fp": "västra vintergatan 19|2|7596"
   }
  },
  "version": 1,
