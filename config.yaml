@@ -9,6 +9,6 @@ exclude_areas: []
 min_rooms: 2
 max_rooms: 4
 min_size_m2: 45     # ingen maxgräns för yta
-max_rent_sek: 12000
+max_rent_sek: 10000
 keywords_any: []          # t.ex. ["balkong"] – kräver att minst ett ord finns i annonstexten om listan inte är tom
 keywords_exclude: ["korttidskontrakt", "andrahand"]
