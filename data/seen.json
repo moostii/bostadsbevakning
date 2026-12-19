@@ -400,6 +400,10 @@
    "first_seen": "2026-11-12",
    "fp": "karlsgatan 4b|2|5564"
   },
+  "boio:ragnfast-momentum:mD4XXdjV6WFrJRmfdBG8j4Dx": {
+   "first_seen": "2026-12-19",
+   "fp": "vasagatan 13|3|16408"
+  },
   "boio:ragnfast-momentum:mTFrvyvtfxrmR9fYJ86QQppr": {
    "first_seen": "2026-11-26",
    "fp": "hjortstorpsvägen 25|2|9687"
@@ -407,6 +411,10 @@
   "boio:ragnfast-momentum:phfmGPWvxYgpfW9YQVVVCPgB": {
    "first_seen": "2026-12-10",
    "fp": "karlsgatan 4b|3|5034"
+  },
+  "boio:ragnfast-momentum:t9dX8CjVM9KYX7yDxDr8VHX9": {
+   "first_seen": "2026-12-19",
+   "fp": "längbrotorg 8b|1|5378"
   },
   "boio:ragnfast-momentum:tbQdJdwcrCdqRXwp9jXh89rT": {
    "first_seen": "2026-11-25",
@@ -527,6 +535,10 @@
   "boio:soderberg-fastigheter-momentum:ypVTKgvHFxJQkhmDd6vpGCd6": {
    "first_seen": "2026-12-15",
    "fp": "järnvägsgatan 32|4|12469"
+  },
+  "boio:victoria-park-vitec:7019-003-55182": {
+   "first_seen": "2026-12-19",
+   "fp": "björkrisvägen 5m|2|9715"
   },
   "boio:victoria-park-vitec:7019-009-66189": {
    "first_seen": "2026-12-12",
