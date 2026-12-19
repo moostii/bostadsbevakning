@@ -948,6 +948,10 @@
    "first_seen": "2026-12-16",
    "fp": "krönikegatan 9a|4|11977"
   },
+  "obo:AN-24173": {
+   "first_seen": "2026-12-19",
+   "fp": "krönikegatan 26b|3|10715"
+  },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
    "fp": "peppargatan 16|2|9332"
@@ -2803,6 +2807,10 @@
   "obo:AN-25598": {
    "first_seen": "2026-12-11",
    "fp": "lertagsgatan 61|2|8086"
+  },
+  "obo:AN-25602": {
+   "first_seen": "2026-12-19",
+   "fp": "varbergagatan 185|2|8065"
   },
   "obo:AN-25603": {
    "first_seen": "2026-12-11",
