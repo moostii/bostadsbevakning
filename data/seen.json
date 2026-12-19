@@ -2168,6 +2168,14 @@
    "first_seen": "2026-12-16",
    "fp": "varbergagatan 64|3|9581"
   },
+  "obo:AN-25244": {
+   "first_seen": "2026-12-19",
+   "fp": "varberga torg 5|3|12974"
+  },
+  "obo:AN-25246": {
+   "first_seen": "2026-12-19",
+   "fp": "varberga torg 5|2|9906"
+  },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 131|3|9565"
@@ -2999,6 +3007,10 @@
   "obo:AN-25682": {
    "first_seen": "2026-12-15",
    "fp": "varbergagatan 189|3|10686"
+  },
+  "obo:AN-25708": {
+   "first_seen": "2026-12-19",
+   "fp": "varbergagatan 69|2|7848"
   },
   "obo:AN-25710": {
    "first_seen": "2026-12-15",
