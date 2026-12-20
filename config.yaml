@@ -3,7 +3,7 @@
 
 areas:            # matchas skiftlägesokänsligt mot område OCH adress; tom lista = alla områden
   - Centrum       # ÖBO: "Centrum Söder …", Boio: "City/Centrum"
-  - Centralt     # ÖBO: "…, Centralt" / "Centralt Öster"
+  - Central      # "Centralt väster", "Centralt Norr", "Centrala väster", "Centrala Örebro"
   - City         # Boio: "City/Centrum"
 exclude_areas: []
 min_rooms: 2

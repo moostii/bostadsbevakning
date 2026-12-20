@@ -2,7 +2,11 @@
 
 Tjänsten bevakar lediga hyreslägenheter i Örebro. När en ny annons matchar dina krav får du en pushnotis i mobilen. Den körs gratis i GitHub Actions var 15:e minut, så din dator behöver inte vara på.
 
-- **Källor:** [Boio](https://boio.se/objekt?mode=rent&city=%C3%96rebro) (Finfast, Victoriahem, K2A, LG Söderberg, Lansgården m.fl.) och [ÖBO](https://minasidor.obo.se/market/residential) (Bostad + Poängfritt – Snabbvalet).
+- **Källor (14 st, täcker ca 25 hyresvärdar):**
+  - Aggregatorer: [Boio](https://boio.se/objekt?mode=rent&city=%C3%96rebro) (Heimstaden, Länsgården, Botrygg, Lundbergs, FinFast, Asplunds, Ragnarssons, LG Söderberg m.fl.) och [HomeQ](https://www.homeq.se/search?selectedShapes=municipality.1880) (Lansa, Stigsdotter, Södermalmstornet, Boet m.fl.).
+  - Momentum: [ÖBO](https://minasidor.obo.se/market/residential), [Melins](https://minasidor.melinsfastigheter.se/market/residential), [K2A](https://minasidor.k2a.se/market/residential).
+  - Realportal: [Husherren](https://husherren.realportal.nu/common/portal.php?menuid=109&pageid=117&template=bootstrap), [Sjöborgs](https://farao.realportal.nu/common/portal.php?menuid=109&pageid=117&template=bootstrap).
+  - Egna listor: [Alvar Petterssons](https://www.alvarpetterssons.se/hyresledigt/), [Behrn](https://behrn.se/hyresledigt/), [Görtz](https://gortzfastigheter.se/hyresledigt/), [OP fastigheter](https://www.opfastigheter.se/bostader/), [PG Jönsson](https://www.pgj.se/sok-bostad-p-plats/), [Ivarssons](https://ivarssons.com/?category__=hyreslagenheter), [Carlsson & Åqvist](https://aqv.se/hyresledigt/).
 - **Notiser:** via [ntfy.sh](https://ntfy.sh). Tryck på notisen så öppnas annonsen.
 - **Inga dubbletter:** du får aldrig samma annons två gånger, inte ens om den finns hos två källor.
 
@@ -54,11 +58,11 @@ Sätt ett värde till `null` för att stänga av en gräns. Om en annons saknar 
 
 - **En ny annons:** `🏠 2 rok · 8 950 kr · Adolfsberg`. Texten innehåller adress, m², hyresvärd, inflytt och sista ansökningsdag. Tryck för att öppna annonsen.
 - **Fler än 5 nya i samma körning:** en samlad notis med länk till sökresultatet, i stället för en lavin.
-- **`⚠️ Parsern för X verkar trasig`:** källan kastade ett fel eller gav 0 annonser, vilket troligen betyder att sajten har ändrat layout. Övriga källor körs som vanligt. Varningen kommer högst en gång per dygn och källa.
+- **`⚠️ Parsern för X verkar trasig`:** källan kastade ett fel, eller sidans struktur kändes inte igen, vilket troligen betyder att sajten har ändrat layout. För små hyresvärdar är 0 lediga lägenheter normalt och ger ingen varning; för Boio, HomeQ och ÖBO räknas 0 annonser som fel. Övriga källor körs som vanligt. Varningen kommer högst en gång per dygn och källa.
 
 ## Köra lokalt
 
-Kräver Python 3.12 och Google Chrome (ÖBO läses via Playwright).
+Kräver Python 3.12 och Google Chrome (ÖBO, Melins och K2A läses via Playwright). Har du en annan Chromium-binär: sätt `BEVAKNING_BROWSER_PATH=/sökväg/till/chromium`.
 
 ```bash
 python3.12 -m venv .venv
@@ -97,6 +101,9 @@ Kör testerna:
    - `search_url`: länk till hyresvärdens lista över lediga lägenheter
    - `fetch() -> list[Listing]`: returnerar alla aktuella annonser. Varje `id` ska vara stabilt och prefixat, t.ex. `"finfast:12345"`.
    - `enrich(listings)`: fyller i dyra fält för de få annonser som är aktuella för notis. Kan vara tom.
+   - Valfritt `allow_empty = True`: 0 annonser är normalt. Då måste `fetch()` själv kasta ett fel om sidans struktur inte känns igen.
+
+   Kör hyresvärden Momentum eller Realportal räcker en rad: se `melins()` i `momentum.py` och `husherren()` i `realportal.py`. En enkel HTML-lista blir en `parse_<namn>`-funktion i `landlords.py`.
 2. Lägg till en rad i `default_sources()` i [`bevakning/sources/__init__.py`](bevakning/sources/__init__.py).
 3. Spara en HTML- eller JSON-ögonblicksbild i `tests/fixtures/` och skriv ett parsertest (se `tests/test_boio.py`).
 4. Läs hyresvärdens `robots.txt` och villkor först. Använd `PoliteClient` från `bevakning/http.py`. Den sätter en ärlig User-Agent och gör max ett anrop per sekund.
@@ -111,10 +118,12 @@ Den nya källans första körning är tyst, precis som den allra första körnin
 
 ## Begränsningar
 
-- **Boio uppdateras bara en gång per dygn** (runt 04:46 svensk tid). ÖBO uppdateras löpande.
-- **Boio har inga ÖBO-annonser.** Det är därför ÖBO hämtas direkt.
+- **Boio uppdateras bara en gång per dygn** (runt 04:46 svensk tid). Övriga källor uppdateras löpande.
 - **Boio:** vi läser de 24 nyaste annonserna i sökvyn. `boio.se/api/` är förbjudet i robots.txt och används inte. Länken i notisen går till Boio, där själva ansökningsvägen kräver Boios abonnemang. Hyresvärdens namn står i notisen, så du kan söka direkt hos hyresvärden.
-- **ÖBO** läses via en headless webbläsare (Playwright), som besöker den publika sidan. Senior-, student- och ungdomsbostäder ingår inte, eftersom de har särskilda krav. De kan läggas till i `MARKETS` i `bevakning/sources/obo.py`.
+- **HomeQ** hämtas med samma publika sökanrop som homeq.se gör (ett anrop per körning). HomeQ har inget stadsdelsfält, så området räknas fram från koordinaterna: inom 1,2 km från Stortorget blir det "Centrum", annars t.ex. "Örebro (3,4 km från Stortorget)". Hyresvärdens namn saknas i HomeQ-notiser; det syns i annonsen.
+- **ÖBO, Melins och K2A** (Momentum) läses via en headless webbläsare (Playwright), som besöker den publika sidan. K2A visar alla orter i en lista; Örebro känns igen på bolagsnamn och annonstext. Melins och K2A anger ingen stadsdel, så deras Örebro-annonser får `⚠️ område okänt`.
+- **Senior-, student- och ungdomsbostäder ingår inte** (ÖBO, HomeQ, Behrn), eftersom de har särskilda krav. För ÖBO kan de läggas till i `MARKETS` i `bevakning/sources/obo.py`.
+- **Bara intresseanmälan** (ingen lista att bevaka): Holmströmsgruppen, Profinova, Örhus, Systrarna Hermansson. Sidor som just nu saknar lediga lägenheter (bl.a. Karaffen, Egeryds, Kornboden, Topflat) bevakas inte än.
 - **GitHubs schemalagda körningar är "best effort"** och kan bli 5–30 minuter försenade vid hög last.
 - **I ett publikt repo syns `config.yaml` och `seen.json` för alla.** Ämnesnamnet ligger som secret och syns inte.
 - **GitHub stänger av schemat efter 60 dagar utan aktivitet i repot.** De automatiska commitarna av `seen.json` räknas som aktivitet.
