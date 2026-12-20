@@ -1,9 +1,133 @@
 {
  "initialized_sources": [
+  "alvar",
+  "aqv",
+  "behrn",
   "boio",
-  "obo"
+  "gortz",
+  "homeq",
+  "husherren",
+  "ivarssons",
+  "k2a",
+  "melins",
+  "obo",
+  "op",
+  "pgj",
+  "sjoborgs"
  ],
  "seen": {
+  "alvar:lagenhet-1800-3": {
+   "first_seen": "2026-12-20",
+   "fp": "trädgårdsgatan 20|1|7605"
+  },
+  "alvar:lagenhet-1810-4": {
+   "first_seen": "2026-12-20",
+   "fp": "thulegatan 16|3|15859"
+  },
+  "alvar:lagenhet-1813-1": {
+   "first_seen": "2026-12-20",
+   "fp": "kilsgatan 5a g / thulegatan 11a c|2|8310"
+  },
+  "alvar:lagenhet-1821-1": {
+   "first_seen": "2026-12-20",
+   "fp": "västra bangatan 1 3|2|7653"
+  },
+  "alvar:lagenhet-1824-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersgatan 14|2|8965"
+  },
+  "alvar:lagenhet-1827-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ringgatan 15|2|8418"
+  },
+  "alvar:lagenhet-1831-3": {
+   "first_seen": "2026-12-20",
+   "fp": "åbylundsgatan 3 7|2|8615"
+  },
+  "alvar:lagenhet-1842-1": {
+   "first_seen": "2026-12-20",
+   "fp": "nygatan 83a b|1|4750"
+  },
+  "alvar:lagenhet-1852-1": {
+   "first_seen": "2026-12-20",
+   "fp": "engelbrektsgatan 9|3|12528"
+  },
+  "alvar:lagenhet-1873-1": {
+   "first_seen": "2026-12-20",
+   "fp": "storgatan 48|2|6879"
+  },
+  "alvar:lagenhet-1877-1": {
+   "first_seen": "2026-12-20",
+   "fp": "storgatan 49a c|1|7901"
+  },
+  "alvar:lagenhet-1877-3": {
+   "first_seen": "2026-12-20",
+   "fp": "storgatan 49a c|2|7995"
+  },
+  "aqv:kungsgatan-13-ledig-lagenhet-2-rum-och-kok": {
+   "first_seen": "2026-12-20",
+   "fp": "kungsgatan 13|2|?"
+  },
+  "aqv:vallnasvagen-ledig-lagenhet": {
+   "first_seen": "2026-12-20",
+   "fp": "vallnäsvägen|1|?"
+  },
+  "behrn:brygghusgatan-10": {
+   "first_seen": "2026-12-20",
+   "fp": "brygghusgatan 10|1|6655"
+  },
+  "behrn:gustavsviksvagen-1d-9": {
+   "first_seen": "2026-12-20",
+   "fp": "gustavsviksvägen 1d|3|12086"
+  },
+  "behrn:gustavsviksvagen-1g-5": {
+   "first_seen": "2026-12-20",
+   "fp": "gustavsviksvägen 1g|4|16921"
+  },
+  "behrn:jarntorgsgatan-9-5": {
+   "first_seen": "2026-12-20",
+   "fp": "järntorgsgatan 9|4|13454"
+  },
+  "behrn:jarnvagsgatan-9-5rok-2": {
+   "first_seen": "2026-12-20",
+   "fp": "järnvägsgatan 9 (5rok)|5|17132"
+  },
+  "behrn:klostergatan-17-4": {
+   "first_seen": "2026-12-20",
+   "fp": "klostergatan 17|3|11440"
+  },
+  "behrn:kopmangatan-18-4": {
+   "first_seen": "2026-12-20",
+   "fp": "köpmangatan 18 (nyrenoverad lägenhet)|4|17934"
+  },
+  "behrn:lillbackavagen-8-12": {
+   "first_seen": "2026-12-20",
+   "fp": "lillbackavägen 8|1|6676"
+  },
+  "behrn:mogatan-20-2": {
+   "first_seen": "2026-12-20",
+   "fp": "mogatan 20|5|17162"
+  },
+  "behrn:nabbtorgsgatan-20b-11": {
+   "first_seen": "2026-12-20",
+   "fp": "näbbtorgsgatan 20b|2|10193"
+  },
+  "behrn:rudbecksgatan-5-2-rok": {
+   "first_seen": "2026-12-20",
+   "fp": "rudbecksgatan 5 (2 rok)|2|11360"
+  },
+  "behrn:rynningegatan-20-4": {
+   "first_seen": "2026-12-20",
+   "fp": "rynningegatan 20|1|5395"
+  },
+  "behrn:skolgatan-9a": {
+   "first_seen": "2026-12-20",
+   "fp": "skolgatan 9a|4|12211"
+  },
+  "behrn:storgatan-55-3": {
+   "first_seen": "2026-12-20",
+   "fp": "storgatan 55|2|9508"
+  },
   "boio:asplunds-fastigheter-momentum:4tdMhGpRF4rTmPYbtvprMPJ6": {
    "first_seen": "2026-12-01",
    "fp": "storgatan 45|3|11731"
@@ -587,6 +711,654 @@
   "boio:victoria-park-vitec:7021-026-10802": {
    "first_seen": "2026-12-08",
    "fp": "tallrisvägen 14h|2|9909"
+  },
+  "gortz:33A-1301": {
+   "first_seen": "2026-12-20",
+   "fp": "klostergatan 33a|3|13776"
+  },
+  "gortz:33A-1502": {
+   "first_seen": "2026-12-20",
+   "fp": "klostergatan 33a|4|15888"
+  },
+  "homeq:213432": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 20|2.5|6995"
+  },
+  "homeq:228776": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 10|2|7995"
+  },
+  "homeq:228778": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 12|2|8495"
+  },
+  "homeq:228781": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 16|2|5795"
+  },
+  "homeq:235262": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 14|3|8995"
+  },
+  "homeq:244157": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 16|2|6995"
+  },
+  "homeq:244178": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 18|2.5|5795"
+  },
+  "homeq:244179": {
+   "first_seen": "2026-12-20",
+   "fp": "snickarvägen 18|2.5|6795"
+  },
+  "homeq:262316": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 46|2|10495"
+  },
+  "homeq:267532": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 6a|3|11677"
+  },
+  "homeq:276021": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 31c|5|14499"
+  },
+  "homeq:276982": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 45a|2|8959"
+  },
+  "homeq:277115": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 43a|2|9792"
+  },
+  "homeq:278598": {
+   "first_seen": "2026-12-20",
+   "fp": "södra lillåstrand 26|3|11473"
+  },
+  "homeq:280184": {
+   "first_seen": "2026-12-20",
+   "fp": "sörbyvägen 4|1|6610"
+  },
+  "homeq:280808": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 4b|3|11677"
+  },
+  "homeq:282929": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 48b|2|9350"
+  },
+  "homeq:283454": {
+   "first_seen": "2026-12-20",
+   "fp": "lindrothsgatan 7|1|7296"
+  },
+  "homeq:283875": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 6a|1.5|7452"
+  },
+  "homeq:284177": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 44c|2|8987"
+  },
+  "homeq:285110": {
+   "first_seen": "2026-12-20",
+   "fp": "sörbyängsvägen 33e|2|10814"
+  },
+  "homeq:285152": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 46|2|9337"
+  },
+  "homeq:285160": {
+   "first_seen": "2026-12-20",
+   "fp": "sörbyvägen 4|2|10564"
+  },
+  "homeq:285187": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 29b|3|9106"
+  },
+  "homeq:285945": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 29c|3|9554"
+  },
+  "homeq:287684": {
+   "first_seen": "2026-12-20",
+   "fp": "karldalsallén 41|1|7200"
+  },
+  "homeq:287688": {
+   "first_seen": "2026-12-20",
+   "fp": "venavägen 19|3|9980"
+  },
+  "homeq:287689": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 13g|2|9086"
+  },
+  "homeq:287691": {
+   "first_seen": "2026-12-20",
+   "fp": "venavägen 19a|2|8687"
+  },
+  "homeq:287796": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 45i|1|6684"
+  },
+  "homeq:288639": {
+   "first_seen": "2026-12-20",
+   "fp": "notstugegatan 2|2|6888"
+  },
+  "homeq:288659": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 31a|1|5977"
+  },
+  "homeq:289982": {
+   "first_seen": "2026-12-20",
+   "fp": "krontorpsgatan 16|1|6742"
+  },
+  "homeq:290324": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 45e|2|8959"
+  },
+  "homeq:290352": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 14a|2|8840"
+  },
+  "homeq:290389": {
+   "first_seen": "2026-12-20",
+   "fp": "hertig karls allé 39|1|6911"
+  },
+  "homeq:290619": {
+   "first_seen": "2026-12-20",
+   "fp": "lindrothsgatan 7|1|7199"
+  },
+  "homeq:290984": {
+   "first_seen": "2026-12-20",
+   "fp": "lagmansgatan 23a|2|8800"
+  },
+  "homeq:291069": {
+   "first_seen": "2026-12-20",
+   "fp": "lundvalls väg 5a|1|4576"
+  },
+  "homeq:291363": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 9|4|14138"
+  },
+  "homeq:291381": {
+   "first_seen": "2026-12-20",
+   "fp": "karldalsallén 39|3|13444"
+  },
+  "homeq:291382": {
+   "first_seen": "2026-12-20",
+   "fp": "karldalsallén 39|2|10194"
+  },
+  "homeq:291387": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 39|2|9296"
+  },
+  "homeq:291612": {
+   "first_seen": "2026-12-20",
+   "fp": "visgatan 30|2|8355"
+  },
+  "homeq:291617": {
+   "first_seen": "2026-12-20",
+   "fp": "visgatan 30|2|8880"
+  },
+  "homeq:291625": {
+   "first_seen": "2026-12-20",
+   "fp": "visgatan 30|3|10778"
+  },
+  "homeq:291818": {
+   "first_seen": "2026-12-20",
+   "fp": "skogtorpsvägen 3|1|7455"
+  },
+  "homeq:291820": {
+   "first_seen": "2026-12-20",
+   "fp": "södra belltorpsvägen 23|1|7458"
+  },
+  "homeq:292193": {
+   "first_seen": "2026-12-20",
+   "fp": "mejerivägen 14b|1|8456"
+  },
+  "homeq:292363": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 31b|5|14810"
+  },
+  "homeq:293068": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 46|2|12154"
+  },
+  "homeq:294003": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 46|2|10792"
+  },
+  "homeq:294039": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 21|2|8455"
+  },
+  "homeq:294239": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 6a|1|7452"
+  },
+  "homeq:295362": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 46e|1|6568"
+  },
+  "homeq:295574": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 2|2|9128"
+  },
+  "homeq:295745": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 9|1|6484"
+  },
+  "homeq:295751": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 15c|2|9116"
+  },
+  "homeq:295968": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 8a|3|12205"
+  },
+  "homeq:295971": {
+   "first_seen": "2026-12-20",
+   "fp": "linfrögatan 6d|1.5|6570"
+  },
+  "homeq:296074": {
+   "first_seen": "2026-12-20",
+   "fp": "hjortstorpsvägen 7|1|7233"
+  },
+  "homeq:296084": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 67|1|6599"
+  },
+  "homeq:296190": {
+   "first_seen": "2026-12-20",
+   "fp": "ulrikelundsvägen 14|2|9214"
+  },
+  "homeq:296277": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 46a|2|9758"
+  },
+  "homeq:296430": {
+   "first_seen": "2026-12-20",
+   "fp": "pomeransgatan 36|2|9010"
+  },
+  "homeq:296571": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 67|1|6623"
+  },
+  "homeq:296577": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 46e|1|7226"
+  },
+  "homeq:296879": {
+   "first_seen": "2026-12-20",
+   "fp": "ålholmsgatan 32|2|6888"
+  },
+  "homeq:296978": {
+   "first_seen": "2026-12-20",
+   "fp": "nygatan 64|1|2312"
+  },
+  "homeq:297078": {
+   "first_seen": "2026-12-20",
+   "fp": "sörbyängsvägen 33a|2|9200"
+  },
+  "homeq:297443": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 56d|3|12283"
+  },
+  "homeq:297563": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 39|1|6289"
+  },
+  "homeq:297568": {
+   "first_seen": "2026-12-20",
+   "fp": "gyrogatan 3|2|8094"
+  },
+  "homeq:297594": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 14b|1|6143"
+  },
+  "homeq:297763": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 31c|3|9347"
+  },
+  "homeq:297766": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 31c|4|12177"
+  },
+  "homeq:297772": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 41|1|6838"
+  },
+  "homeq:297790": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 43b|1|7725"
+  },
+  "homeq:297801": {
+   "first_seen": "2026-12-20",
+   "fp": "fältvägen 20|1|7765"
+  },
+  "homeq:297803": {
+   "first_seen": "2026-12-20",
+   "fp": "sörbyängsvägen 33k|3|12949"
+  },
+  "homeq:298284": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 43b|4|15124"
+  },
+  "homeq:298430": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 29b|3|8753"
+  },
+  "homeq:298520": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 1c|2|8178"
+  },
+  "homeq:298528": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 41|3|12707"
+  },
+  "homeq:298574": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 29b|2|5936"
+  },
+  "homeq:298576": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 29a|2|5845"
+  },
+  "homeq:299163": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 7d|1|7135"
+  },
+  "homeq:299164": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 7e|1|7135"
+  },
+  "homeq:299253": {
+   "first_seen": "2026-12-20",
+   "fp": "moréns väg 10|3|8579"
+  },
+  "homeq:299400": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 67|1|6920"
+  },
+  "homeq:299422": {
+   "first_seen": "2026-12-20",
+   "fp": "vallnäsvägen 3|1|5131"
+  },
+  "homeq:299519": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 46|1|7554"
+  },
+  "homeq:299524": {
+   "first_seen": "2026-12-20",
+   "fp": "granrisvägen 29d|3|7765"
+  },
+  "homeq:299534": {
+   "first_seen": "2026-12-20",
+   "fp": "hjälmarvägen 65|4|18150"
+  },
+  "homeq:299564": {
+   "first_seen": "2026-12-20",
+   "fp": "hjälmarvägen 65|2|11870"
+  },
+  "homeq:299697": {
+   "first_seen": "2026-12-20",
+   "fp": "tamarindvägen 2|3|12127"
+  },
+  "homeq:299735": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 46c|1|6568"
+  },
+  "homeq:300073": {
+   "first_seen": "2026-12-20",
+   "fp": "kornellvägen 46c|1|7226"
+  },
+  "homeq:300089": {
+   "first_seen": "2026-12-20",
+   "fp": "notstugegatan 2|2|7255"
+  },
+  "homeq:300203": {
+   "first_seen": "2026-12-20",
+   "fp": "ålholmsgatan 30|3|9320"
+  },
+  "homeq:300309": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersgatan 21|2|8897"
+  },
+  "husherren:1108-2": {
+   "first_seen": "2026-12-20",
+   "fp": "mejeritorget 12a|4|14748"
+  },
+  "husherren:1127-2": {
+   "first_seen": "2026-12-20",
+   "fp": "mejerivägen 14b|2|7956"
+  },
+  "husherren:124-1": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrotorg 1|1|6446"
+  },
+  "husherren:126-1": {
+   "first_seen": "2026-12-20",
+   "fp": "rynningegatan 15a|1|5524"
+  },
+  "husherren:1283-2": {
+   "first_seen": "2026-12-20",
+   "fp": "mejerivägen 28|2|11048"
+  },
+  "husherren:137-1": {
+   "first_seen": "2026-12-20",
+   "fp": "rynningegatan 15b|2|7482"
+  },
+  "husherren:1428-2": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrogatan 23a|2|9349"
+  },
+  "husherren:154-1": {
+   "first_seen": "2026-12-20",
+   "fp": "rynningegatan 15b|2|6924"
+  },
+  "husherren:1593-2": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrogatan 25c|2|8134"
+  },
+  "husherren:163-1": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrotorg 3|2|8103"
+  },
+  "husherren:178-1": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrotorg 1|3|7917"
+  },
+  "husherren:200-1": {
+   "first_seen": "2026-12-20",
+   "fp": "trädgårdsgatan 3a|2|10362"
+  },
+  "husherren:236-1": {
+   "first_seen": "2026-12-20",
+   "fp": "engelbrektsg 28|2|9024"
+  },
+  "husherren:2383-2": {
+   "first_seen": "2026-12-20",
+   "fp": "storbackavägen 21|2|7804"
+  },
+  "husherren:2931-3": {
+   "first_seen": "2026-12-20",
+   "fp": "ålholmsgatan 2|1|5410"
+  },
+  "husherren:2946-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ålholmsgatan 4|1|5410"
+  },
+  "husherren:2974-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ålholmsgatan 8|1|5410"
+  },
+  "husherren:2985-1": {
+   "first_seen": "2026-12-20",
+   "fp": "sveaparken 16a|1|5219"
+  },
+  "husherren:3000-1": {
+   "first_seen": "2026-12-20",
+   "fp": "sveaparken 16b|1|6222"
+  },
+  "husherren:3003-1": {
+   "first_seen": "2026-12-20",
+   "fp": "sveaparken 16b|2|8159"
+  },
+  "husherren:3005-1": {
+   "first_seen": "2026-12-20",
+   "fp": "sveaparken 16b|1|5219"
+  },
+  "husherren:3577-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersg 15|2|12800"
+  },
+  "husherren:3580-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersg 15|3|16147"
+  },
+  "husherren:3581-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersg 15|1|5148"
+  },
+  "husherren:3583-1": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsgatan 1|5|21298"
+  },
+  "husherren:630-1": {
+   "first_seen": "2026-12-20",
+   "fp": "manillagatan 21a|1|6962"
+  },
+  "husherren:633-1": {
+   "first_seen": "2026-12-20",
+   "fp": "manillagatan 21b|1|4625"
+  },
+  "husherren:745-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5c|2|7060"
+  },
+  "husherren:768-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5c|2|7229"
+  },
+  "husherren:814-1": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5a|2|6036"
+  },
+  "husherren:821-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5a|2|6366"
+  },
+  "husherren:857-1": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5b|2|7848"
+  },
+  "husherren:880-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5b|2|6662"
+  },
+  "husherren:904-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5c|2|7172"
+  },
+  "husherren:905-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5c|2|7059"
+  },
+  "husherren:923-2": {
+   "first_seen": "2026-12-20",
+   "fp": "åstadalsvägen 5c|2|6420"
+  },
+  "ivarssons:1-rok-gustavsgatan-12-b": {
+   "first_seen": "2026-12-20",
+   "fp": "gustavsgatan 12b|1|5923"
+  },
+  "ivarssons:1-rok-norra-skyttegatan-25": {
+   "first_seen": "2026-12-20",
+   "fp": "norra skyttegatan 25|1|6622"
+  },
+  "ivarssons:1-rok-ringgatan-19": {
+   "first_seen": "2026-12-20",
+   "fp": "ringgatan 19|1|7103"
+  },
+  "ivarssons:1-rok-viktoriagatan-6": {
+   "first_seen": "2026-12-20",
+   "fp": "viktoriagatan 6|1|6013"
+  },
+  "ivarssons:2-rok-berghammargatan-13-a": {
+   "first_seen": "2026-12-20",
+   "fp": "berghammargatan 13a|2|8715"
+  },
+  "ivarssons:2-rok-folkungagatan-32-a": {
+   "first_seen": "2026-12-20",
+   "fp": "folkungagatan 32a|2|10525"
+  },
+  "ivarssons:2-rok-hertig-karls-alle-22": {
+   "first_seen": "2026-12-20",
+   "fp": "hertig karls allé 22|2|7689"
+  },
+  "ivarssons:2-rok-viktoriagatan-4": {
+   "first_seen": "2026-12-20",
+   "fp": "viktoriagatan 4|2|8966"
+  },
+  "ivarssons:3-rok-berghammargatan-11-b": {
+   "first_seen": "2026-12-20",
+   "fp": "berghammargatan 11a|3|?"
+  },
+  "ivarssons:3-rok-ringgatan-19": {
+   "first_seen": "2026-12-20",
+   "fp": "ringgatan 19|3|10930"
+  },
+  "ivarssons:3-rok-rudbecksgatan-53": {
+   "first_seen": "2026-12-20",
+   "fp": "rudbecksgatan 53|3|11947"
+  },
+  "k2a:7FVJ4Tc4gwGQ4RGxbjjYGcv8": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 33|2|10041"
+  },
+  "k2a:9TqQchR9t4J7Pgyb8fBj9bRH": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 33|2|9232"
+  },
+  "k2a:Gt8F8469FGFPgwx6FcJpM7CQ": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 33|2|9859"
+  },
+  "k2a:MKGyYJB6rVRJwtqxcfPJYP9c": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 29|1.5|6266"
+  },
+  "k2a:P6K8mGh4pfvtd8q9G8W69YfK": {
+   "first_seen": "2026-12-20",
+   "fp": "gyrogatan 5|2|9859"
+  },
+  "k2a:RTfjgbBjTxdhRvyq67xxdWXJ": {
+   "first_seen": "2026-12-20",
+   "fp": "karlsdalsallén 29|1|5389"
+  },
+  "k2a:pqyXb8T6Wdg6VPjtwP4btXJb": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 33|1|5703"
+  },
+  "k2a:rBjX8jVvGd84wVVHgxbHKcgV": {
+   "first_seen": "2026-12-20",
+   "fp": "termikgatan 33|2|9873"
+  },
+  "melins:AN-2172": {
+   "first_seen": "2026-12-20",
+   "fp": "jakobsgatan 3|1|4352"
+  },
+  "melins:AN-2187": {
+   "first_seen": "2026-12-20",
+   "fp": "södra lillåstrand 34|2|8684"
+  },
+  "melins:AN-2201": {
+   "first_seen": "2026-12-20",
+   "fp": "ekersgatan 42b|1|6096"
+  },
+  "melins:AN-2205": {
+   "first_seen": "2026-12-20",
+   "fp": "skolmästaregatan 3b|2|7010"
   },
   "obo:AN-20469": {
    "first_seen": "2026-11-17",
@@ -2180,6 +2952,10 @@
    "first_seen": "2026-12-19",
    "fp": "varberga torg 5|2|9906"
   },
+  "obo:AN-25251": {
+   "first_seen": "2026-12-20",
+   "fp": "varbergagatan 50|3|9203"
+  },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 131|3|9565"
@@ -3143,6 +3919,246 @@
   "obo:AN-25902": {
    "first_seen": "2026-12-18",
    "fp": "höglundagatan 40|3|11251"
+  },
+  "op:136": {
+   "first_seen": "2026-12-20",
+   "fp": "längbrogatan 1a|2|8652"
+  },
+  "op:138": {
+   "first_seen": "2026-12-20",
+   "fp": "folkungagatan 22|2|8716"
+  },
+  "op:139": {
+   "first_seen": "2026-12-20",
+   "fp": "markgatan 11|1|5268"
+  },
+  "op:141": {
+   "first_seen": "2026-12-20",
+   "fp": "fatbursgatan 10|1|6445"
+  },
+  "op:142": {
+   "first_seen": "2026-12-20",
+   "fp": "folkungagatan 48|1|5385"
+  },
+  "op:143": {
+   "first_seen": "2026-12-20",
+   "fp": "höglundagatan 1|2|7850"
+  },
+  "op:145": {
+   "first_seen": "2026-12-20",
+   "fp": "markgatan 5|4|11900"
+  },
+  "op:146": {
+   "first_seen": "2026-12-20",
+   "fp": "bromsgatan 4|1|4311"
+  },
+  "pgj:04-01-129": {
+   "first_seen": "2026-12-20",
+   "fp": "gamlagatan 10|2|10685"
+  },
+  "pgj:04-01-132": {
+   "first_seen": "2026-12-20",
+   "fp": "gamlagatan 12a|2|10385"
+  },
+  "pgj:04-09-030": {
+   "first_seen": "2026-12-20",
+   "fp": "fredsgatan 17d|1|7731"
+  },
+  "pgj:04-09-035": {
+   "first_seen": "2026-12-20",
+   "fp": "fredsgatan 17d|1|7551"
+  },
+  "pgj:04-09-045": {
+   "first_seen": "2026-12-20",
+   "fp": "slottsgatan 17b|2|8813"
+  },
+  "pgj:04-09-047": {
+   "first_seen": "2026-12-20",
+   "fp": "slottsgatan 17b|2|8106"
+  },
+  "pgj:04-09-050": {
+   "first_seen": "2026-12-20",
+   "fp": "slottsgatan 17b|2|8260"
+  },
+  "pgj:04-17-005": {
+   "first_seen": "2026-12-20",
+   "fp": "svartå bangatan 6|2|10501"
+  },
+  "pgj:04-21-001": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 4a|1|6008"
+  },
+  "pgj:04-21-014": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 4b|1|4810"
+  },
+  "pgj:04-21-021": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 6a|1|6492"
+  },
+  "pgj:04-21-028": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 6b|3|8761"
+  },
+  "pgj:04-21-029": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 6b|1|4810"
+  },
+  "pgj:04-21-033": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 6b|2|7045"
+  },
+  "pgj:04-21-034": {
+   "first_seen": "2026-12-20",
+   "fp": "mäster larsgatan 6b|3|9443"
+  },
+  "pgj:04-27-005": {
+   "first_seen": "2026-12-20",
+   "fp": "norrgatan 45|1|6986"
+  },
+  "pgj:04-33-004": {
+   "first_seen": "2026-12-20",
+   "fp": "norra lillåstrand 35a|2|7337"
+  },
+  "pgj:04-33-006": {
+   "first_seen": "2026-12-20",
+   "fp": "norra lillåstrand 35b|1|7075"
+  },
+  "pgj:04-33-007": {
+   "first_seen": "2026-12-20",
+   "fp": "norra lillåstrand 35b|2|9325"
+  },
+  "pgj:04-40-008": {
+   "first_seen": "2026-12-20",
+   "fp": "västra nobelg 39a|1|6001"
+  },
+  "pgj:04-40-011": {
+   "first_seen": "2026-12-20",
+   "fp": "västra nobelg 39b|1|6001"
+  },
+  "pgj:09-03-004": {
+   "first_seen": "2026-12-20",
+   "fp": "badhusgatan 7|3|11619"
+  },
+  "sjoborgs:1055-1": {
+   "first_seen": "2026-12-20",
+   "fp": "hagagatan 7|1.5|8991"
+  },
+  "sjoborgs:1069-1": {
+   "first_seen": "2026-12-20",
+   "fp": "lövstagatan 11c|1|5860"
+  },
+  "sjoborgs:1192-3": {
+   "first_seen": "2026-12-20",
+   "fp": "tegelgatan 6|1|6773"
+  },
+  "sjoborgs:13-6": {
+   "first_seen": "2026-12-20",
+   "fp": "hertig karls allé 69|2|6395"
+  },
+  "sjoborgs:1350-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ladviksgatan 40|2|7624"
+  },
+  "sjoborgs:1354-1": {
+   "first_seen": "2026-12-20",
+   "fp": "ladviksgatan 40|1|6263"
+  },
+  "sjoborgs:1425-1": {
+   "first_seen": "2026-12-20",
+   "fp": "norrgatan 39b|1|6725"
+  },
+  "sjoborgs:1426-2": {
+   "first_seen": "2026-12-20",
+   "fp": "norrgatan 39b|1|5621"
+  },
+  "sjoborgs:1439-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tegnérgatan 26|1|5502"
+  },
+  "sjoborgs:1449-4": {
+   "first_seen": "2026-12-20",
+   "fp": "tegnérgatan 30|1|5290"
+  },
+  "sjoborgs:1451-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tegnérgatan 28|1|3628"
+  },
+  "sjoborgs:1452-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tegnérgatan 28|2|7941"
+  },
+  "sjoborgs:1456-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tegnérgatan 28|1|4885"
+  },
+  "sjoborgs:1519-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 2|1|5992"
+  },
+  "sjoborgs:1520-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 2|3|7874"
+  },
+  "sjoborgs:1534-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 2|2|7389"
+  },
+  "sjoborgs:1563-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 2|4|12372"
+  },
+  "sjoborgs:1566-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 2|1|4883"
+  },
+  "sjoborgs:1575-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 4|2|9964"
+  },
+  "sjoborgs:1580-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 4|2|6381"
+  },
+  "sjoborgs:1602-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 4|4|12312"
+  },
+  "sjoborgs:1604-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 4|1|4667"
+  },
+  "sjoborgs:1619-1": {
+   "first_seen": "2026-12-20",
+   "fp": "tunnbindargränd 4|2|9468"
+  },
+  "sjoborgs:162-1": {
+   "first_seen": "2026-12-20",
+   "fp": "jakobsgatan 26|2|8382"
+  },
+  "sjoborgs:282-1": {
+   "first_seen": "2026-12-20",
+   "fp": "väståstrand 2|5|20123"
+  },
+  "sjoborgs:4-7": {
+   "first_seen": "2026-12-20",
+   "fp": "hertig karls allé 71|2|6395"
+  },
+  "sjoborgs:414-1": {
+   "first_seen": "2026-12-20",
+   "fp": "studievägen 20|1.5|7267"
+  },
+  "sjoborgs:447-1": {
+   "first_seen": "2026-12-20",
+   "fp": "studievägen 24|2|9424"
+  },
+  "sjoborgs:448-2": {
+   "first_seen": "2026-12-20",
+   "fp": "studievägen 24|3|12501"
+  },
+  "sjoborgs:45-5": {
+   "first_seen": "2026-12-20",
+   "fp": "tegelgatan 6|1|7124"
   }
  },
  "version": 1,
