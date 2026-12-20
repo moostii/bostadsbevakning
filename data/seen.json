@@ -400,6 +400,10 @@
    "first_seen": "2026-11-12",
    "fp": "karlsgatan 4b|2|5564"
   },
+  "boio:ragnfast-momentum:mD4XXdjV6WFrJRmfdBG8j4Dx": {
+   "first_seen": "2026-12-19",
+   "fp": "vasagatan 13|3|16408"
+  },
   "boio:ragnfast-momentum:mTFrvyvtfxrmR9fYJ86QQppr": {
    "first_seen": "2026-11-26",
    "fp": "hjortstorpsvägen 25|2|9687"
@@ -407,6 +411,10 @@
   "boio:ragnfast-momentum:phfmGPWvxYgpfW9YQVVVCPgB": {
    "first_seen": "2026-12-10",
    "fp": "karlsgatan 4b|3|5034"
+  },
+  "boio:ragnfast-momentum:t9dX8CjVM9KYX7yDxDr8VHX9": {
+   "first_seen": "2026-12-19",
+   "fp": "längbrotorg 8b|1|5378"
   },
   "boio:ragnfast-momentum:tbQdJdwcrCdqRXwp9jXh89rT": {
    "first_seen": "2026-11-25",
@@ -527,6 +535,10 @@
   "boio:soderberg-fastigheter-momentum:ypVTKgvHFxJQkhmDd6vpGCd6": {
    "first_seen": "2026-12-15",
    "fp": "järnvägsgatan 32|4|12469"
+  },
+  "boio:victoria-park-vitec:7019-003-55182": {
+   "first_seen": "2026-12-19",
+   "fp": "björkrisvägen 5m|2|9715"
   },
   "boio:victoria-park-vitec:7019-009-66189": {
    "first_seen": "2026-12-12",
@@ -935,6 +947,10 @@
   "obo:AN-24172": {
    "first_seen": "2026-12-16",
    "fp": "krönikegatan 9a|4|11977"
+  },
+  "obo:AN-24173": {
+   "first_seen": "2026-12-19",
+   "fp": "krönikegatan 26b|3|10715"
   },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
@@ -1628,6 +1644,10 @@
    "first_seen": "2026-11-20",
    "fp": "författargatan 25d|2|5956"
   },
+  "obo:AN-24876": {
+   "first_seen": "2026-12-20",
+   "fp": "hjalmar bergmans väg 52|3|10284"
+  },
   "obo:AN-24877": {
    "first_seen": "2026-11-19",
    "fp": "prosagatan 6b|2|5979"
@@ -2151,6 +2171,14 @@
   "obo:AN-25243": {
    "first_seen": "2026-12-16",
    "fp": "varbergagatan 64|3|9581"
+  },
+  "obo:AN-25244": {
+   "first_seen": "2026-12-19",
+   "fp": "varberga torg 5|3|12974"
+  },
+  "obo:AN-25246": {
+   "first_seen": "2026-12-19",
+   "fp": "varberga torg 5|2|9906"
   },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
@@ -2792,6 +2820,10 @@
    "first_seen": "2026-12-11",
    "fp": "lertagsgatan 61|2|8086"
   },
+  "obo:AN-25602": {
+   "first_seen": "2026-12-19",
+   "fp": "varbergagatan 185|2|8065"
+  },
   "obo:AN-25603": {
    "first_seen": "2026-12-11",
    "fp": "varbergagatan 177|2|8260"
@@ -2979,6 +3011,10 @@
   "obo:AN-25682": {
    "first_seen": "2026-12-15",
    "fp": "varbergagatan 189|3|10686"
+  },
+  "obo:AN-25708": {
+   "first_seen": "2026-12-19",
+   "fp": "varbergagatan 69|2|7848"
   },
   "obo:AN-25710": {
    "first_seen": "2026-12-15",
