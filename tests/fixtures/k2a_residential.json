@@ -1,0 +1,578 @@
+{
+ "count": 86,
+ "items": [
+  {
+   "id": "dRj9XQm9P4KMrrtbxtBGPHbK",
+   "localId": "3465130",
+   "displayName": "Vega Allé 107",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 11371.12
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 44.1
+   }
+  },
+  {
+   "id": "KT9Rvb9YRwtXYvfyTRXbJcjV",
+   "localId": "3479237",
+   "displayName": "Hermanstorpsvägen 17",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 10692.46
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 1 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1,5 RK",
+    "area": 34.4
+   }
+  },
+  {
+   "id": "GD78yhQVM89mWCr6C7v4V4Tb",
+   "localId": "3467688",
+   "displayName": "Hermanstorpsvägen 19",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 16654.4106
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 1 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1806530400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 68.7
+   }
+  },
+  {
+   "id": "b6fWMPJ8dV9yRM6HyGhYRBHx",
+   "localId": "3467689",
+   "displayName": "Hermanstorpsvägen 30",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 13310.6706
+   },
+   "location": {
+    "area": {
+     "displayName": "Kolartorp Holding AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1806530400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 44.2
+   }
+  },
+  {
+   "id": "JM7kKBDmqqFVxWjVThfvmcB9",
+   "localId": "3459791",
+   "displayName": "Hermanstorpsvägen 11",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 16589.0
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 1 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 68.6
+   }
+  },
+  {
+   "id": "Qv88YRKcf6DJ8Pj67pPKtyqR",
+   "localId": "3456300",
+   "displayName": "Gymnastikvägen 2 B",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/diskusen-3d/ Är du intresserad av våra nybyggda och topputrustade lägenheter på Diskusen? Varmt välkommen på visning för att uppleva ditt nästa hem på plats. Anmälan görs via denna länk https://k2a.se/fastighet/diskusen/ Här bor du i en nyproducerad bostad från 2023 med ge",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 6677.0339
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Växjö AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 26.0
+   }
+  },
+  {
+   "id": "tgqqQfjHm4PddPRDcTMYJ8hq",
+   "localId": "3456294",
+   "displayName": "Hejaregatan 11 A",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/diskusen-3d/ Är du intresserad av våra nybyggda och topputrustade lägenheter på Diskusen? Varmt välkommen på visning för att uppleva ditt nästa hem på plats. Anmälan görs via denna länk https://k2a.se/fastighet/diskusen/ Här bor du i en nyproducerad bostad från 2023 med ge",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 9011.91
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Växjö AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1796079600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 45.0
+   }
+  },
+  {
+   "id": "jFdXcTc9vVHr46Xh8pXBmDKT",
+   "localId": "3456286",
+   "displayName": "Linbanegatan 15",
+   "description": "Här bor du i en välutrustad och yteffektiv lägenhet om ett rum och kök på 29 kvadratmeter byggd 2016. Genomgående ljusa ytskikt och parkettgolv samt generöst ljusinsläpp. Hallen bjuder på goda förvaringsmöjligheter i garderober och linne- samt städskåp. Kök med kylskåp, frys och spis med ugn. Tack vare den väldisponerade planlösningen har du i allrummet plats för en mindre matplats och soffa då so",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 6834.0
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Enköping 3 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 29.0
+   }
+  },
+  {
+   "id": "Ht7khBBdBjvtG9JBdGmbpb7B",
+   "localId": "3455090",
+   "displayName": "Hermanstorpsvägen 19",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 19225.6242
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 1 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "3 RK",
+    "area": 79.3
+   }
+  },
+  {
+   "id": "j44Cwjr9TYMrkgJT9DHFPtwG",
+   "localId": "3449112",
+   "displayName": "Hejaregatan 11 B",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/diskusen-3d/ Är du intresserad av våra nybyggda och topputrustade lägenheter på Diskusen? Varmt välkommen på visning för att uppleva ditt nästa hem på plats. Anmälan görs via denna länk https://k2a.se/fastighet/diskusen/ Här bor du i en nyproducerad bostad från 2023 med ge",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 6665.0
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Växjö AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 26.0
+   }
+  },
+  {
+   "id": "mg7wD8x96gmTdkVmPcGX6V4K",
+   "localId": "3447374",
+   "displayName": "Hermanstorpsvägen 15",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 10915.4
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Haninge 1 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1,5 RK",
+    "area": 40.6
+   }
+  },
+  {
+   "id": "QgFvMTkJrfmPv6mG678gXMpw",
+   "localId": "3446346",
+   "displayName": "Paradisgatan 3",
+   "description": "På Generatorn bor du i en lägenhet färdigställd 2023 med genomgående hög standard på både materialval och utrustning. De stora fönsterna ger ett härligt ljusinsläpp och en känsla av rymd. Köket är utrustat med diskmaskin, induktionshäll, kyl och frys. Badrummet är helkaklat i vitt och beige och erbjuder tvättmöjligheter i tvättpelare eller kombinerad tvättmaskin och torktumlare. Vidare har du gott",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 12546.87
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Studenthus i Linköping AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 55.0
+   }
+  },
+  {
+   "id": "PXykWDQhDCHRbvYMdC6KbqdD",
+   "localId": "3445127",
+   "displayName": "Knut Hellbergsgatan 15 B",
+   "description": "Är du nyfiken på våra fina lägenheter på Gjuteriet? Varmt välkommen på visning för att uppleva ditt nästa hem på plats! \nAnmälan sker via länken https://k2a.se/fastighet/gjuteriet/ På Gjuteriet bor du bekvämt, stilrent med högsta standard. Lägenheterna är luftiga och en erbjuder gott om förvaring. \r\n\r\nDe stilrena köken från HTH i grått har en genomtänk planering och vitvaror från Bosch. För att tä",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 8572.85
+   },
+   "location": {
+    "area": {}
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 53.0
+   }
+  },
+  {
+   "id": "99vQQKCkCYpjKJMt7HR6pkmY",
+   "localId": "3396340",
+   "displayName": "Sandbrogatan 1 A",
+   "description": "Välkommen till Lilla Mejeriet - nyproducerade hyreslägenheter mitt i centrala Enköping. Här bor du i moderna, ljusa och välplanerade hem om 1–5 rum och kök. \n\nLägenheterna har genomgående hög standard med ekparkettgolv, klinker i hallen och helkaklade badrum. I de mindre lägenheterna finns en kombimaskin för tvätt och tork, medan de större har separat tvättmaskin och torktumlare. Alla kök är utrus",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 12235.59
+   },
+   "location": {
+    "area": {
+     "displayName": "Korsängen 20:47"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1796079600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "3 RK",
+    "area": 59.7
+   }
+  },
+  {
+   "id": "GRPjMPQvyXc9f4m6fdHwdrKh",
+   "localId": "3433334",
+   "displayName": "Torggatan 8 D",
+   "description": "Välkommen till Lilla Mejeriet - nyproducerade hyreslägenheter mitt i centrala Enköping. Här bor du i moderna, ljusa och välplanerade hem om 1–5 rum och kök. \n\nLägenheterna har genomgående hög standard med ekparkettgolv, klinker i hallen och helkaklade badrum. I de mindre lägenheterna finns en kombimaskin för tvätt och tork, medan de större har separat tvättmaskin och torktumlare. Alla kök är utrus",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 11304.0
+   },
+   "location": {
+    "area": {
+     "displayName": "Korsängen 20:47"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1796079600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2,5 RK",
+    "area": 55.0
+   }
+  },
+  {
+   "id": "w9dJKT7RMGW9k7q4VFg9qMc8",
+   "localId": "3465121",
+   "displayName": "Styrmansgatan 9",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/godisfabriken-3d/ Lägenheten är väldisponerad med öppen planlösning vilket ger dig gott om sociala ytor och många möbleringsalternativ. Stora fönster bidrar till ett rikligt ljusinsläpp och lägenheten har genomgående ljusa ytskikt och parkettgolv. Fullt utrustat kök med ky",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 5831.86
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Gävle 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 21.3
+   }
+  },
+  {
+   "id": "CB99RmVjmJVRQmDfwvCQvdHV",
+   "localId": "3465116",
+   "displayName": "Första tvärgatan 9",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/godisfabriken-3d/ Lägenheten är väldisponerad med öppen planlösning vilket ger dig gott om sociala ytor och många möbleringsalternativ. Stora fönster bidrar till ett rikligt ljusinsläpp och lägenheten har genomgående ljusa ytskikt och parkettgolv. Fullt utrustat kök med ky",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 5991.64
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Gävle 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 21.3
+   }
+  },
+  {
+   "id": "wrWHKwgDgHMdm4hX4QTx7WFj",
+   "localId": "3465119",
+   "displayName": "Styrmansgatan 9",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/godisfabriken-3d/ Lägenheten är väldisponerad med öppen planlösning vilket ger dig gott om sociala ytor och många möbleringsalternativ. Stora fönster bidrar till ett rikligt ljusinsläpp och lägenheten har genomgående ljusa ytskikt och parkettgolv. Fullt utrustat kök med ky",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 5836.8113
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Gävle 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 21.3
+   }
+  },
+  {
+   "id": "cVv9MwjJW6p44mgfKyHfDDHY",
+   "localId": "3458651",
+   "displayName": "Torggatan 8 E",
+   "description": "Välkommen till Lilla Mejeriet - nyproducerade hyreslägenheter mitt i centrala Enköping. Här bor du i moderna, ljusa och välplanerade hem om 1–5 rum och kök. \n\nLägenheterna har genomgående hög standard med ekparkettgolv, klinker i hallen och helkaklade badrum. I de mindre lägenheterna finns en kombimaskin för tvätt och tork, medan de större har separat tvättmaskin och torktumlare. Alla kök är utrus",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 11304.0
+   },
+   "location": {
+    "area": {
+     "displayName": "Korsängen 20:47"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2,5 RK",
+    "area": 55.5
+   }
+  },
+  {
+   "id": "RTfjgbBjTxdhRvyq67xxdWXJ",
+   "localId": "3457849",
+   "displayName": "Karlsdalsallén 29",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/startbanan-3d/ Vi är anslutna till Bostadslöftet och prioriterar att erbjuda lägenheter till nyligen examinerade studenter från Örebro enligt kriterierna:\n* Sök bostad senast 12 månader efter avslutade studier.\n* Du ska ha 120 högskolepoäng (varav minst 50 % från Örebro Un",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 5389.45
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Örebro 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 22.0
+   }
+  },
+  {
+   "id": "jDjB4xHrfqwjtyFMkmptqpQM",
+   "localId": "3457848",
+   "displayName": "Karlsdalsallén 29",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/startbanan-3d/ Vi är anslutna till Bostadslöftet och prioriterar att erbjuda lägenheter till nyligen examinerade studenter från Örebro enligt kriterierna:\n* Sök bostad senast 12 månader efter avslutade studier.\n* Du ska ha 120 högskolepoäng (varav minst 50 % från Örebro Un",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 5389.45
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Örebro 2 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "1 RK",
+    "area": 22.0
+   }
+  },
+  {
+   "id": "Q7mgW7g4cPmmf7jTtBWJWQdp",
+   "localId": "3456176",
+   "displayName": "Gymnastikvägen 2 B",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/diskusen-3d/ Är du intresserad av våra nybyggda och topputrustade lägenheter på Diskusen? Varmt välkommen på visning för att uppleva ditt nästa hem på plats. Anmälan görs via denna länk https://k2a.se/fastighet/diskusen/ Här bor du i en nyproducerad bostad från 2023 med ge",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 9021.91
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Växjö AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1794524400000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 45.0
+   }
+  },
+  {
+   "id": "7FVJ4Tc4gwGQ4RGxbjjYGcv8",
+   "localId": "3456277",
+   "displayName": "Termikgatan 33",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/glidplanet-3d/ Är du intresserad av våra moderna och topputrustade lägenheter på Glidplanet? Varmt välkommen på visning för att uppleva ditt kanske nästa hem på plats. Föranmälan krävs och görs via https://k2a.se/fastighet/glidplanet/. Vi är anslutna till Bostadslöftet och",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 10040.62
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Örebro AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 52.4
+   }
+  },
+  {
+   "id": "VGKgY6xDmJJGyjQbgrG8RwyF",
+   "localId": "3457237",
+   "displayName": "Forntidsgatan 5",
+   "description": "Testa gärna våra 3D-visningar av lägenheterna för att uppleva din framtida bostad och dess egenskaper hemifrån: https://k2a.se/galaxen-3d/ Vi håller en visning av fastigheten varje onsdag kl 12:30. Anmälan krävs och görs på https://k2a.se/fastighet/galaxen/. Varmt välkommen! Här bor du i en väldisponerad bostad färdigställd 2023 med hög kvalitet och standard på både utrustning och materialval. Läg",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 7901.7
+   },
+   "location": {
+    "area": {
+     "displayName": "K2A Hyresbostäder i Västerås 3 AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 44.0
+   }
+  },
+  {
+   "id": "vgmMMbGJMp6dx6dMmdQMHqJD",
+   "localId": "3455084",
+   "displayName": "Hermanstorpsvägen 32",
+   "description": "I Vega bor du i en välplanerad lägenhet med hög kvalitet på både utrustning och material. Vackert trägolv sträcker sig genom hela lägenheten och ytskikten är elegant ljusgrå med ljusinsläpp från stora fönsterpartier. Köksinredningen kommer från HTH och vitvaror från Cylinda. Köket präglas av bra arbetsytor och gott om förvaring oavsett storlek på lägenheten. Rymligt, helkaklat badrum utrustat med ",
+   "type": "residential",
+   "queueType": "residential",
+   "pricing": {
+    "price": 13157.0
+   },
+   "location": {
+    "area": {
+     "displayName": "Kolartorp Holding AB"
+    }
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/"
+   },
+   "size": {
+    "shortRoomsDisplayName": "2 RK",
+    "area": 44.2
+   }
+  }
+ ]
+}

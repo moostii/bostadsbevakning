@@ -16,8 +16,9 @@ def mk(lid, source="obo", address=None, rooms=2.0, rent=8000, text="Trevlig läg
 
 
 class FakeSource:
-    def __init__(self, name, listings, aggregator=False, error=None):
+    def __init__(self, name, listings, aggregator=False, error=None, allow_empty=False):
         self.name = name
+        self.allow_empty = allow_empty
         self.label = name.upper()
         self.is_aggregator = aggregator
         self.search_url = f"https://example.invalid/{name}/sok"
@@ -129,6 +130,15 @@ def test_zero_listings_counts_as_broken():
     report = run(CFG, state, [FakeSource("obo", [])], notifier, now=NOW)
     assert "0 annonser" in report.failed["obo"]
     assert notifier.sent[0]["title"] == "⚠️ Parsern för OBO verkar trasig"
+
+
+def test_zero_listings_ok_when_allowed():
+    state, notifier = initialized_state("obo"), FakeNotifier()
+    report = run(CFG, state, [FakeSource("liten", [], allow_empty=True), FakeSource("obo", [mk("1")])],
+                 notifier, now=NOW)
+    assert report.failed == {} and report.fetched == {"liten": 0, "obo": 1}
+    assert "liten" in report.initialized                    # tom första körning markerar källan
+    assert not any(p["title"].startswith("⚠️") for p in notifier.sent)
 
 
 def test_failed_send_not_marked_seen():

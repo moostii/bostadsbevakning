@@ -1,0 +1,504 @@
+{
+ "count": 11,
+ "items": [
+  {
+   "id": "W88grMMxHbhHgrqhH6hyDvQM",
+   "localId": "2848097",
+   "number": "AN-2205",
+   "displayName": "SKOLMÄSTAREGATAN 3 B",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 7009.82,
+    "priceInclVAT": 7009.82
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "mH9KFR4jv9dPwMQCQtYyg8yg",
+      "displayName": "Örebro"
+     }
+    ],
+    "officialApartmentNumber": "1103"
+   },
+   "availability": {
+    "availableFrom": "/Date(1801782000000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1796727898000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1796727898000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 60.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "qwmMRxJvQjm49xFjvhGCDkkb",
+   "localId": "2848091",
+   "number": "AN-2201",
+   "displayName": "EKERSGATAN 42 B",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 6095.6,
+    "priceInclVAT": 6095.6
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "mH9KFR4jv9dPwMQCQtYyg8yg",
+      "displayName": "Örebro"
+     }
+    ],
+    "officialApartmentNumber": "1202"
+   },
+   "availability": {
+    "availableFrom": "/Date(1800226800000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1796722877000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1796722877000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "1 rum och kök",
+    "shortRoomsDisplayName": "1 RK",
+    "area": 43.0,
+    "rooms": 1.0
+   }
+  },
+  {
+   "id": "G6KFWcfPMq9FDMBVKKqwmmgf",
+   "localId": "2848042",
+   "number": "AN-2198",
+   "displayName": "ALLÉGATAN 22 B",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 6218.51,
+    "priceInclVAT": 6218.51
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1201"
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/",
+    "earlyAvailabilityPossible": true,
+    "earlyAvailabilityPossibleFrom": "/Date(1802646000000)/"
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1796638452000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1796638452000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 52.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "Tk4wXv9vkx7mqvHCCydvmbbw",
+   "localId": "2847985",
+   "number": "AN-2196",
+   "displayName": "ÖSTRA STORGATAN 17",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 7764.72,
+    "priceInclVAT": 7764.72
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1202"
+   },
+   "availability": {
+    "availableFrom": "/Date(1803855600000)/",
+    "earlyAvailabilityPossible": true,
+    "earlyAvailabilityPossibleFrom": "/Date(1795647600000)/"
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1796377976000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1796377976000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 57.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "Hpjc6pgpXHFVXXHmwtBtmDMv",
+   "localId": "2847737",
+   "number": "AN-2187",
+   "displayName": "SÖDRA LILLÅSTRAND 34",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 8684.31,
+    "priceInclVAT": 8684.31
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "mH9KFR4jv9dPwMQCQtYyg8yg",
+      "displayName": "Örebro"
+     }
+    ],
+    "officialApartmentNumber": "1203"
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1795530877000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1795530877000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 65.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "DtRyjfcJCtvFbyJmMcK6KK4y",
+   "localId": "2847505",
+   "number": "AN-2184",
+   "displayName": "FREDSGATAN 12 B",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 7255.91,
+    "priceInclVAT": 7255.91
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1101"
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1794559533000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1794559533000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 60.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "Fbcqcfpj9XMyQbtqWFMTYXrT",
+   "localId": "2847275",
+   "number": "AN-2177",
+   "displayName": "BORGMÄSTARGATAN 2 A",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 9540.91,
+    "priceInclVAT": 9540.91
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "PGKVD4BmhtkPWWpTWqK4KVMX",
+      "displayName": "Nora"
+     }
+    ],
+    "officialApartmentNumber": "1001"
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1793871441000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1793871441000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "3 rum och kök",
+    "shortRoomsDisplayName": "3 RK",
+    "area": 82.0,
+    "rooms": 3.0
+   }
+  },
+  {
+   "id": "DkFjkP4DJFBtctchfhYf8bfM",
+   "localId": "2847121",
+   "number": "AN-2172",
+   "displayName": "JAKOBSGATAN 3",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 4352.16,
+    "priceInclVAT": 4352.16
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "mH9KFR4jv9dPwMQCQtYyg8yg",
+      "displayName": "Örebro"
+     }
+    ],
+    "officialApartmentNumber": "1102"
+   },
+   "availability": {
+    "availableFrom": "/Date(1801436400000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1793620218000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1793620218000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "1 rum och kokvrå",
+    "shortRoomsDisplayName": "1 RKV",
+    "area": 20.0,
+    "rooms": 1.0
+   }
+  },
+  {
+   "id": "68Fhq7gXGxry44GWJkk87q4k",
+   "localId": "2846219",
+   "number": "AN-2130",
+   "displayName": "FREDSGATAN 13 A",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 7073.78,
+    "priceInclVAT": 7073.78
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1001"
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/",
+    "earlyAvailabilityPossible": true,
+    "earlyAvailabilityPossibleFrom": "/Date(1795993200000)/"
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1790076081000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1790076081000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "2 rum och kök",
+    "shortRoomsDisplayName": "2 RK",
+    "area": 58.0,
+    "rooms": 2.0
+   }
+  },
+  {
+   "id": "cMDjyXWtFVkBPgTDFB7X7cKT",
+   "localId": "2845502",
+   "number": "AN-2100",
+   "displayName": "FREDSGATAN 15 A",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 8141.13,
+    "priceInclVAT": 8141.13
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1202"
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/",
+    "earlyAvailabilityPossible": true,
+    "earlyAvailabilityPossibleFrom": "/Date(1793401200000)/"
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1788156424000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1788156424000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "3 rum och kök",
+    "shortRoomsDisplayName": "3 RK",
+    "area": 78.0,
+    "rooms": 3.0
+   }
+  },
+  {
+   "id": "V7FkKYjPjXg97MjxYVDggWhH",
+   "localId": "2833419",
+   "number": "AN-2024",
+   "displayName": "ÖSTRA STORGATAN 17",
+   "type": "residential",
+   "queueType": "residential",
+   "rentalObjectType": "Lägenhet",
+   "sortOrder": "applicationcreated",
+   "process": "Bostad",
+   "pricing": {
+    "price": 9964.97,
+    "priceInclVAT": 9964.97
+   },
+   "location": {
+    "area": {
+     "displayName": "Melins"
+    },
+    "areaPath": [
+     {
+      "id": "8jcgdRtQkryd6VHPFTxFpjGQ",
+      "displayName": "Hallsberg"
+     }
+    ],
+    "officialApartmentNumber": "1003"
+   },
+   "availability": {
+    "availableFrom": "/Date(1798758000000)/",
+    "earlyAvailabilityPossible": false
+   },
+   "publishing": {
+    "publishedFrom": "/Date(1779257291000)/",
+    "publishedTo": "/Date(253402210800000)/"
+   },
+   "application": {
+    "openFrom": "/Date(1779257291000)/",
+    "openTo": "/Date(253402210800000)/"
+   },
+   "size": {
+    "roomsDisplayName": "3 rum och kök",
+    "shortRoomsDisplayName": "3 RK",
+    "area": 78.0,
+    "rooms": 3.0
+   }
+  }
+ ]
+}

@@ -41,7 +41,9 @@ def _fetch_all(sources: Sequence[Source], report: RunReport) -> dict[str, list[L
     for src in sources:
         try:
             listings = src.fetch()
-            if not listings:
+            # Små hyresvärdar har ofta inget ledigt – där kontrollerar parsern i stället
+            # att sidans struktur finns kvar och kastar själv om den inte gör det.
+            if not listings and not getattr(src, "allow_empty", False):
                 raise RuntimeError("0 annonser hittades (trolig layoutändring)")
         except Exception as e:
             log.exception("Källan %s misslyckades", src.name)

@@ -1,0 +1,965 @@
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head>
+<title>Sjöborgs Fastighetsförvaltning</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="ISO-8859-1"/>
+<link rel='stylesheet' href='/portal/templates/bootstrap/css/bootstrap.css?rv=49.0'>
+<link rel='stylesheet' href='/portal/templates/bootstrap/css/bootstrap-responsive.css?rv=49.0'>
+<link rel='stylesheet' href='/portal/templates/bootstrap/css/custom.css?rv=49.0'>
+<link rel=StyleSheet href='/common/portalpic.php?filename=custom.css' type='text/css'/><script src='/static/../include/jquery/jquery.min.js?rv=49.0'></script>
+<script src='/portal/templates//bootstrap/js/bootstrap.js?rv=49.0'></script>
+<script src='/portal/templates//bootstrap/js/custom.js?rv=49.0'></script>
+<script src='/include/common.js?rv=49.0'></script>
+<style type='text/css'>@import url(/include/jscalendar/calendar-win2k-1.css);</style>
+<script src='/include/jscalendar/calendar.js'></script>
+<script src='/include/jscalendar/lang/calendar-sv.js'></script>
+<script src='/include/jscalendar/calendar-setup.js'></script>
+
+<script>
+    function openwww(url) {
+        if (!url) {
+            return;
+        }
+        if (!url.startsWith('http')) {
+            url = 'https://'+url;
+        }
+        window.open(url);
+    }
+
+    document.addEventListener('DOMContentLoaded', function () { // Hindra login-formulär från att stängas vid klick inom formen
+        var loginForm = document.getElementById('loginDropdown');
+
+        if (loginForm) {
+            loginForm.addEventListener('click', function(e) {
+                e.stopPropagation();
+            })
+        }
+    })
+</script>
+
+</head>
+<body>
+    <div id="portalwrapper">
+        <div id="header">
+            <div id="hamburgerMenu">
+                <button type="button" id="hmbBtn" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#hamburgerMenuLinks" aria-expanded="false">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+			            <div id="headerlogo">
+                            </div>
+			            <div id="headerHead" class="">
+                <div class="navbar-brand">Sjöborgs Fastighetsförvaltning</div>            </div>
+                        <div id="headermenu">
+                
+                <div class="collapse navbar-collapse" id="headermenulinks">
+
+                <ul class="nav navbar-nav" id="menulinks">
+                    <li class=''><a class='menulink' href='../common/portal.php?menuid=101&pageid=101'>Start</a><li class=''><a class='menulink' href='../common/portal.php?menuid=105&pageid=112'>Om oss</a><li class='active'><a class='menulink' href='../common/portal.php?menuid=109&pageid=117'>Lediga lägenheter</a>                </ul>
+
+                </div>
+            </div>
+
+            <div id="logindiv">
+
+                                <div id="loginDivBtn">
+                        <button type="button" class="btn btn-default dropdown-toggle" id="loginBtnPortal" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Logga in</button>
+
+                            <!-- Dropdown som visas vid klick på Logga In-knapp. -->
+                        <form class="dropdown-menu p-4 dropdown-menu-right" id="loginDropdown" action='../common/portal.php' method=POST
+                            name="loginform" aria-labelledby="loginBtnPortal">
+
+                            <div class="form-group">
+                                <input class="form-control" type="text" name="username" required placeholder="Användarnamn">
+                            </div>
+                            <div class="form-group">
+                                <input class="form-control" type="password" name="password" required placeholder="Lösenord">
+                            </div>
+                            <div class="form-group">
+                                <button type="submit" name="login" class="btn btn-primary" id="dropdownLoginBtn">Logga in</button>
+                            </div>
+                            <div class="form-group">
+                                <a id='password_reminder' class='pull-right' href='/common/portal.php?menuid=109&pageid=9898&template=bootstrap'>Glömt lösenord?</a>
+                            </div>
+
+                            <div id="horizontalLineLogin"></div>
+
+                            <div class="form-group">
+                                <button class="btn btn-primary" id="bankIDBtn" onClick="onBankidLoginWeb(); return false">Logga in med Bank-ID</button>
+                            </div>
+                        </form>
+
+                    </div>
+
+
+                    
+            </div>
+
+
+        </div> <!-- /.header -->
+        <div class="maincontent">
+
+            <!-- Meny som expanderas vid klick på hamburgerikon på mindre skärmar -->
+            <div id="hamburgerMenuLinks" class="collapse navbar-collapse">
+                <ul class="nav navbar-nav" id="menulinks">
+                    <li class=''><a class='menulink' href='../common/portal.php?menuid=101&pageid=101'>Start</a><li class=''><a class='menulink' href='../common/portal.php?menuid=105&pageid=112'>Om oss</a><li class='active'><a class='menulink' href='../common/portal.php?menuid=109&pageid=117'>Lediga lägenheter</a>                </ul>
+            </div>
+
+                            <div class="container" style="margin-top: 15px;">
+                                        <div class="row" id="menucontent-container">
+                                                <div class="col-md-12" id="content-container">
+                            
+<script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+
+<script type="text/javascript">
+    function indicate_momsfound()
+    {
+        var div = document.getElementById("momsfound");
+        div.innerHTML = "<i>* Periodhyra inkl moms</i>";
+    }
+
+    function toggleListLediga()
+    {
+        const div = document.getElementById("lediga-container");
+        const tablediv = document.getElementById("lediga-table-container");
+        const btn = document.getElementById("view-btn");
+
+        const isTableVisible = tablediv.style.display === "block";
+
+        if (isTableVisible) { // byt till divar
+            tablediv.style.display = "none";
+            div.style.display = "flex";
+            localStorage.setItem("selectedView", "cards")
+
+            btn.classList.remove('active');
+            btn.setAttribute('aria-pressed', false);
+        } else { // byt till tabell
+            div.style.display = "none";
+            tablediv.style.display = "block";
+            localStorage.setItem("selectedView", "table")
+
+            btn.classList.add('active');
+            btn.setAttribute('aria-pressed', true);
+        }
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+        const selectedView = localStorage.getItem("selectedView");
+        const div = document.getElementById("lediga-container");
+        const tablediv = document.getElementById("lediga-table-container");
+        const btn = document.getElementById('view-btn');
+
+        if (selectedView === "table") {
+            div.style.display = "none";
+            tablediv.style.display = "block";
+            btn.classList.add('active');
+            btn.setAttribute('aria-pressed', true);
+        } else {
+            tablediv.style.display = "none";
+            div.style.display = "flex";
+            btn.classList.remove('active');
+            btn.setAttribute('aria-pressed', false);
+        }
+    })
+</script>
+<style>
+</style>
+<h1 class='pageHeadline'>Lediga lägenheter</h1><form action="" name="searchForm" class="form-inline">
+<input type='hidden' id='id_menuid' name='menuid' value="109">
+<input type='hidden' id='id_pageid' name='pageid' value="117">
+<input type='hidden' id='id_template' name='template' value="bootstrap">
+<input type='hidden' id='id_sort' name='sort' value="typ">
+<input type='hidden' id='id_objektstypkod' name='objektstypkod' value="">
+    <div class="form-group-lediga">
+		<div class='selectDiv'><select class='' name='kod' id='id_kod' onChange='this.dataset.chosen = this.value;document.searchForm.submit()'  data-chosen=''>
+<option value='-1' >-- Välj typ --</option>
+<option value='1' >1 Rok</option>
+<option value='8' >1 Rokv</option>
+<option value='9' >1 ½ Rok</option>
+<option value='2' >2 Rok</option>
+<option value='3' >3 Rok</option>
+<option value='4' >4 Rok</option>
+<option value='5' >5 Rok</option>
+<option value='13' >Förråd</option>
+</select>
+<input type='hidden' id='id_old_kod' name='old_kod' value="">
+</div>		<div class='selectDiv'><select class='' name='omrid' id='id_omrid' onChange='this.dataset.chosen = this.value;document.searchForm.submit()'  data-chosen=''>
+<option value='' >-- Välj område --</option>
+<option value='5' >Kumla</option>
+<option value='1' >Örebro - City</option>
+<option value='2' >Örebro - Väster</option>
+<option value='3' >Örebro Ladugårdsänge</option>
+<option value='4' >Örebro Norra Ormesta</option>
+</select>
+<input type='hidden' id='id_old_omrid' name='old_omrid' value="">
+</div>		<div class='selectDiv'><select class='' name='trappor' id='id_trappor' onChange='this.dataset.chosen = this.value;document.searchForm.submit()'  data-chosen=''>
+<option value='' >-- Välj våning --</option>
+<option value='' ></option>
+<option value='Vån 1' >Vån 1</option>
+<option value='Vån 2' >Vån 2</option>
+<option value='Vån 3' >Vån 3</option>
+<option value='Vån 4' >Vån 4</option>
+<option value='Vån 5' >Vån 5</option>
+<option value='Vån 6' >Vån 6</option>
+<option value='Vån 7' >Vån 7</option>
+<option value='Vån 8' >Vån 8</option>
+</select>
+<input type='hidden' id='id_old_trappor' name='old_trappor' value="">
+</div>		<br/><br/>
+		        <div class="textboxDiv ledigaFormDiv">
+        <div class="input-block">
+		<input type=number 
+		       name=maxhyra
+		       placeholder="Maxhyra" 
+		       value=""
+               /></div></div>
+		        <div class="textboxDiv ledigaFormDiv">
+            <div class="input-block">
+		<input type=text 
+		       name=adress
+		       placeholder="Adress" 
+		       value=""
+               /></div></div>
+        <input type="submit" value='Sök' class='btn ledigabtn'/>
+    </div>
+<p><div id=momsfound></div></p>
+</form>
+
+<button class="split-btn" id="view-btn" onclick="toggleListLediga()">
+    <div class="left">
+        <div></div><div></div><div></div>
+        <div></div><div></div><div></div>
+    </div>
+    <div class="right">
+        <span></span><span></span><span></span><span></span>
+    </div>
+</button>
+
+
+<div id="lediga-container">
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1354&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1354&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">1 Rok | 35 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 263,27</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1355&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1355&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">1 Rok | 35 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 263,27</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1361&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1361&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">1 Rok | 35 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 263,27</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-02-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1069&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1069&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Lövstagatan 11 C | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 34 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Lövstagatan 11 C, 70356 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 5 859,59</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1425&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1425&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Norrgatan 39 B | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 54 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Norrgatan 39 B, 70356 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 724,56</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1426&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1426&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Norrgatan 39 B | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 45 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Norrgatan 39 B, 70356 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 5 621,24</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=45&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=45&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegelgatan 6 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 41 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegelgatan 6, 70341 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 124,46</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1192&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1192&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegelgatan 6 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 35 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegelgatan 6, 70341 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 773,21</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1439&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1439&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegnérgatan 26 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 37 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegnérgatan 26, 70355 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 5 502,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1451&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1451&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegnérgatan 28 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 21 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegnérgatan 28, 70355 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 3 628,48</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-02-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1456&amp;raknare=&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='../../images/byggnad.jpg' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegnérgatan 28 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 36 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegnérgatan 28, 70355 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 4 885,25</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-04-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1449&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1449&amp;raknare=1&amp;byggnadsid=' >
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegnérgatan 30 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 Rok | 34 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegnérgatan 30, 70355 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 5 289,80</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1566&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1566&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">1 Rok | 41 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 4 883,29</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-02-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1519&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1519&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">1 Rokv | 36 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 5 992,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1604&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1604&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 4 | Örebro - City</p>
+                                            <p class="lediga-object-text">1 Rokv | 36 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 4, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 4 667,29</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1055&amp;raknare=&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='../../images/byggnad.jpg'  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Hagagatan 7 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">1 ½ Rok | 75 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Hagagatan 7, 70142 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 8 991,44</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=414&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=414&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Studievägen 20 | Örebro Ladugårdsänge</p>
+                                            <p class="lediga-object-text">1 ½ Rok | 40 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Studievägen 20, 70217 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 266,89</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=13&amp;raknare=2&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=13&amp;raknare=2&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Hertig Karls Allé 69 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">2 Rok | 44.1 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Hertig Karls Allé 69, 70349 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 395,38</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=4&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=4&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Hertig Karls Allé 71 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">2 Rok | 44.1 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Hertig Karls Allé 71, 70349 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 395,38</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=162&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=162&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Jakobsgatan 26 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">2 Rok | 69 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Jakobsgatan 26, 70354 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 8 381,79</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-02-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1350&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1350&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">2 Rok | 44 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 624,18</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1364&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1364&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">2 Rok | 44 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 624,18</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-02-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1365&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1365&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Ladviksgatan 40 | Örebro Norra Ormesta</p>
+                                            <p class="lediga-object-text">2 Rok | 44 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Ladviksgatan 40, 70287 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 624,18</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1114&amp;raknare=2&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1114&amp;raknare=2&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Norra Kungsvägen 22 | Kumla</p>
+                                            <p class="lediga-object-text">2 Rok | 51 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Norra Kungsvägen 22, 69231 Kumla</p>
+                                                <p class="lediga-object-text">Periodhyra: 8 083,08</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=447&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=447&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Studievägen 24 | Örebro Ladugårdsänge</p>
+                                            <p class="lediga-object-text">2 Rok | 59 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Studievägen 24, 70217 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 9 424,29</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1452&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1452&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tegnérgatan 28 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">2 Rok | 66 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tegnérgatan 28, 70355 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 940,55</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1534&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1534&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">2 Rok | 58 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 389,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1575&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1575&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 4 | Örebro - City</p>
+                                            <p class="lediga-object-text">2 Rok | 68 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 4, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 9 964,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1580&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1580&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 4 | Örebro - City</p>
+                                            <p class="lediga-object-text">2 Rok | 58 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 4, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 6 380,83</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1619&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1619&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 4 | Örebro - City</p>
+                                            <p class="lediga-object-text">2 Rok | 68 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 4, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 9 468,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=717&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=717&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Östra Drottninggatan 13 | Kumla</p>
+                                            <p class="lediga-object-text">2 Rok | 67 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Östra Drottninggatan 13, 69231 Kumla</p>
+                                                <p class="lediga-object-text">Periodhyra: 9 258,70</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=720&amp;raknare=2&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=720&amp;raknare=2&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Östra Drottninggatan 13 | Kumla</p>
+                                            <p class="lediga-object-text">2 Rok | 66 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Östra Drottninggatan 13, 69231 Kumla</p>
+                                                <p class="lediga-object-text">Periodhyra: 9 176,41</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=448&amp;raknare=2&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=448&amp;raknare=2&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Studievägen 24 | Örebro Ladugårdsänge</p>
+                                            <p class="lediga-object-text">3 Rok | 86 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Studievägen 24, 70217 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 12 501,03</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1520&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1520&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">3 Rok | 76 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 7 874,24</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=708&amp;raknare=2&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=708&amp;raknare=2&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Östra Drottninggatan 11 | Kumla</p>
+                                            <p class="lediga-object-text">3 Rok | 82 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Östra Drottninggatan 11, 69231 Kumla</p>
+                                                <p class="lediga-object-text">Periodhyra: 10 911,76</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=721&amp;raknare=&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='../../images/byggnad.jpg'  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Östra Drottninggatan 13 | Kumla</p>
+                                            <p class="lediga-object-text">3 Rok | 82 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Östra Drottninggatan 13, 69231 Kumla</p>
+                                                <p class="lediga-object-text">Periodhyra: 10 911,76</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1563&amp;raknare=&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='../../images/byggnad.jpg'  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">4 Rok | 90 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 12 372,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-03-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1602&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=1602&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 4 | Örebro - City</p>
+                                            <p class="lediga-object-text">4 Rok | 90 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 4, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 12 312,00</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    2027-01-01                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=282&amp;raknare=1&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='/portal/filer/publikbild.php?hoid=282&amp;raknare=1&amp;byggnadsid='  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Väståstrand 2 | Örebro - Väster</p>
+                                            <p class="lediga-object-text">5 Rok | 198 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Väståstrand 2, 70232 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 20 122,94</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    
+        <div class="lediga-objects">
+            <div class="lediga-object">
+                <a class="lediga-object-link" href='/common/portal.php?menuid=109&amp;pageid=117&amp;template=bootstrap&amp;hoid=1655&amp;raknare=&amp;kod=&amp;omrid=&amp;maxhyra=&amp;adress=&amp;trappor=&amp;objektstypkod=&amp;pageno=1&amp;sort=typ&amp;objektstypkod='></a>
+                <div class="lediga-object-picholder">
+                                        <img class="lediga-object-pic" src='../../images/byggnad.jpg'  loading='lazy'>
+                </div>
+                <div class="lediga-object-info">
+                                        <p class="lediga-object-headline">Tunnbindargränd 2 | Örebro - City</p>
+                                            <p class="lediga-object-text">Förråd | 9 m<sup>2</sup></p>
+                                        <p class="lediga-object-text">Tunnbindargränd 2, 70223 Örebro</p>
+                                                <p class="lediga-object-text">Periodhyra: 327,74</p>
+                                                                <p class="lediga-object-text lediga-object-tillganglig">Tillgänglig:
+                    Omgående                    </p>
+                                    </div>
+            </div>
+        </div>
+    <!-- Slut foreach-loop -->
+</div>
+
+<div id="lediga-table-container">
+    <table width="100%">
+    <tr><td>
+    <table class="datatable table">
+    <thead>
+    <tr>
+    			<th width='20%'  class=''><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=typ' class='th'>Typ</a></th>
+			<th width='10%'  class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=antalrum' class='th'>Rum</a></th>
+			<th width='5%'  class=''><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=arealokal' class='th'>Area</a></th>
+			<th width='40%'  class=''><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=adress' class='th'>Adress</a></th>
+			<th width='30%'  class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=omrid' class='th'>Område</a></th>
+			<th width='15%'  class=''><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=bashyra' class='th'>Periodhyra</a></th>
+			<th width='10%'  class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&sort=vaning' class='th'>Våning</a></th>
+			<th width='10%'  class='hidden-phone text-nowrap'>Tillgänglig</th>
+			<th width='10%'  class='hidden-phone'>Karta</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, odd'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1354&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1354&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>35 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1354&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Ladviksgatan 40</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1354&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro Norra Ormesta</a></td><td align=right style='text-align:right' nowrap>6 263,27</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 2</td><td class='hidden-phone' nowrap>Omgående</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Ladviksgatan%2B40%2B70287%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, even'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1355&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1355&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>35 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1355&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Ladviksgatan 40</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1355&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro Norra Ormesta</a></td><td align=right style='text-align:right' nowrap>6 263,27</td><td style='text-align:center' class='hidden-phone' nowrap></td><td class='hidden-phone' nowrap>Omgående</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Ladviksgatan%2B40%2B70287%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, odd'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1361&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1361&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>35 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1361&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Ladviksgatan 40</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1361&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro Norra Ormesta</a></td><td align=right style='text-align:right' nowrap>6 263,27</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 3</td><td class='hidden-phone' nowrap>2027-02-01</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Ladviksgatan%2B40%2B70287%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, even'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1069&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1069&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>34 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1069&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Lövstagatan 11 C</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1069&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>5 859,59</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 3</td><td class='hidden-phone' nowrap>Omgående</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=L%C3%B6vstagatan%2B11%2BC%2B70356%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, odd'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1425&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1425&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>54 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1425&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Norrgatan 39 B</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1425&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>6 724,56</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 1</td><td class='hidden-phone' nowrap>2027-01-01</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Norrgatan%2B39%2BB%2B70356%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, even'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1426&raknare=2&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1426&raknare=2&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>45 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1426&raknare=2&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Norrgatan 39 B</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1426&raknare=2&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>5 621,24</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 1</td><td class='hidden-phone' nowrap>Omgående</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Norrgatan%2B39%2BB%2B70356%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, odd'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=45&raknare=5&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=45&raknare=5&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>41 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=45&raknare=5&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Tegelgatan 6</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=45&raknare=5&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>7 124,46</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 3</td><td class='hidden-phone' nowrap>Omgående</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Tegelgatan%2B6%2B70341%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, even'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1192&raknare=3&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1192&raknare=3&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>35 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1192&raknare=3&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Tegelgatan 6</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1192&raknare=3&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>6 773,21</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 3</td><td class='hidden-phone' nowrap>2027-01-01</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Tegelgatan%2B6%2B70341%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, odd'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1439&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1439&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>37 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1439&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Tegnérgatan 26</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1439&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>5 502,00</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 3</td><td class='hidden-phone' nowrap>2027-01-01</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Tegn%C3%A9rgatan%2B26%2B70355%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr><tr onMouseOver='onHover(this, true)' onMouseOut='onHover(this, false)' class='tr_other, even'><td nowrap>1 Rok</td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1451&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>1</a></td><td align=right nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1451&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>21 m<sup>2</sup></a>&nbsp;</td><td nowrap><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1451&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Tegnérgatan 28</a></td><td nowrap class='hidden-phone'><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&hoid=1451&raknare=1&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=1&sort=typ&objektstypkod='>Örebro - Väster</a></td><td align=right style='text-align:right' nowrap>3 628,48</td><td style='text-align:center' class='hidden-phone' nowrap>Vån 1</td><td class='hidden-phone' nowrap>2027-02-01</td><td nowrap align=center class='hidden-phone'><a target='_blank' href='https://www.google.com/maps/search/?api=1&query=Tegn%C3%A9rgatan%2B28%2B70355%2B%C3%96REBRO'><img width=16 height=16 src='../extern/lediga/earth_location.png' border=0></img></a></td></tr>    </tbody>
+    </table>
+    </td></tr>
+    <tr><td align="center">
+    <nav><ul class='pagination'>
+<li class=disabled><a>&laquo;</a></li></li><li class=active><a>1</a></li><li><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=2'>2</a></li><li><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=3'>3</a></li><li><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=4'>4</a></li><li><a href='/common/portal.php?menuid=109&pageid=117&template=bootstrap&kod=&omrid=&maxhyra=&adress=&trappor=&objektstypkod=&pageno=2'>&raquo;</a></li></ul></nav>
+    </td></tr></table>
+</div>                        </div>
+                    </div>
+                    <div class="row">
+                                            </div>
+
+                </div>  <!-- /.container  -->
+
+
+                    </div> <!-- maincontent -->
+        <footer><ul class='footer'><li>Sjöborgs Fastighetsförvaltning</li><li class='muted'>&middot;</li><li>556045-9520</li></ul></footer>
+
+        </div> <!-- portalwrapper -->
+</body>
+</html>

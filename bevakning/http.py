@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import logging
 import time
-from typing import Callable
+from typing import Any, Callable
 from urllib.parse import urlsplit
 
 import httpx
@@ -59,5 +59,9 @@ class PoliteClient:
     def get_text(self, url: str) -> str:
         return self._request("GET", url).text
 
-    def post_json(self, url: str, payload: dict) -> None:
-        self._request("POST", url, json=payload)
+    def get_json(self, url: str) -> Any:
+        return self._request("GET", url).json()
+
+    def post_json(self, url: str, payload: dict) -> Any:
+        resp = self._request("POST", url, json=payload)
+        return resp.json() if "json" in resp.headers.get("content-type", "") else None

@@ -11,6 +11,8 @@ class Source(Protocol):
     label: str          # visningsnamn i notiser, t.ex. "ÖBO"
     is_aggregator: bool  # True för t.ex. Boio; hyresvärdens egen källa vinner vid dubbletter
     search_url: str     # länk till källans sökresultat (för samlade notiser)
+    # Valfritt: allow_empty = True betyder att 0 annonser är normalt (små hyresvärdar).
+    # Då måste fetch() själv kasta om sidans struktur inte känns igen.
 
     def fetch(self) -> list[Listing]:
         """Hämtar alla aktuella annonser. Får kasta undantag vid fel."""
