@@ -1004,6 +1004,10 @@
    "first_seen": "2026-12-20",
    "fp": "karlsdalsallén 56d|3|12283"
   },
+  "homeq:297558": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 37|2|7804"
+  },
   "homeq:297563": {
    "first_seen": "2026-12-20",
    "fp": "termikgatan 39|1|6289"
@@ -1123,6 +1127,46 @@
   "homeq:300309": {
    "first_seen": "2026-12-20",
    "fp": "ekersgatan 21|2|8897"
+  },
+  "homeq:301111": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 3|3|12543"
+  },
+  "homeq:301112": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 15b|3|11236"
+  },
+  "homeq:301119": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 5e|1|6404"
+  },
+  "homeq:301121": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 15c|2|8187"
+  },
+  "homeq:301123": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 1d|2|8214"
+  },
+  "homeq:301124": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 15a|2|8214"
+  },
+  "homeq:301125": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 1c|2|8187"
+  },
+  "homeq:301126": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 15g|2|8187"
+  },
+  "homeq:301129": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 17|2|11256"
+  },
+  "homeq:301132": {
+   "first_seen": "2026-12-21",
+   "fp": "termikgatan 15g|2|8178"
   },
   "husherren:1108-2": {
    "first_seen": "2026-12-20",
@@ -1363,6 +1407,10 @@
   "melins:AN-2205": {
    "first_seen": "2026-12-20",
    "fp": "skolmästaregatan 3b|2|7010"
+  },
+  "melins:AN-2208": {
+   "first_seen": "2026-12-21",
+   "fp": "vasatorget 1|3|10449"
   },
   "obo:AN-20469": {
    "first_seen": "2026-11-17",
@@ -3168,6 +3216,10 @@
    "first_seen": "2026-12-13",
    "fp": "varbergagatan 9|3|8772"
   },
+  "obo:AN-25377": {
+   "first_seen": "2026-12-21",
+   "fp": "varberga torg 5|3|12667"
+  },
   "obo:AN-25385": {
    "first_seen": "2026-12-04",
    "fp": "majorsgatan 2|3|8338"
@@ -3840,6 +3892,10 @@
    "first_seen": "2026-12-16",
    "fp": "norrbygatan 14|2|7976"
   },
+  "obo:AN-25746": {
+   "first_seen": "2026-12-21",
+   "fp": "höglundagatan 24|4|13274"
+  },
   "obo:AN-25748": {
    "first_seen": "2026-12-16",
    "fp": "honolulugatan 6|3|12179"
@@ -3931,6 +3987,18 @@
   "obo:AN-25902": {
    "first_seen": "2026-12-18",
    "fp": "höglundagatan 40|3|11251"
+  },
+  "obo:AN-25986": {
+   "first_seen": "2026-12-21",
+   "fp": "tunnbindargränd 11|3|10919"
+  },
+  "obo:AN-25987": {
+   "first_seen": "2026-12-21",
+   "fp": "aspnäsgatan 11|3|12900"
+  },
+  "obo:AN-25988": {
+   "first_seen": "2026-12-21",
+   "fp": "drottninggatan 54|2|7448"
   },
   "op:136": {
    "first_seen": "2026-12-20",
