@@ -1208,6 +1208,10 @@
    "first_seen": "2026-12-20",
    "fp": "sveaparken 16b|1|5219"
   },
+  "husherren:3503-1": {
+   "first_seen": "2026-12-21",
+   "fp": "lillbackavägen 3a|3|10514"
+  },
   "husherren:3577-1": {
    "first_seen": "2026-12-20",
    "fp": "ekersg 15|2|12800"
@@ -2607,6 +2611,10 @@
   "obo:AN-24954": {
    "first_seen": "2026-12-18",
    "fp": "lyrikgatan 3c|2|8696"
+  },
+  "obo:AN-24955": {
+   "first_seen": "2026-12-21",
+   "fp": "lyrikgatan 4b|2|8983"
   },
   "obo:AN-24956": {
    "first_seen": "2026-11-23",
@@ -4167,6 +4175,8 @@
  },
  "version": 1,
  "warnings": {
-  "boio": "2026-11-18T11:29:08+00:00"
+  "alvar": "2026-12-21T07:25:35+00:00",
+  "boio": "2026-11-18T11:29:08+00:00",
+  "gortz": "2026-12-21T07:25:35+00:00"
  }
 }
