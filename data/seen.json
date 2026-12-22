@@ -176,6 +176,10 @@
    "first_seen": "2026-11-26",
    "fp": "järnvägsgatan 17|4|13322"
   },
+  "boio:asplunds-fastigheter-momentum:X6vBKxcmMTGWWyH9tmkVvwj6": {
+   "first_seen": "2026-12-22",
+   "fp": "järnvägsgatan 28a|2|9821"
+  },
   "boio:asplunds-fastigheter-momentum:YqcpwGV98j76RbD6B8QfV9C7": {
    "first_seen": "2026-12-04",
    "fp": "köpmangatan 13a|2|8554"
@@ -356,6 +360,14 @@
    "first_seen": "2026-11-13",
    "fp": "tegnérgatan 23|2|7200"
   },
+  "boio:heimstaden-direct:1406100-1303": {
+   "first_seen": "2026-12-22",
+   "fp": "tegnérgatan 23|2|7358"
+  },
+  "boio:heimstaden-direct:1406100-1304": {
+   "first_seen": "2026-12-22",
+   "fp": "tegnérgatan 23|1|3617"
+  },
   "boio:k-fastigheter:2141-1009": {
    "first_seen": "2026-11-24",
    "fp": "charkmästargatan 18|2|10990"
@@ -467,6 +479,14 @@
   "boio:lansgarden-vitec:1003-0115": {
    "first_seen": "2026-11-12",
    "fp": "slussgatan 4|1|5714"
+  },
+  "boio:lansgarden-vitec:1003-0125": {
+   "first_seen": "2026-12-22",
+   "fp": "slussgatan 8|2|?"
+  },
+  "boio:lansgarden-vitec:1003-0209": {
+   "first_seen": "2026-12-22",
+   "fp": "wadköpingsvägen 23|1|4722"
   },
   "boio:lansgarden-vitec:1003-0320": {
    "first_seen": "2026-12-11",
@@ -616,6 +636,10 @@
    "first_seen": "2026-11-12",
    "fp": "hagagatan 30b|2|8588"
   },
+  "boio:soderberg-fastigheter-momentum:fFbCG48cGhBg8hqthWcDCQQC": {
+   "first_seen": "2026-12-22",
+   "fp": "hagagatan 30a|2|8847"
+  },
   "boio:soderberg-fastigheter-momentum:gTtr7QxJH9twMXGRpqMDtwkR": {
    "first_seen": "2026-11-21",
    "fp": "faktorigatan 11|1|5948"
@@ -627,6 +651,10 @@
   "boio:soderberg-fastigheter-momentum:gyRDqH7dcR8CG77hcBRBrGvg": {
    "first_seen": "2026-11-12",
    "fp": "hagagatan 30a|2|8357"
+  },
+  "boio:soderberg-fastigheter-momentum:h4W6TdY4wdGGyHqBjvRY4Wcm": {
+   "first_seen": "2026-12-22",
+   "fp": "kumlavägen 106|5|13131"
   },
   "boio:soderberg-fastigheter-momentum:hKCyVhmRc794kPyp8xcWy8w7": {
    "first_seen": "2026-11-12",
