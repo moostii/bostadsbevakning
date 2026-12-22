@@ -1196,6 +1196,10 @@
    "first_seen": "2026-12-21",
    "fp": "termikgatan 15g|2|8178"
   },
+  "homeq:301262": {
+   "first_seen": "2026-12-22",
+   "fp": "phragménsvägen 10|1|4715"
+  },
   "husherren:1108-2": {
    "first_seen": "2026-12-20",
    "fp": "mejeritorget 12a|4|14748"
@@ -1420,6 +1424,10 @@
    "first_seen": "2026-12-20",
    "fp": "termikgatan 33|2|9873"
   },
+  "k2a:whWqxdXGqJxDt7DVwHmcwFH6": {
+   "first_seen": "2026-12-22",
+   "fp": "karlsdalsallén 31|1.5|6417"
+  },
   "melins:AN-2172": {
    "first_seen": "2026-12-20",
    "fp": "jakobsgatan 3|1|4352"
@@ -1439,6 +1447,10 @@
   "melins:AN-2208": {
    "first_seen": "2026-12-21",
    "fp": "vasatorget 1|3|10449"
+  },
+  "melins:AN-2209": {
+   "first_seen": "2026-12-22",
+   "fp": "hjortstorpsvägen 5b|3|11466"
   },
   "obo:AN-20469": {
    "first_seen": "2026-11-17",
@@ -4159,6 +4171,10 @@
   "sjoborgs:1069-1": {
    "first_seen": "2026-12-20",
    "fp": "lövstagatan 11c|1|5860"
+  },
+  "sjoborgs:1079-1": {
+   "first_seen": "2026-12-22",
+   "fp": "lövstagatan 9a|1|5946"
   },
   "sjoborgs:1192-3": {
    "first_seen": "2026-12-20",
