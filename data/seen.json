@@ -1200,6 +1200,14 @@
    "first_seen": "2026-12-22",
    "fp": "phragménsvägen 10|1|4715"
   },
+  "homeq:301397": {
+   "first_seen": "2026-12-22",
+   "fp": "karlsdalsallén 41|1|7178"
+  },
+  "homeq:301417": {
+   "first_seen": "2026-12-22",
+   "fp": "karldalsallén 39|3|11680"
+  },
   "husherren:1108-2": {
    "first_seen": "2026-12-20",
    "fp": "mejeritorget 12a|4|14748"
@@ -1263,6 +1271,10 @@
   "husherren:2946-1": {
    "first_seen": "2026-12-20",
    "fp": "ålholmsgatan 4|1|5410"
+  },
+  "husherren:2958-1": {
+   "first_seen": "2026-12-22",
+   "fp": "ålholmsgatan 6|2|7947"
   },
   "husherren:2974-1": {
    "first_seen": "2026-12-20",
@@ -1815,6 +1827,10 @@
   "obo:AN-24173": {
    "first_seen": "2026-12-19",
    "fp": "krönikegatan 26b|3|10715"
+  },
+  "obo:AN-24174": {
+   "first_seen": "2026-12-22",
+   "fp": "krönikegatan 10c|2|9342"
   },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
@@ -3052,6 +3068,10 @@
    "first_seen": "2026-12-20",
    "fp": "varbergagatan 50|3|9203"
   },
+  "obo:AN-25252": {
+   "first_seen": "2026-12-22",
+   "fp": "varbergagatan 97|3|10868"
+  },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 131|3|9565"
@@ -3111,6 +3131,10 @@
   "obo:AN-25307": {
    "first_seen": "2026-12-13",
    "fp": "visgatan 2b|2|8379"
+  },
+  "obo:AN-25310": {
+   "first_seen": "2026-12-22",
+   "fp": "visgatan 15b|3|11493"
   },
   "obo:AN-25313": {
    "first_seen": "2026-12-03",
@@ -4043,6 +4067,34 @@
   "obo:AN-25988": {
    "first_seen": "2026-12-21",
    "fp": "drottninggatan 54|2|7448"
+  },
+  "obo:AN-26065": {
+   "first_seen": "2026-12-22",
+   "fp": "versgatan 22a|2|7375"
+  },
+  "obo:AN-26071": {
+   "first_seen": "2026-12-22",
+   "fp": "strofgatan 11a|4|7782"
+  },
+  "obo:AN-26093": {
+   "first_seen": "2026-12-22",
+   "fp": "aspnäsgatan 7|1|7329"
+  },
+  "obo:AN-26099": {
+   "first_seen": "2026-12-22",
+   "fp": "örnsköldsgatan 147|3|12781"
+  },
+  "obo:AN-26104": {
+   "first_seen": "2026-12-22",
+   "fp": "ekängsgatan 25|2|7911"
+  },
+  "obo:AN-26108": {
+   "first_seen": "2026-12-22",
+   "fp": "tybblegatan 52|2|6911"
+  },
+  "obo:AN-26110": {
+   "first_seen": "2026-12-22",
+   "fp": "tybblegatan 20|3|8062"
   },
   "op:136": {
    "first_seen": "2026-12-20",
