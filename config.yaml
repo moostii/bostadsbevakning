@@ -1,7 +1,11 @@
 # Filter för bostadsbevakningen. Ändra värdena och committa – nästa körning använder dem.
 # Sätt ett värde till null (eller ta bort raden) för att stänga av den gränsen.
 
-areas: []          # tom lista = hela Örebro. Bara centrum: [Centrum, Central, City]
+areas:            # matchas skiftlägesokänsligt mot område OCH adress; tom lista = hela Örebro
+  - Centrum       # ÖBO: "Centrum Söder …", HomeQ: inom 1,2 km från Stortorget
+  - Central       # "Centralt väster", "Centralt Norr", "Centrala väster", "Centrala Örebro"
+  - City          # Boio: "City/Centrum", Sjöborgs: "Örebro - City"
+# Annonser som saknar område (Melins, K2A, Behrn, Ivarssons, Görtz m.fl.) släpps igenom med "⚠️ område okänt".
 exclude_areas:     # matchas mot område OCH adress
   - Student        # Husherrens studentområde (studentbostäder har särskilda krav)
   - Brevens bruk   # Örebro kommun men 35 km från stan (HomeQ)

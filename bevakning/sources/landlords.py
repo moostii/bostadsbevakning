@@ -7,6 +7,7 @@ inget ledigt.
 """
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
 from typing import Callable
@@ -137,33 +138,47 @@ def parse_behrn(html: str) -> list[Listing]:
     return out
 
 
-def parse_gortz(html: str) -> list[Listing]:
+def parse_prislista(html: str, *, name: str, landlord: str, page_url: str) -> list[Listing]:
+    """Tabellen "prislista-table" (samma webbyrå bakom Görtz och In Frigore)."""
     tree = HTMLParser(html)
-    _require(tree, "table#prislista-table", "Görtz")
+    _require(tree, "table#prislista-table", landlord)
     table = tree.css_first("table#prislista-table")
     headers = [_clean(th.text()).casefold() for th in table.css("thead th")]
     col = {h: i for i, h in enumerate(headers) if h}
     if not {"rum", "boarea", "hyra", "inflytt", "adress"} <= set(col):
-        raise ValueError(f"Görtz: oväntade kolumner {headers}")
+        raise ValueError(f"{landlord}: oväntade kolumner {headers}")
     out = []
     for row in table.css("tbody tr"):
         cells = [_clean(td.text()) for td in row.css("td")]
-        if len(cells) < len(headers):
+        if len(cells) < len(col):
             continue
-        status = cells[-1].casefold()
+        status = cells[-1].casefold() if len(cells) > len(col) else ""
         if any(w in status for w in ("uthyrd", "kontrakt", "reserv")):
             continue
-        address = cells[col["adress"]].removesuffix(", Örebro")
-        lgh = (row.attributes.get("data-lghnr") or "").strip("_") or cells[col.get("lgh nr", 0)]
+        address = cells[col["adress"]]
+        if "," in address and not address.casefold().endswith("örebro"):
+            continue  # annan ort (In Frigore har även Eskilstuna)
+        address = re.sub(r",\s*Örebro$", "", address)
+        lgh = (row.attributes.get("data-lghnr") or "").strip("_") or (
+            cells[col["lgh nr"]] if "lgh nr" in col else address)
         out.append(Listing(
-            id=f"gortz:{lgh}", source="gortz",
-            url=row.attributes.get("data-permalink") or "https://gortzfastigheter.se/hyresledigt/",
+            id=f"{name}:{lgh}", source=name,
+            url=row.attributes.get("data-permalink") or page_url,
             address=address, area=None, rooms=_rooms(cells[col["rum"]]),
             size_m2=_number(cells[col["boarea"]]), rent_sek=_rent(cells[col["hyra"]]),
-            move_in=cells[col["inflytt"]] or None, apply_by=None, landlord="Görtz",
+            move_in=cells[col["inflytt"]] or None, apply_by=None, landlord=landlord,
             text=" ".join(cells),
         ))
     return out
+
+
+def parse_gortz(html: str) -> list[Listing]:
+    return parse_prislista(html, name="gortz", landlord="Görtz", page_url="https://gortzfastigheter.se/hyresledigt/")
+
+
+def parse_infrigore(html: str) -> list[Listing]:
+    return parse_prislista(html, name="infrigore", landlord="In Frigore",
+                           page_url="https://infrigore.se/lediga-lagenheter-orebro/")
 
 
 def parse_op(html: str) -> list[Listing]:
@@ -271,6 +286,211 @@ def enrich_aqv(listing: Listing, html: str) -> None:
     listing.text = " ".join([listing.text or "", *lines[:60]])
 
 
+# ---------- hyresvärdar som sällan har något ledigt ----------
+# Listorna är ofta tomma. Parsern kontrollerar då bara att sidans struktur finns kvar.
+# Annonskorten tolkas generöst: det som inte går att läsa ut blir ⚠️ i notisen.
+
+_SIZE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:m²|m2|kvm)", re.I)
+_RENT_RE = re.compile(r"(\d[\d .]*\d)\s*(?::-|kr)", re.I)
+_ADDR_RE = re.compile(r"\b[A-ZÅÄÖÉ][a-zåäöé]+(?:[ -][A-ZÅÄÖÉa-zåäöé][a-zåäöé.]+)*\s\d+(?:\s?[A-Z]\b)?")
+
+
+def _card(lines: list[str], *, name: str, landlord: str, url: str, key: str | None = None) -> Listing:
+    """En annons ur fri text (annonskort, tabellrad)."""
+    text = " · ".join(lines)
+    m_size = _SIZE_RE.search(text)
+    rents = [_rent(m.group(1)) for m in _RENT_RE.finditer(text)]
+    rents = [r for r in rents if r and r >= 1000]
+    m_addr = _ADDR_RE.search(text)
+    move = re.search(r"(?:tillträde|inflytt|ledig från|ledig)\s*:?\s*([^·]+)", text, re.I)
+    address = _clean(m_addr.group(0)) if m_addr else (lines[0] if lines else landlord)
+    ident = key or hashlib.sha1(_clean(text).casefold().encode()).hexdigest()[:12]
+    return Listing(
+        id=f"{name}:{ident}", source=name, url=url, address=address, area=None,
+        rooms=_rooms(text), size_m2=float(m_size.group(1).replace(",", ".")) if m_size else None,
+        rent_sek=rents[0] if rents else None, move_in=_clean(move.group(1)) if move else None,
+        apply_by=None, landlord=landlord, text=text,
+    )
+
+
+def parse_karaffen_list(html: str) -> list[str]:
+    """Hyresledigt-sidan visar fastigheter med något ledigt; vi tar de som har bostad."""
+    tree = HTMLParser(html)
+    _require(tree, ".section-fastigheter", "Karaffen")
+    urls = []
+    for item in tree.css(".fastigheter-item"):
+        if "bostad" not in (item.attributes.get("data-filtertyp") or "").split():
+            continue
+        a = item.css_first("a")
+        if a and a.attributes.get("href"):
+            urls.append(a.attributes["href"])
+    return urls
+
+
+def parse_karaffen_property(html: str, url: str) -> list[Listing]:
+    tree = HTMLParser(html)
+    title = tree.css_first("h1.entry-title")
+    if title is None:
+        raise ValueError(f"Karaffen: känner inte igen fastighetssidan {url}")
+    street = _clean(title.text())
+    slug = urlsplit(url).path.strip("/").rsplit("/", 1)[-1]
+    out = []
+    for item in tree.css(".hyresledigt-list .item"):
+        lgh = _clean(item.css_first(".title").text()) if item.css_first(".title") else ""
+        lines = [_clean(x) for p in item.css("p") for x in p.text(separator="\n").split("\n")]
+        lines = [x for x in lines if x and x != "Intresseanmälan"]
+        if not _is_home(" ".join(lines)) or not _rooms(" ".join(lines)):
+            continue  # lokal/förråd i samma fastighet
+        l = _card(lines, name="karaffen", landlord="Karaffen", url=url, key=f"{slug}-{lgh or len(out)}")
+        l.address = street
+        l.move_in = _labelled(lines, "Tillträde") or l.move_in
+        l.rent_sek = _rent(_labelled(lines, "Hyra")) or l.rent_sek
+        out.append(l)
+    return out
+
+
+def parse_jebygg(html: str) -> list[Listing]:
+    """Lista med rubriker ("Skolgatan 16 B, 3 ROK i Örebro"); hyra och yta i enrich_jebygg()."""
+    tree = HTMLParser(html)
+    _require(tree, ".jet-woo-products", "JE bygg")
+    out = []
+    for item in tree.css(".jet-woo-products__item"):
+        link = item.css_first(".jet-woo-product-title a")
+        if link is None:
+            continue
+        title = _clean(link.text())
+        if "student" in title.casefold() or not _is_home(title):
+            continue
+        address = re.split(r",|\s+\d+\s*ROK", title, maxsplit=1, flags=re.I)[0].strip()
+        out.append(Listing(
+            id=f"jebygg:{item.attributes.get('data-product-id') or title}", source="jebygg",
+            url=link.attributes.get("href") or "", address=address, area=None, rooms=_rooms(title),
+            size_m2=None, rent_sek=None, move_in=None, apply_by=None, landlord="JE bygg", text=title,
+        ))
+    return out
+
+
+def enrich_jebygg(listing: Listing, html: str) -> None:
+    tree = HTMLParser(html)
+    body = tree.css_first("main") or tree.body
+    lines = [_clean(x) for x in (body.text(separator="\n") if body else "").split("\n")]
+    lines = [x for x in lines if x]
+    def after(label: str) -> str | None:
+        for i, x in enumerate(lines[:-1]):
+            if x.casefold().rstrip(":") == label.casefold():
+                return lines[i + 1]
+        return None
+    listing.size_m2 = _number(after("Yta")) or listing.size_m2
+    listing.rent_sek = _rent(after("Månadshyra")) or listing.rent_sek
+    listing.move_in = after("Inflytt") or listing.move_in
+    listing.rooms = _rooms(after("Antal rum")) or listing.rooms
+    listing.text = " ".join([listing.text or "", *lines[:80]])
+
+
+def parse_kornboden(html: str) -> list[Listing]:
+    """Squarespace-blogg: varje ledig lägenhet är ett inlägg under /lediga-lgh-orebro/."""
+    tree = HTMLParser(html)
+    _require(tree, ".blog-list", "Kornboden")
+    out = []
+    for art in tree.css(".blog-list article"):
+        link = art.css_first(".blog-title a")
+        if link is None:
+            continue
+        href = link.attributes.get("href") or ""
+        lines = [_clean(link.text())]
+        excerpt = art.css_first(".blog-excerpt")
+        if excerpt:
+            lines.append(_clean(excerpt.text()))
+        cats = [_clean(c.text()) for c in art.css(".blog-meta-primary .blog-categories")]
+        if cats and "lägenhet" not in " ".join(cats).casefold():
+            continue
+        title = lines[0]  # "2:a - Sundbyvägen 28, Strängnäs"
+        l = _card(lines + cats, name="kornboden", landlord="Kornboden",
+                  url=urljoin("https://www.kornbodenfastigheter.se/", href),
+                  key=urlsplit(href).path.strip("/").rsplit("/", 1)[-1])
+        m = re.match(r"\s*(\d+(?:[.,]5)?)\s*:\s*[ao]\b", title)
+        if m:
+            l.rooms = float(m.group(1).replace(",", "."))
+        parts = re.split(r"\s+[–-]\s+", title, maxsplit=1)
+        if len(parts) == 2:
+            l.address = re.sub(r",\s*Örebro$", "", parts[1].strip())
+        out.append(l)
+    return out
+
+
+def parse_egeryds(html: str) -> list[Listing]:
+    """annonser.egerydsfastigheter.se – lägenhetsfliken. Räknaren "N lediga" används som kontroll."""
+    tree = HTMLParser(html)
+    nav = tree.css_first("nav[aria-label='Typ av objekt']")
+    m = re.search(r"Lägenheter\D{0,20}?(\d+)\s*lediga", _clean(nav.text())) if nav else None
+    if m is None:
+        raise ValueError("Egeryds: hittade inte flikarna/antalet lediga lägenheter (layoutändring?)")
+    expected = int(m.group(1))
+    out, total = [], 0
+    for art in tree.css("main article"):
+        badge, link = art.css_first("p"), art.css_first("h3 a")
+        if badge is None or link is None:
+            continue
+        kind_city = [_clean(sp.text()) for sp in badge.iter() if sp.tag == "span"]  # ["Lägenhet", "· , Örebro"]
+        if not kind_city or kind_city[0].casefold() != "lägenhet":
+            continue
+        total += 1
+        if "örebro" not in " ".join(kind_city[1:]).casefold():
+            continue  # Karlskoga/Eskilstuna
+        addr_p = link.parent.next
+        while addr_p is not None and addr_p.tag != "p":
+            addr_p = addr_p.next
+        address, _, area = _clean(addr_p.text() if addr_p else "").partition(",")
+        facts = [_clean(li.text()) for li in art.css("ul li")]
+        lines = [_clean(x) for x in art.text(separator="\n").split("\n")]
+        lines = [x for x in lines if x and x not in {",", "·"}]
+        href = link.attributes.get("href") or ""
+        l = _card(lines, name="egeryds", landlord="Egeryds",
+                  url=urljoin("https://annonser.egerydsfastigheter.se/", href), key=href.rsplit("/", 1)[-1] or None)
+        l.address = address.strip() or l.address
+        l.area = area.strip() or None
+        l.rooms = _rooms(" ".join(facts)) or l.rooms
+        when = art.css_first("p span.whitespace-nowrap")
+        l.move_in = _clean(when.text()) if when else l.move_in
+        out.append(l)
+    if expected and not total:
+        raise ValueError(f"Egeryds: sidan säger {expected} lediga men inga annonser kändes igen")
+    return out
+
+
+def parse_opettersson(html: str) -> list[Listing]:
+    tree = HTMLParser(html)
+    section = tree.css_first("section#lediga")
+    grid = section.css_first("div.grid") if section else None
+    if grid is None:
+        raise ValueError("O Petterssons: hittade inte avsnittet Lediga objekt (layoutändring?)")
+    out = []
+    for card in grid.iter():
+        lines = [_clean(x) for x in card.text(separator="\n").split("\n")]
+        lines = [x for x in lines if x]
+        if not lines or not _is_home(" ".join(lines)):
+            continue
+        a = card if card.tag == "a" else card.css_first("a")
+        href = a.attributes.get("href") if a is not None else None
+        out.append(_card(lines, name="opettersson", landlord="O Petterssons",
+                         url=urljoin("https://opetterssonfast.se/", href or "#lediga")))
+    return out
+
+
+def parse_topflat(html: str) -> list[Listing]:
+    """Tabellraden "Lägenheter i Örebro:" säger antingen "inga lediga" eller beskriver lägenheten."""
+    tree = HTMLParser(html)
+    for row in tree.css("tr"):
+        cells = [_clean(td.text()) for td in row.css("td")]
+        if len(cells) >= 2 and cells[0].casefold().startswith("lägenheter i örebro"):
+            desc = cells[1]
+            if re.search(r"inga lediga", desc, re.I):
+                return []
+            lines = [c for c in cells[1:] if c and c != "." and c != "Intresseanmälan"]
+            return [_card(lines, name="topflat", landlord="Topflat", url="https://topflat.se/")]
+    raise ValueError("Topflat: hittade inte raden \"Lägenheter i Örebro\" (layoutändring?)")
+
+
 # ---------- källklass ----------
 
 class HtmlListSource:
@@ -298,6 +518,20 @@ class HtmlListSource:
                 log.warning("%s: kunde inte läsa detaljer för %s: %s", self.label, listing.url, e)
 
 
+class KaraffenSource(HtmlListSource):
+    """Listan visar fastigheter; lägenheterna står på varje fastighetssida."""
+
+    def __init__(self, client: PoliteClient) -> None:
+        super().__init__(client, name="karaffen", label="Karaffen", url="https://karaffen.com/hyresledigt/",
+                         parse=parse_karaffen_list)  # type: ignore[arg-type]
+
+    def fetch(self) -> list[Listing]:
+        out: list[Listing] = []
+        for url in parse_karaffen_list(self.client.get_text(self.search_url)):
+            out += parse_karaffen_property(self.client.get_text(url), url)
+        return out
+
+
 def landlord_sources(client: PoliteClient) -> list[HtmlListSource]:
     S = HtmlListSource
     return [
@@ -311,4 +545,17 @@ def landlord_sources(client: PoliteClient) -> list[HtmlListSource]:
           parse=parse_ivarssons),
         S(client, name="aqv", label="Carlsson & Åqvist", url="https://aqv.se/hyresledigt/",
           parse=parse_aqv, enrich_one=enrich_aqv),
+        # Har sällan något ledigt
+        KaraffenSource(client),
+        S(client, name="infrigore", label="In Frigore", url="https://infrigore.se/lediga-lagenheter-orebro/",
+          parse=parse_infrigore),
+        S(client, name="egeryds", label="Egeryds", url="https://annonser.egerydsfastigheter.se/",
+          parse=parse_egeryds),
+        S(client, name="kornboden", label="Kornboden", url="https://www.kornbodenfastigheter.se/lediga-lgh-orebro",
+          parse=parse_kornboden),
+        S(client, name="jebygg", label="JE bygg", url="https://www.je-bygg.se/lediga-lagenheter-i-orebro/",
+          parse=parse_jebygg, enrich_one=enrich_jebygg),
+        S(client, name="opettersson", label="O Petterssons", url="https://opetterssonfast.se/",
+          parse=parse_opettersson),
+        S(client, name="topflat", label="Topflat", url="https://topflat.se/", parse=parse_topflat),
     ]
