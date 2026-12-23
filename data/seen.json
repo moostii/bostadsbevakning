@@ -4,16 +4,23 @@
   "aqv",
   "behrn",
   "boio",
+  "egeryds",
   "gortz",
   "homeq",
   "husherren",
+  "infrigore",
   "ivarssons",
+  "jebygg",
   "k2a",
+  "karaffen",
+  "kornboden",
   "melins",
   "obo",
   "op",
+  "opettersson",
   "pgj",
-  "sjoborgs"
+  "sjoborgs",
+  "topflat"
  ],
  "seen": {
   "alvar:lagenhet-1800-3": {
@@ -1452,6 +1459,46 @@
    "first_seen": "2026-12-20",
    "fp": "rudbecksgatan 53|3|11947"
   },
+  "jebygg:5536": {
+   "first_seen": "2026-12-23",
+   "fp": "rynningegatan 2|2|?"
+  },
+  "jebygg:5542": {
+   "first_seen": "2026-12-23",
+   "fp": "rynningegatan 2|4|?"
+  },
+  "jebygg:5549": {
+   "first_seen": "2026-12-23",
+   "fp": "järnvägsgatan 36|3|?"
+  },
+  "jebygg:5550": {
+   "first_seen": "2026-12-23",
+   "fp": "hertig karls allé 32a|2|?"
+  },
+  "jebygg:5575": {
+   "first_seen": "2026-12-23",
+   "fp": "toringsgatan 38b|3|?"
+  },
+  "jebygg:5576": {
+   "first_seen": "2026-12-23",
+   "fp": "venavägen 29|3|?"
+  },
+  "jebygg:5610": {
+   "first_seen": "2026-12-23",
+   "fp": "rynningegatan 27|2|?"
+  },
+  "jebygg:5647": {
+   "first_seen": "2026-12-23",
+   "fp": "järnvägsgatan 36|2|?"
+  },
+  "jebygg:5680": {
+   "first_seen": "2026-12-23",
+   "fp": "ekersgatan 25|2|?"
+  },
+  "jebygg:5702": {
+   "first_seen": "2026-12-23",
+   "fp": "skolgatan 16b|3|?"
+  },
   "k2a:7FVJ4Tc4gwGQ4RGxbjjYGcv8": {
    "first_seen": "2026-12-20",
    "fp": "termikgatan 33|2|10041"
@@ -1487,6 +1534,38 @@
   "k2a:whWqxdXGqJxDt7DVwHmcwFH6": {
    "first_seen": "2026-12-22",
    "fp": "karlsdalsallén 31|1.5|6417"
+  },
+  "karaffen:ekersgatan-21-1101": {
+   "first_seen": "2026-12-23",
+   "fp": "ekersgatan 21|2|8897"
+  },
+  "karaffen:ekersgatan-28-30-1003": {
+   "first_seen": "2026-12-23",
+   "fp": "ekersgatan 28|2|8618"
+  },
+  "karaffen:ekersgatan-30-1001": {
+   "first_seen": "2026-12-23",
+   "fp": "ekersgatan 30|2|7739"
+  },
+  "karaffen:ekersgatan-30-1101": {
+   "first_seen": "2026-12-23",
+   "fp": "ekersgatan 30|3|11599"
+  },
+  "karaffen:hertig-karls-alle-85-87-87 1203": {
+   "first_seen": "2026-12-23",
+   "fp": "hertig karls allé 85 87|2|6700"
+  },
+  "karaffen:jakobsgatan-17-21-21 1103": {
+   "first_seen": "2026-12-23",
+   "fp": "jakobsgatan 17 21|3|11775"
+  },
+  "karaffen:jakobsgatan-17-21-21 1303": {
+   "first_seen": "2026-12-23",
+   "fp": "jakobsgatan 17 21|3|9080"
+  },
+  "karaffen:malmgatan-8-1006": {
+   "first_seen": "2026-12-23",
+   "fp": "malmgatan 8|2|6619"
   },
   "melins:AN-2172": {
    "first_seen": "2026-12-20",
