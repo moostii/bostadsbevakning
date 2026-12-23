@@ -109,3 +109,45 @@ def test_topflat():
 def test_layout_change_is_error(parse):
     with pytest.raises(ValueError):
         parse("<html><body><p>Ny sajt</p></body></html>")
+
+
+# ---------- Systrarna Hermansson, Örhus, Profinova ----------
+
+def test_hermansson():
+    import json
+    data = json.loads((FIX / "hermansson_content.json").read_text(encoding="utf-8"))
+    listings = {l.id: l for l in L.parse_hermansson(data)}
+    assert len(listings) == 6  # Västerås hoppas över
+    l = listings["hermansson:005-023"]
+    assert (l.address, l.rooms, l.size_m2, l.rent_sek, l.move_in, l.landlord) == (
+        "Södra Grev Rosengatan 8", 2, 75, 12175, "2027-04-01", "Systrarna Hermansson")
+    assert l.url == "https://www.hermanssonfast.se/#objekt-005-023"
+    assert listings["hermansson:008-028"].move_in == "2027-01-01 eller senare"
+    assert L.parse_hermansson({"vacancies": []}) == []
+    with pytest.raises(ValueError):
+        L.parse_hermansson({"news": []})
+
+
+def test_orhus():
+    assert L.parse_orhus(page("orhus_ledigt")) == []
+    html = page("orhus_ledigt").replace(
+        "Just nu finns inga lediga objekt, men gör gärna en intresseanmälan med följande uppgifter:",
+        "Ekersgatan 26: 2 rok, 62 kvm, 8 100 kr/mån. Ledig 1 mars.")
+    listings = L.parse_orhus(html)
+    assert listings and all(l.source == "orhus" for l in listings)
+    l = listings[0]
+    assert (l.address, l.rooms, l.size_m2, l.rent_sek) == ("Ekersgatan 26", 2, 62, 8100)
+
+
+def test_profinova_mentions():
+    assert L.parse_profinova(page("profinova")) == []
+    html = page("profinova").replace("Vi förvaltar ett urval av mindre bostads- &amp; företagslokaler.",
+                                     "Ledig lägenhet: 3 rok på Trädgårdsgatan 21, 78 kvm.")
+    [l] = L.parse_profinova(html)
+    assert (l.source, l.address, l.rooms, l.size_m2) == ("profinova", "Trädgårdsgatan 21", 3, 78)
+
+
+@pytest.mark.parametrize("parse", [L.parse_orhus, L.parse_profinova])
+def test_layout_change_is_error_2(parse):
+    with pytest.raises(ValueError):
+        parse("<html><body><p>Ny sajt</p></body></html>")

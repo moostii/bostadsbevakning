@@ -491,6 +491,89 @@ def parse_topflat(html: str) -> list[Listing]:
     raise ValueError("Topflat: hittade inte raden \"Lägenheter i Örebro\" (layoutändring?)")
 
 
+# ---------- Systrarna Hermansson, Örhus, Profinova ----------
+
+HERMANSSON = "https://www.hermanssonfast.se/"
+
+
+def parse_hermansson(data: object) -> list[Listing]:
+    """content.json – samma fil som hermanssonfast.se själv laddar för att visa "Lediga lägenheter"."""
+    if not isinstance(data, dict) or not isinstance(data.get("vacancies"), list):
+        raise ValueError("Systrarna Hermansson: content.json saknar listan 'vacancies' (layoutändring?)")
+    out = []
+    for v in data["vacancies"]:
+        if not isinstance(v, dict) or not v.get("id") or (v.get("city") or "").casefold() != "örebro":
+            continue
+        kind = " ".join(str(x) for x in (v.get("type"), v.get("kind")) if x)
+        if not _is_home(kind):
+            continue
+        access = v.get("access")
+        move_in = "Snarast" if access == "now" else (f"{access} eller senare" if access and v.get("later") else access)
+        rooms = v.get("rooms")
+        out.append(Listing(
+            id=f"hermansson:{v['id']}", source="hermansson",
+            url=f"{HERMANSSON}#objekt-{str(v['id']).lower()}",
+            address=_clean(v.get("address") or ""), area=None,
+            rooms=float(rooms) if isinstance(rooms, (int, float)) else _rooms(kind),
+            size_m2=_number(str(v.get("area") or "")), rent_sek=v.get("rent") if isinstance(v.get("rent"), int) else None,
+            move_in=move_in, apply_by=None, landlord="Systrarna Hermansson",
+            text=" ".join([kind, *(str(n) for n in v.get("notes") or []), str(v.get("rentNote") or "")]),
+        ))
+    return out
+
+
+class HermanssonSource:
+    name = "hermansson"
+    label = "Systrarna Hermansson"
+    is_aggregator = False
+    allow_empty = True
+    search_url = f"{HERMANSSON}#lediga-objekt"
+
+    def __init__(self, client: PoliteClient) -> None:
+        self.client = client
+
+    def fetch(self) -> list[Listing]:
+        return parse_hermansson(self.client.get_json(f"{HERMANSSON}content.json"))
+
+    def enrich(self, listings: list[Listing]) -> None:
+        pass
+
+
+_BOILERPLATE = re.compile(r"intresseanmälan|kontakta oss|frågor till oss|info@", re.I)
+
+
+def parse_orhus(html: str) -> list[Listing]:
+    """orhus.se/ledigt/: rubriken "Lediga lägenheter i Örebro" följs av "Just nu finns inga lediga objekt"
+    eller av lägenheterna. Varje stycke under rubriken blir en annons."""
+    tree = HTMLParser(html)
+    head = next((h for h in tree.css("h1, h2, h3") if "lediga lägenheter" in h.text().casefold()), None)
+    if head is None:
+        raise ValueError("Örhus: hittade inte rubriken \"Lediga lägenheter i Örebro\" (layoutändring?)")
+    paras = [_clean(p.text()) for p in head.parent.css("p, li")]
+    if any("inga lediga" in x.casefold() for x in paras):
+        return []
+    return [_card([x], name="orhus", landlord="Örhus", url="https://orhus.se/ledigt/")
+            for x in paras if x and not _BOILERPLATE.search(x)]
+
+
+def parse_mentions(html: str, *, name: str, landlord: str, url: str, must_contain: str) -> list[Listing]:
+    """Sidor utan lista: varje textrad som nämner "ledig" blir en "annons". Nya rader ger notis."""
+    tree = HTMLParser(html)
+    body = tree.body
+    if body is None or must_contain.casefold() not in body.text().casefold():
+        raise ValueError(f"{landlord}: känner inte igen sidan (layoutändring?)")
+    for n in body.css("script, style, noscript, form, nav, header, footer"):
+        n.decompose()
+    lines = [_clean(x) for x in body.text(separator="\n").split("\n")]
+    hits = [x for x in dict.fromkeys(lines) if re.search(r"\bledig", x, re.I) and len(x) > 20]
+    return [_card([x], name=name, landlord=landlord, url=url) for x in hits if _is_home(x)]
+
+
+def parse_profinova(html: str) -> list[Listing]:
+    return parse_mentions(html, name="profinova", landlord="Profinova", url="https://www.profinova.se/",
+                          must_contain="Profinova")
+
+
 # ---------- källklass ----------
 
 class HtmlListSource:
@@ -558,4 +641,7 @@ def landlord_sources(client: PoliteClient) -> list[HtmlListSource]:
         S(client, name="opettersson", label="O Petterssons", url="https://opetterssonfast.se/",
           parse=parse_opettersson),
         S(client, name="topflat", label="Topflat", url="https://topflat.se/", parse=parse_topflat),
+        HermanssonSource(client),  # type: ignore[list-item]
+        S(client, name="orhus", label="Örhus", url="https://orhus.se/ledigt/", parse=parse_orhus),
+        S(client, name="profinova", label="Profinova", url="https://www.profinova.se/", parse=parse_profinova),
     ]

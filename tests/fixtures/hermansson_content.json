@@ -1,0 +1,129 @@
+{
+ "vacancies": [
+  {
+   "id": "002-005",
+   "address": "Oskarstorget 2 B",
+   "property": "oskarstorget-2",
+   "city": "Örebro",
+   "type": "1 rok",
+   "rooms": 1,
+   "area": "22",
+   "floor": "2",
+   "rent": 4697,
+   "access": "2027-02-01",
+   "later": false,
+   "notes": [
+    "Köket är en kokvrå",
+    "Badrummet har en vikvägg för dusch/handfat",
+    "Parkettgolv i stora rummet",
+    "Kaklat badrum"
+   ]
+  },
+  {
+   "id": "005-023",
+   "address": "Södra Grev Rosengatan 8",
+   "property": "skolgatan-15b",
+   "city": "Örebro",
+   "type": "2 rok",
+   "rooms": 2,
+   "area": "75",
+   "floor": "3",
+   "rent": 12175,
+   "access": "2027-04-01",
+   "later": false,
+   "notes": [
+    "Parkettgolv i hela lägenheten",
+    "Kaklat badrum",
+    "Diskmaskin",
+    "Förberett för Tvättmaskin"
+   ]
+  },
+  {
+   "id": "004-016",
+   "address": "Rostagatan 12 B",
+   "property": "rostagatan-12",
+   "city": "Örebro",
+   "type": "1 rok",
+   "rooms": 1,
+   "area": "28",
+   "floor": "2",
+   "rent": 5535,
+   "access": "2027-04-01",
+   "later": false,
+   "notes": [
+    "Köket är en kokvrå.",
+    "Trägolv i hela lägenheten.",
+    "Kaklat badrum."
+   ]
+  },
+  {
+   "id": "008-008",
+   "address": "Bromsgatan 11",
+   "property": "bromsgatan-11",
+   "city": "Örebro",
+   "type": "1 rok",
+   "rooms": 1,
+   "area": "20",
+   "floor": "3",
+   "rent": 5341,
+   "rentNote": "Bilder skickas på mejl vid förfrågan.",
+   "access": "2027-03-01",
+   "later": false,
+   "notes": [
+    "Köket är en kokvrå.",
+    "Parkettgolv i hela lägenheten.",
+    "Balkong.",
+    "Kaklat badrum"
+   ],
+   "planNote": "Planlösning saknas för den här lägenheten."
+  },
+  {
+   "id": "008-001",
+   "address": "Bromsgatan 11",
+   "property": "bromsgatan-11",
+   "city": "Örebro",
+   "type": "1 rok",
+   "rooms": 1,
+   "area": "29",
+   "floor": "Halvtrappa upp",
+   "rent": 6095,
+   "access": "2027-03-01",
+   "later": false,
+   "notes": [
+    "Köket är en kokvrå.",
+    "Parkettgolv i hela lägenheten.",
+    "Kaklat badrum."
+   ]
+  },
+  {
+   "id": "008-028",
+   "address": "Längbrotorg 9",
+   "property": "bromsgatan-11",
+   "city": "Örebro",
+   "type": "1,5 rok",
+   "rooms": 1.5,
+   "area": "55",
+   "floor": "2 tr",
+   "rent": 9301,
+   "rentNote": "Inflyttningsrabatt lämnas.",
+   "access": "2027-01-01",
+   "later": true,
+   "notes": [
+    "Parkett i hela lägenheten",
+    "Kaklat badrum",
+    "Balkong"
+   ]
+  },
+  {
+   "id": "V-001",
+   "address": "Testgatan 1",
+   "city": "Västerås",
+   "type": "2 rok",
+   "rooms": 2,
+   "area": "60",
+   "floor": "1",
+   "rent": 8000,
+   "access": "2027-01-01"
+  }
+ ]
+}

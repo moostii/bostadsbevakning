@@ -2,12 +2,13 @@
 
 Tjänsten bevakar lediga hyreslägenheter i Örebro. När en ny annons matchar dina krav får du en pushnotis i mobilen. Den körs gratis i GitHub Actions var 15:e minut, så din dator behöver inte vara på.
 
-- **Källor (21 st, täcker ca 30 hyresvärdar):**
+- **Källor (24 st, täcker ca 33 hyresvärdar):**
   - Aggregatorer: [Boio](https://boio.se/objekt?mode=rent&city=%C3%96rebro) (Heimstaden, Länsgården, Botrygg, Lundbergs, FinFast, Asplunds, Ragnarssons, LG Söderberg m.fl.) och [HomeQ](https://www.homeq.se/search?selectedShapes=municipality.1880) (Lansa, Stigsdotter, Södermalmstornet, Boet m.fl.).
   - Momentum: [ÖBO](https://minasidor.obo.se/market/residential), [Melins](https://minasidor.melinsfastigheter.se/market/residential), [K2A](https://minasidor.k2a.se/market/residential).
   - Realportal: [Husherren](https://husherren.realportal.nu/common/portal.php?menuid=109&pageid=117&template=bootstrap), [Sjöborgs](https://farao.realportal.nu/common/portal.php?menuid=109&pageid=117&template=bootstrap).
   - Egna listor: [Alvar Petterssons](https://www.alvarpetterssons.se/hyresledigt/), [Behrn](https://behrn.se/hyresledigt/), [Görtz](https://gortzfastigheter.se/hyresledigt/), [OP fastigheter](https://www.opfastigheter.se/bostader/), [PG Jönsson](https://www.pgj.se/sok-bostad-p-plats/), [Ivarssons](https://ivarssons.com/?category__=hyreslagenheter), [Carlsson & Åqvist](https://aqv.se/hyresledigt/).
   - Har sällan något ledigt (tom sida är normalt): [Karaffen](https://karaffen.com/hyresledigt/), [In Frigore](https://infrigore.se/lediga-lagenheter-orebro/), [Egeryds](https://annonser.egerydsfastigheter.se/), [Kornboden](https://www.kornbodenfastigheter.se/lediga-lgh-orebro), [JE bygg](https://www.je-bygg.se/lediga-lagenheter-i-orebro/), [O Petterssons](https://opetterssonfast.se/), [Topflat](https://topflat.se/).
+  - Mest intresseanmälan, men bevakas ändå: [Systrarna Hermansson](https://www.hermanssonfast.se/#lediga-objekt) (läser `content.json`, samma fil som sajten själv laddar), [Örhus](https://orhus.se/ledigt/), [Profinova](https://www.profinova.se/) (notis om startsidan börjar nämna något "ledigt").
 - **Notiser:** via [ntfy.sh](https://ntfy.sh). Tryck på notisen så öppnas annonsen.
 - **Inga dubbletter:** du får aldrig samma annons två gånger, inte ens om den finns hos två källor.
 
@@ -128,7 +129,8 @@ Den nya källans första körning är tyst, precis som den allra första körnin
 - **HomeQ** hämtas med samma publika sökanrop som homeq.se gör (ett anrop per körning). HomeQ har inget stadsdelsfält, så området räknas fram från koordinaterna: inom 1,2 km från Stortorget blir det "Centrum", annars t.ex. "Örebro (3,4 km från Stortorget)". Hyresvärdens namn saknas i HomeQ-notiser; det syns i annonsen.
 - **ÖBO, Melins och K2A** (Momentum) läses via en headless webbläsare (Playwright), som besöker den publika sidan. K2A visar alla orter i en lista; Örebro känns igen på bolagsnamn och annonstext. Melins och K2A anger ingen stadsdel, så deras Örebro-annonser får `⚠️ område okänt`.
 - **Senior-, student- och ungdomsbostäder ingår inte** (ÖBO, HomeQ, Behrn), eftersom de har särskilda krav. För ÖBO kan de läggas till i `MARKETS` i `bevakning/sources/obo.py`.
-- **Bara intresseanmälan** (ingen lista att bevaka): Holmströmsgruppen, Profinova, Örhus, Systrarna Hermansson.
+- **Intresseanmälan måste du göra själv:** bevakningen ser bara det som läggs ut publikt. Hos Systrarna Hermansson gäller en anmälan i 3 månader. Profinova tar bara emot ansökan "efter överenskommelse", så ring eller mejla dem.
+- **Holmströmgruppen** går inte att bevaka: holmstromgruppen.se är ett investmentbolag och har ingen information om bostäder.
 - **Små hyresvärdar utan fast annonsformat** (O Petterssons, Topflat, Kornboden, Egeryds) har inget ledigt just nu, så deras parsrar är byggda på tomma sidor och närliggande exempel. Första riktiga annonsen kan sakna hyra eller yta i notisen (⚠️); länken går alltid till hyresvärdens sida.
 - **Kornboden:** robots.txt spärrar vissa AI-sökrobotar och `?format=json`. Vi läser bara den vanliga HTML-sidan, med vår egen User-Agent, som robots.txt tillåter.
 - **GitHubs schemalagda körningar är "best effort"** och kan bli 5–30 minuter försenade vid hög last.
