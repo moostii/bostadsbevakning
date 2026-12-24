@@ -318,6 +318,10 @@
    "first_seen": "2026-12-18",
    "fp": "loftbodsgatan 10|3.5|11053"
   },
+  "boio:finfast-momentum:G8PYmVHGvTRjR4XcCjt77RTG": {
+   "first_seen": "2026-12-24",
+   "fp": "lars wivallius väg 123|4|7896"
+  },
   "boio:finfast-momentum:JFcHPfXxtwTwftXyWXcbhmTP": {
    "first_seen": "2026-12-17",
    "fp": "lars wivallius väg 85|4|7012"
@@ -357,6 +361,10 @@
   "boio:finfast-momentum:j6fWj6xVV68qF8tyh8j4MpmQ": {
    "first_seen": "2026-12-01",
    "fp": "landbotorpsallén 9b|5|16792"
+  },
+  "boio:finfast-momentum:pBFQq9wJvpxJKWcbqH76yX6K": {
+   "first_seen": "2026-12-24",
+   "fp": "landbotorpsallén 27d|2|10517"
   },
   "boio:finfast-momentum:pppmqQxfYrTyqgTGMhvDtk74": {
    "first_seen": "2026-12-08",
@@ -570,6 +578,10 @@
    "first_seen": "2026-11-12",
    "fp": "höglundagatan 9a|3|12472"
   },
+  "boio:ragnfast-momentum:KtD8JpRTdGJqyKrjgWvXXVDm": {
+   "first_seen": "2026-12-24",
+   "fp": "karlsgatan 6|4|4129"
+  },
   "boio:ragnfast-momentum:M668j4WGmtGbvRcXfFfWqQBY": {
    "first_seen": "2026-11-12",
    "fp": "karlsgatan 6|1.5|5126"
@@ -582,6 +594,10 @@
    "first_seen": "2026-12-12",
    "fp": "längbrotorg 8a|1|4385"
   },
+  "boio:ragnfast-momentum:Qw9QVJhYP9xtDFtYf9tRPRcm": {
+   "first_seen": "2026-12-24",
+   "fp": "karlsgatan 6|1|3202"
+  },
   "boio:ragnfast-momentum:TKKYdGvVrdtdccKy9Xt6Ddc7": {
    "first_seen": "2026-11-24",
    "fp": "olaigatan 13a|3|12410"
@@ -590,9 +606,17 @@
    "first_seen": "2026-11-17",
    "fp": "angelgatan 17a|1|6577"
   },
+  "boio:ragnfast-momentum:dfm7v99B8YY7cfydtwF49Krb": {
+   "first_seen": "2026-12-24",
+   "fp": "karlsgatan 6|3|6179"
+  },
   "boio:ragnfast-momentum:gMfrfdFy8qWWGjVrvWwpxbVW": {
    "first_seen": "2026-11-12",
    "fp": "karlsgatan 4b|2|5564"
+  },
+  "boio:ragnfast-momentum:m9kQCk6QH9w8WpjyrR68jKbV": {
+   "first_seen": "2026-12-24",
+   "fp": "karlsgatan 4b|3|6722"
   },
   "boio:ragnfast-momentum:mD4XXdjV6WFrJRmfdBG8j4Dx": {
    "first_seen": "2026-12-19",
@@ -714,6 +738,10 @@
    "first_seen": "2026-11-12",
    "fp": "värngatan 12|3|12986"
   },
+  "boio:soderberg-fastigheter-momentum:htW8DHJtfwFK6XVQkF8TbFBD": {
+   "first_seen": "2026-12-24",
+   "fp": "nygatan 35|2|9634"
+  },
   "boio:soderberg-fastigheter-momentum:jvjpHh4cvFbfJY7TmC8h6yQQ": {
    "first_seen": "2026-11-17",
    "fp": "faktorigatan 11|3|9113"
@@ -777,6 +805,10 @@
   "boio:victoria-park-vitec:7021-013-10601": {
    "first_seen": "2026-12-09",
    "fp": "tallrisvägen 1f|3|7700"
+  },
+  "boio:victoria-park-vitec:7021-017-70902": {
+   "first_seen": "2026-12-24",
+   "fp": "tallrisvägen 11j|2|8130"
   },
   "boio:victoria-park-vitec:7021-020-70602": {
    "first_seen": "2026-11-14",
