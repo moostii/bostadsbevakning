@@ -1,6 +1,6 @@
 {
  "failures": {
-  "orhus": 2
+  "orhus": 3
  },
  "initialized_sources": [
   "alvar",
@@ -4160,6 +4160,10 @@
   "obo:AN-25708": {
    "first_seen": "2026-12-19",
    "fp": "varbergagatan 69|2|7848"
+  },
+  "obo:AN-25709": {
+   "first_seen": "2026-12-26",
+   "fp": "varbergagatan 137|2|8826"
   },
   "obo:AN-25710": {
    "first_seen": "2026-12-15",
