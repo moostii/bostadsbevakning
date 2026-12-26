@@ -110,24 +110,51 @@ def test_exactly_five_gives_individual():
     assert len(notifier.sent) == 5
 
 
-def test_broken_source_warns_once_per_day():
+def warnings(notifier):
+    return [p for p in notifier.sent if p["title"].startswith("⚠️")]
+
+
+def test_broken_source_warns_after_two_runs_then_once_per_day():
     state, notifier = initialized_state("obo", "boio"), FakeNotifier()
     sources = [FakeSource("boio", [], error=ValueError("ny layout")), FakeSource("obo", [mk("1")])]
     report = run(CFG, state, sources, notifier, now=NOW)
-    titles = [p["title"] for p in notifier.sent]
-    assert "⚠️ Parsern för BOIO verkar trasig" in titles
-    assert any(t.startswith("🏠") for t in titles)           # övriga källor körs ändå
+    assert warnings(notifier) == []                          # första missen: ingen varning
+    assert any(p["title"].startswith("🏠") for p in notifier.sent)   # övriga källor körs ändå
     assert "boio" in report.failed and report.fetched == {"obo": 1}
 
+    run(CFG, state, sources, notifier, now=NOW + timedelta(minutes=15))
+    assert [p["title"] for p in warnings(notifier)] == ["⚠️ Parsern för BOIO verkar trasig"]
     run(CFG, state, sources, notifier, now=NOW + timedelta(hours=1))
-    assert sum(t.startswith("⚠️") for t in (p["title"] for p in notifier.sent)) == 1
+    assert len(warnings(notifier)) == 1
     run(CFG, state, sources, notifier, now=NOW + timedelta(hours=25))
-    assert sum(t.startswith("⚠️") for t in (p["title"] for p in notifier.sent)) == 2
+    assert len(warnings(notifier)) == 2
+
+
+def test_single_glitch_gives_no_warning():
+    state, notifier = initialized_state("obo"), FakeNotifier()
+    src = FakeSource("obo", [mk("1")], error=ConnectionError("Network is unreachable"))
+    run(CFG, state, [src], notifier, now=NOW)
+    src.error = None
+    run(CFG, state, [src], notifier, now=NOW + timedelta(minutes=15))
+    src.error = ConnectionError("igen")
+    run(CFG, state, [src], notifier, now=NOW + timedelta(minutes=30))
+    assert warnings(notifier) == []
+
+
+def test_many_broken_sources_give_one_notice():
+    state, notifier = initialized_state("a", "b", "c"), FakeNotifier()
+    sources = [FakeSource(n, [], error=ValueError("webbhotellet nere")) for n in ("a", "b", "c")]
+    for minutes in (0, 15):
+        run(CFG, state, sources, notifier, now=NOW + timedelta(minutes=minutes))
+    [w] = warnings(notifier)
+    assert w["title"] == "⚠️ 3 källor fungerar inte"
+    assert "A: ValueError: webbhotellet nere" in w["message"]
 
 
 def test_zero_listings_counts_as_broken():
     state, notifier = initialized_state("obo"), FakeNotifier()
-    report = run(CFG, state, [FakeSource("obo", [])], notifier, now=NOW)
+    for minutes in (0, 15):
+        report = run(CFG, state, [FakeSource("obo", [])], notifier, now=NOW + timedelta(minutes=minutes))
     assert "0 annonser" in report.failed["obo"]
     assert notifier.sent[0]["title"] == "⚠️ Parsern för OBO verkar trasig"
 

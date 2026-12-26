@@ -80,6 +80,19 @@ def format_warning(source: Source, error: str) -> dict:
     }
 
 
+def format_warnings(failed: Sequence[tuple[Source, str]]) -> dict:
+    """En notis för alla källor som just ska varnas för."""
+    if len(failed) == 1:
+        return format_warning(*failed[0])
+    lines = [f"• {src.label}: {err[:90]}" for src, err in failed]
+    return {
+        "title": f"⚠️ {len(failed)} källor fungerar inte",
+        "message": "\n".join(lines + ["Övriga källor körs som vanligt. Nästa varning för dessa tidigast om 24 h."]),
+        "click": failed[0][0].search_url,
+        "priority": 3,
+    }
+
+
 class Notifier(Protocol):
     def send(self, payload: dict) -> None: ...
 

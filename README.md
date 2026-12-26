@@ -60,7 +60,7 @@ Sätt ett värde till `null` för att stänga av en gräns. Om en annons saknar 
 
 - **En ny annons:** `🏠 2 rok · 8 950 kr · Adolfsberg`. Texten innehåller adress, m², hyresvärd, inflytt och sista ansökningsdag. Tryck för att öppna annonsen.
 - **Fler än 5 nya i samma körning:** en samlad notis med länk till sökresultatet, i stället för en lavin.
-- **`⚠️ Parsern för X verkar trasig`:** källan kastade ett fel, eller sidans struktur kändes inte igen, vilket troligen betyder att sajten har ändrat layout. För små hyresvärdar är 0 lediga lägenheter normalt och ger ingen varning; för Boio, HomeQ och ÖBO räknas 0 annonser som fel. Övriga källor körs som vanligt. Varningen kommer högst en gång per dygn och källa.
+- **`⚠️ Parsern för X verkar trasig`** (eller `⚠️ N källor fungerar inte`): källan har misslyckats **två körningar i rad**, t.ex. för att sajten har ändrat layout eller är nere. En enstaka miss (nätverksstrul, webbhotell som hickar) ger ingen varning. Fallerar flera källor samtidigt kommer allt i en enda notis. För små hyresvärdar är 0 lediga lägenheter normalt och ger ingen varning; för Boio, HomeQ och ÖBO räknas 0 annonser som fel. Övriga källor körs som vanligt. Varningen kommer högst en gång per dygn och källa.
 
 ## Köra lokalt
 

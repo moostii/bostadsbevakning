@@ -11,7 +11,7 @@ from .config import Config
 from .dedupe import fingerprint
 from .filters import match
 from .models import Listing
-from .notify import Notifier, format_listing, format_summary, format_warning
+from .notify import Notifier, format_listing, format_summary, format_warnings
 from .sources.base import Source
 from .state import State
 
@@ -63,13 +63,19 @@ def run(cfg: Config, state: State, sources: Sequence[Source], notifier: Notifier
     fetched = _fetch_all(sources, report)
 
     if not dry_run:
+        state.forget_sources_except({src.name for src in sources})
         for src in sources:
-            if src.name in report.failed and state.should_warn(src.name, now):
-                try:
-                    notifier.send(format_warning(src, report.failed[src.name]))
+            state.record_result(src.name, ok=src.name not in report.failed)
+        # Varna först efter flera misslyckade körningar i rad, och samla allt i en notis.
+        due = [(src, report.failed[src.name]) for src in sources
+               if src.name in report.failed and state.should_warn(src.name, now)]
+        if due:
+            try:
+                notifier.send(format_warnings(due))
+                for src, _ in due:
                     state.mark_warned(src.name, now)
-                except Exception:
-                    log.exception("Kunde inte skicka varning för %s", src.name)
+            except Exception:
+                log.exception("Kunde inte skicka varning för %s", ", ".join(s.name for s, _ in due))
 
     # Hyresvärdens egen källa före aggregatorer: vid dubbletter vinner den (bättre länk).
     ordered = sorted((s for s in sources if s.name in fetched), key=lambda s: s.is_aggregator)

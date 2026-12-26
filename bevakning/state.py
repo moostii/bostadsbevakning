@@ -9,6 +9,7 @@ from pathlib import Path
 VERSION = 1
 PRUNE_AFTER_DAYS = 60
 WARN_INTERVAL = timedelta(hours=24)
+WARN_AFTER_FAILURES = 2   # en enstaka miss (nätverk, webbhotell) ger ingen varning
 
 
 @dataclass
@@ -18,6 +19,8 @@ class State:
     initialized_sources: set[str] = field(default_factory=set)
     # källnamn -> ISO-tid för senaste varning
     warnings: dict[str, str] = field(default_factory=dict)
+    # källnamn -> antal misslyckade körningar i rad
+    failures: dict[str, int] = field(default_factory=dict)
     _fps: set[str] = field(default_factory=set, repr=False, compare=False)
 
     def __post_init__(self) -> None:
@@ -34,6 +37,7 @@ class State:
             seen=dict(raw.get("seen", {})),
             initialized_sources=set(raw.get("initialized_sources", [])),
             warnings=dict(raw.get("warnings", {})),
+            failures=dict(raw.get("failures", {})),
         )
 
     def dumps(self) -> str:
@@ -42,6 +46,7 @@ class State:
             "initialized_sources": sorted(self.initialized_sources),
             "seen": self.seen,
             "warnings": self.warnings,
+            "failures": self.failures,
         }
         return json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
 
@@ -87,7 +92,19 @@ class State:
         self._fps = {e["fp"] for e in self.seen.values() if e.get("fp")}
 
     # --- varningar --------------------------------------------------------
+    def record_result(self, source: str, ok: bool) -> None:
+        if ok:
+            self.failures.pop(source, None)
+        else:
+            self.failures[source] = self.failures.get(source, 0) + 1
+
+    def forget_sources_except(self, names: set[str]) -> None:
+        self.failures = {k: v for k, v in self.failures.items() if k in names}
+
     def should_warn(self, source: str, now: datetime) -> bool:
+        """Varna först när källan misslyckats flera körningar i rad, och högst en gång per dygn."""
+        if self.failures.get(source, 0) < WARN_AFTER_FAILURES:
+            return False
         last = self.warnings.get(source)
         return last is None or now - datetime.fromisoformat(last) >= WARN_INTERVAL
 

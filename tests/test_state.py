@@ -44,13 +44,27 @@ def test_mark_seen_keeps_first_seen_date():
     assert s.seen["a:1"]["first_seen"] == "2026-11-07"
 
 
-def test_warn_once_per_24h():
+def test_warn_after_two_failures_then_once_per_24h():
     s = State()
+    s.record_result("boio", ok=False)
+    assert not s.should_warn("boio", NOW)          # en enstaka miss räcker inte
+    s.record_result("boio", ok=False)
     assert s.should_warn("boio", NOW)
     s.mark_warned("boio", NOW)
     assert not s.should_warn("boio", NOW + timedelta(hours=23, minutes=59))
     assert s.should_warn("boio", NOW + timedelta(hours=24))
-    assert s.should_warn("obo", NOW)
+    assert not s.should_warn("obo", NOW)            # obo har inte misslyckats
+
+
+def test_success_resets_failures(tmp_path):
+    s = State()
+    s.record_result("boio", ok=False)
+    s.record_result("boio", ok=True)
+    s.record_result("boio", ok=False)
+    assert not s.should_warn("boio", NOW)
+    p = tmp_path / "seen.json"
+    s.save(p)
+    assert State.load(p).failures == {"boio": 1}
 
 
 def test_prune_old_absent_only():
