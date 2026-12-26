@@ -8,6 +8,7 @@ inget ledigt.
 from __future__ import annotations
 
 import hashlib
+import json
 import logging
 import re
 from typing import Callable
@@ -71,6 +72,18 @@ def _labelled(items: list[str], label: str) -> str | None:
 def _require(tree: HTMLParser, selector: str, label: str) -> None:
     if tree.css_first(selector) is None:
         raise ValueError(f"{label}: hittade inte {selector!r} på sidan (layoutändring?)")
+
+
+def page_hint(text: str) -> str:
+    """Kort beskrivning av en sida som inte gick att tolka (titel + början), för felmeddelanden."""
+    tree = HTMLParser(text or "")
+    title = tree.css_first("title")
+    body = tree.body
+    if body is not None:
+        for n in body.css("script, style, noscript"):
+            n.decompose()
+    snippet = _clean(body.text(separator=" ") if body is not None else text)[:120]
+    return f"titel {_clean(title.text()) if title else '–'!r}, {len(text)} tecken: {snippet!r}"
 
 
 def _is_home(*texts: str | None) -> bool:
@@ -533,7 +546,12 @@ class HermanssonSource:
         self.client = client
 
     def fetch(self) -> list[Listing]:
-        return parse_hermansson(self.client.get_json(f"{HERMANSSON}content.json"))
+        text = self.client.get_text(f"{HERMANSSON}content.json")
+        try:
+            data = json.loads(text)
+        except json.JSONDecodeError:
+            raise ValueError(f"Systrarna Hermansson: content.json var inte JSON – fick {page_hint(text)}") from None
+        return parse_hermansson(data)
 
     def enrich(self, listings: list[Listing]) -> None:
         pass
@@ -589,7 +607,11 @@ class HtmlListSource:
         self._enrich_one = enrich_one
 
     def fetch(self) -> list[Listing]:
-        return self._parse(self.client.get_text(self.search_url))
+        html = self.client.get_text(self.search_url)
+        try:
+            return self._parse(html)
+        except ValueError as e:
+            raise ValueError(f"{e} – fick {page_hint(html)}") from None
 
     def enrich(self, listings: list[Listing]) -> None:
         if self._enrich_one is None:
@@ -610,7 +632,12 @@ class KaraffenSource(HtmlListSource):
 
     def fetch(self) -> list[Listing]:
         out: list[Listing] = []
-        for url in parse_karaffen_list(self.client.get_text(self.search_url)):
+        html = self.client.get_text(self.search_url)
+        try:
+            urls = parse_karaffen_list(html)
+        except ValueError as e:
+            raise ValueError(f"{e} – fick {page_hint(html)}") from None
+        for url in urls:
             out += parse_karaffen_property(self.client.get_text(url), url)
         return out
 
