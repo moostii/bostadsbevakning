@@ -1,4 +1,12 @@
 {
+ "failures": {
+  "alvar": 1,
+  "gortz": 1,
+  "hermansson": 1,
+  "infrigore": 1,
+  "karaffen": 1,
+  "orhus": 1
+ },
  "initialized_sources": [
   "alvar",
   "aqv",
