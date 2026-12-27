@@ -1,11 +1,6 @@
 {
  "failures": {
-  "alvar": 1,
-  "gortz": 1,
-  "hermansson": 1,
-  "infrigore": 1,
-  "karaffen": 1,
-  "orhus": 6
+  "orhus": 7
  },
  "initialized_sources": [
   "alvar",
@@ -2042,6 +2037,10 @@
    "first_seen": "2026-12-23",
    "fp": "krönikegatan 19a|3|10533"
   },
+  "obo:AN-24177": {
+   "first_seen": "2026-12-27",
+   "fp": "krönikegatan 3c|2|9530"
+  },
   "obo:AN-24181": {
    "first_seen": "2026-11-12",
    "fp": "peppargatan 16|2|9332"
@@ -3297,6 +3296,10 @@
   "obo:AN-25253": {
    "first_seen": "2026-12-25",
    "fp": "varbergagatan 103|2|8842"
+  },
+  "obo:AN-25254": {
+   "first_seen": "2026-12-27",
+   "fp": "varbergagatan 98|3|10013"
   },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
