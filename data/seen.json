@@ -1,6 +1,7 @@
 {
  "failures": {
-  "orhus": 4
+  "jebygg": 1,
+  "orhus": 5
  },
  "initialized_sources": [
   "alvar",
@@ -3417,6 +3418,10 @@
    "first_seen": "2026-12-22",
    "fp": "strofgatan 19b|2|6593"
   },
+  "obo:AN-25344": {
+   "first_seen": "2026-12-27",
+   "fp": "balladgatan 17a|2|6760"
+  },
   "obo:AN-25345": {
    "first_seen": "2026-12-03",
    "fp": "varbergagatan 113|3|9752"
@@ -4072,6 +4077,10 @@
   "obo:AN-25638": {
    "first_seen": "2026-12-15",
    "fp": "norrgatan 22|2|6428"
+  },
+  "obo:AN-25639": {
+   "first_seen": "2026-12-27",
+   "fp": "varbergagatan 216|2|5898"
   },
   "obo:AN-25641": {
    "first_seen": "2026-12-15",
