@@ -1,7 +1,11 @@
 {
  "failures": {
-  "jebygg": 1,
-  "orhus": 5
+  "alvar": 1,
+  "gortz": 1,
+  "hermansson": 1,
+  "infrigore": 1,
+  "karaffen": 1,
+  "orhus": 6
  },
  "initialized_sources": [
   "alvar",
@@ -4608,6 +4612,6 @@
   "infrigore": "2026-12-26T07:51:18+00:00",
   "jebygg": "2026-12-24T16:48:03+00:00",
   "karaffen": "2026-12-26T07:51:18+00:00",
-  "orhus": "2026-12-26T07:51:18+00:00"
+  "orhus": "2026-12-27T08:39:58+00:00"
  }
 }
