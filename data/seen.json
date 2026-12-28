@@ -1,6 +1,6 @@
 {
  "failures": {
-  "orhus": 8
+  "orhus": 9
  },
  "initialized_sources": [
   "alvar",
@@ -3645,6 +3645,10 @@
    "first_seen": "2026-12-07",
    "fp": "majorsgatan 4|3|8338"
   },
+  "obo:AN-25446": {
+   "first_seen": "2026-12-28",
+   "fp": "stortorget 19a|3|13472"
+  },
   "obo:AN-25447": {
    "first_seen": "2026-12-07",
    "fp": "stortorget 19a|3|13222"
@@ -3821,9 +3825,25 @@
    "first_seen": "2026-12-09",
    "fp": "trädgårdsgränd 3a|3|15663"
   },
+  "obo:AN-25530": {
+   "first_seen": "2026-12-28",
+   "fp": "hertig karls allé 42b|2|6048"
+  },
+  "obo:AN-25531": {
+   "first_seen": "2026-12-28",
+   "fp": "hertig karls allé 55|3|10172"
+  },
+  "obo:AN-25532": {
+   "first_seen": "2026-12-28",
+   "fp": "lövstagatan 15b|2|7824"
+  },
   "obo:AN-25533": {
    "first_seen": "2026-12-09",
    "fp": "ringvägen 1|1|4559"
+  },
+  "obo:AN-25535": {
+   "first_seen": "2026-12-28",
+   "fp": "rönnvägen 38|1|5356"
   },
   "obo:AN-25536": {
    "first_seen": "2026-12-09",
@@ -3860,6 +3880,10 @@
   "obo:AN-25546": {
    "first_seen": "2026-12-09",
    "fp": "balladgatan 13b|2|7033"
+  },
+  "obo:AN-25547": {
+   "first_seen": "2026-12-28",
+   "fp": "lyrikgatan 15b|4|11110"
   },
   "obo:AN-25548": {
    "first_seen": "2026-12-09",
@@ -4237,6 +4261,10 @@
    "first_seen": "2026-12-16",
    "fp": "hovstavägen 25|3|10238"
   },
+  "obo:AN-25751": {
+   "first_seen": "2026-12-28",
+   "fp": "honolulugatan 4|1|8877"
+  },
   "obo:AN-25754": {
    "first_seen": "2026-12-16",
    "fp": "trädgårdsgränd 1b|3|14144"
@@ -4321,6 +4349,10 @@
    "first_seen": "2026-12-18",
    "fp": "höglundagatan 40|3|11251"
   },
+  "obo:AN-25984": {
+   "first_seen": "2026-12-28",
+   "fp": "örnsköldsgatan 53|3|7826"
+  },
   "obo:AN-25986": {
    "first_seen": "2026-12-21",
    "fp": "tunnbindargränd 11|3|10919"
@@ -4332,6 +4364,10 @@
   "obo:AN-25988": {
    "first_seen": "2026-12-21",
    "fp": "drottninggatan 54|2|7448"
+  },
+  "obo:AN-26029": {
+   "first_seen": "2026-12-28",
+   "fp": "västra vintergatan 210|2|7553"
   },
   "obo:AN-26065": {
    "first_seen": "2026-12-22",
