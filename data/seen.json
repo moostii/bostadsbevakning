@@ -1,6 +1,6 @@
 {
  "failures": {
-  "orhus": 11
+  "orhus": 12
  },
  "initialized_sources": [
   "alvar",
@@ -3605,6 +3605,10 @@
    "first_seen": "2026-12-04",
    "fp": "majorsgatan 2|3|8338"
   },
+  "obo:AN-25387": {
+   "first_seen": "2026-12-29",
+   "fp": "varbergagatan 136|2|8856"
+  },
   "obo:AN-25388": {
    "first_seen": "2026-12-04",
    "fp": "krukmakaregatan 29|3|7343"
@@ -4432,6 +4436,10 @@
   "obo:AN-25988": {
    "first_seen": "2026-12-21",
    "fp": "drottninggatan 54|2|7448"
+  },
+  "obo:AN-26010": {
+   "first_seen": "2026-12-29",
+   "fp": "östra vintergatan 88|2|8179"
   },
   "obo:AN-26029": {
    "first_seen": "2026-12-28",
