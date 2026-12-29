@@ -1,6 +1,6 @@
 {
  "failures": {
-  "orhus": 12
+  "orhus": 13
  },
  "initialized_sources": [
   "alvar",
@@ -333,6 +333,10 @@
    "first_seen": "2026-12-17",
    "fp": "lars wivallius väg 85|4|7012"
   },
+  "boio:finfast-momentum:Mhm8yC7rrgTVbccbDyPmr4qg": {
+   "first_seen": "2026-12-29",
+   "fp": "landbotorpsallén 44|3|11607"
+  },
   "boio:finfast-momentum:P6VhMQMb77bcP47VgpdrVFCD": {
    "first_seen": "2026-12-18",
    "fp": "landbotorpsallén 44|6|16029"
@@ -608,6 +612,10 @@
   "boio:ragnfast-momentum:TKKYdGvVrdtdccKy9Xt6Ddc7": {
    "first_seen": "2026-11-24",
    "fp": "olaigatan 13a|3|12410"
+  },
+  "boio:ragnfast-momentum:WfypdpvghKC68RFkGVckv9Wt": {
+   "first_seen": "2026-12-29",
+   "fp": "höglundagatan 9b|1|7447"
   },
   "boio:ragnfast-momentum:cbXxWtr4cVyWTg4JQjQrT4mp": {
    "first_seen": "2026-11-17",
@@ -1356,6 +1364,10 @@
   "homeq:301837": {
    "first_seen": "2026-12-28",
    "fp": "gyrogatan 3|2|7019"
+  },
+  "homeq:301885": {
+   "first_seen": "2026-12-29",
+   "fp": "granrisvägen 29c|3|9866"
   },
   "husherren:1108-2": {
    "first_seen": "2026-12-20",
@@ -4480,6 +4492,14 @@
   "obo:AN-26127": {
    "first_seen": "2026-12-28",
    "fp": "hemmansvägen 46|3|7707"
+  },
+  "obo:AN-26198": {
+   "first_seen": "2026-12-29",
+   "fp": "lertagsgatan 5|3|8394"
+  },
+  "obo:AN-26200": {
+   "first_seen": "2026-12-29",
+   "fp": "halltorpsvägen 14|4|10633"
   },
   "op:136": {
    "first_seen": "2026-12-20",
