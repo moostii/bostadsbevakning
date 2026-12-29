@@ -1,6 +1,6 @@
 {
  "failures": {
-  "orhus": 13
+  "orhus": 14
  },
  "initialized_sources": [
   "alvar",
@@ -68,6 +68,10 @@
   "alvar:lagenhet-1852-1": {
    "first_seen": "2026-12-20",
    "fp": "engelbrektsgatan 9|3|12528"
+  },
+  "alvar:lagenhet-1854-1": {
+   "first_seen": "2026-12-29",
+   "fp": "oskarsparken 9 / manillagatan 11|3|12696"
   },
   "alvar:lagenhet-1873-1": {
    "first_seen": "2026-12-20",
@@ -1369,6 +1373,10 @@
    "first_seen": "2026-12-29",
    "fp": "granrisvägen 29c|3|9866"
   },
+  "homeq:301902": {
+   "first_seen": "2026-12-29",
+   "fp": "granrisvägen 29a|1|4645"
+  },
   "husherren:1108-2": {
    "first_seen": "2026-12-20",
    "fp": "mejeritorget 12a|4|14748"
@@ -1460,6 +1468,10 @@
   "husherren:3005-1": {
    "first_seen": "2026-12-20",
    "fp": "sveaparken 16b|1|5219"
+  },
+  "husherren:3456-1": {
+   "first_seen": "2026-12-29",
+   "fp": "lillbackavägen 1a|1|5419"
   },
   "husherren:3503-1": {
    "first_seen": "2026-12-21",
@@ -1657,9 +1669,17 @@
    "first_seen": "2026-12-20",
    "fp": "gyrogatan 5|2|9859"
   },
+  "k2a:PJryMxHvk7bXDhHDybCGB6VX": {
+   "first_seen": "2026-12-29",
+   "fp": "karlsdalsallén 29|1.5|6415"
+  },
   "k2a:RTfjgbBjTxdhRvyq67xxdWXJ": {
    "first_seen": "2026-12-20",
    "fp": "karlsdalsallén 29|1|5389"
+  },
+  "k2a:pGffWvcwC8kqmgvCyfQRdfxh": {
+   "first_seen": "2026-12-29",
+   "fp": "termikgatan 33|2|12040"
   },
   "k2a:pqyXb8T6Wdg6VPjtwP4btXJb": {
    "first_seen": "2026-12-20",
@@ -1672,6 +1692,10 @@
   "k2a:whWqxdXGqJxDt7DVwHmcwFH6": {
    "first_seen": "2026-12-22",
    "fp": "karlsdalsallén 31|1.5|6417"
+  },
+  "karaffen:anggatan-30-1302": {
+   "first_seen": "2026-12-29",
+   "fp": "änggatan 30a|1.5|7977"
   },
   "karaffen:ekersgatan-21-1101": {
    "first_seen": "2026-12-23",
@@ -1700,6 +1724,10 @@
   "karaffen:jakobsgatan-17-21-21 1303": {
    "first_seen": "2026-12-23",
    "fp": "jakobsgatan 17 21|3|9080"
+  },
+  "karaffen:kungsgatan-49-51-51 1304": {
+   "first_seen": "2026-12-29",
+   "fp": "kungsgatan 49 51|1|6077"
   },
   "karaffen:malmgatan-8-1006": {
    "first_seen": "2026-12-23",
@@ -2840,6 +2868,10 @@
   "obo:AN-24888": {
    "first_seen": "2026-11-29",
    "fp": "poesigatan 4h|1|6165"
+  },
+  "obo:AN-24889": {
+   "first_seen": "2026-12-29",
+   "fp": "hjalmar bergmans väg 52|2|8582"
   },
   "obo:AN-24891": {
    "first_seen": "2026-12-09",
