@@ -1,6 +1,7 @@
 {
  "failures": {
-  "orhus": 17
+  "boio": 1,
+  "orhus": 18
  },
  "initialized_sources": [
   "alvar",
@@ -29,6 +30,10 @@
   "topflat"
  ],
  "seen": {
+  "alvar:lagenhet-1778-2": {
+   "first_seen": "2026-12-30",
+   "fp": "prinsgatan 15a b / ekersgatan 9|3|8286"
+  },
   "alvar:lagenhet-1800-3": {
    "first_seen": "2026-12-20",
    "fp": "trädgårdsgatan 20|1|7605"
@@ -52,6 +57,10 @@
   "alvar:lagenhet-1827-1": {
    "first_seen": "2026-12-20",
    "fp": "ringgatan 15|2|8418"
+  },
+  "alvar:lagenhet-1827-2": {
+   "first_seen": "2026-12-30",
+   "fp": "ringgatan 15|2|8434"
   },
   "alvar:lagenhet-1831-3": {
    "first_seen": "2026-12-20",
@@ -80,6 +89,10 @@
   "alvar:lagenhet-1877-1": {
    "first_seen": "2026-12-20",
    "fp": "storgatan 49a c|1|7901"
+  },
+  "alvar:lagenhet-1877-2": {
+   "first_seen": "2026-12-30",
+   "fp": "storgatan 49a c|3|11201"
   },
   "alvar:lagenhet-1877-3": {
    "first_seen": "2026-12-20",
@@ -149,6 +162,10 @@
    "first_seen": "2026-12-20",
    "fp": "mogatan 20|5|17162"
   },
+  "behrn:mogatan-22": {
+   "first_seen": "2026-12-30",
+   "fp": "mogatan 22|2|10517"
+  },
   "behrn:nabbtorgsgatan-20b-11": {
    "first_seen": "2026-12-20",
    "fp": "näbbtorgsgatan 20b|2|10193"
@@ -168,6 +185,10 @@
   "behrn:storgatan-55-3": {
    "first_seen": "2026-12-20",
    "fp": "storgatan 55|2|9508"
+  },
+  "behrn:vasatorget-6-3": {
+   "first_seen": "2026-12-30",
+   "fp": "vasatorget 6|3|11324"
   },
   "boio:asplunds-fastigheter-momentum:4tdMhGpRF4rTmPYbtvprMPJ6": {
    "first_seen": "2026-12-01",
@@ -1445,6 +1466,10 @@
    "first_seen": "2026-12-20",
    "fp": "trädgårdsgatan 3a|2|10362"
   },
+  "husherren:2039-1": {
+   "first_seen": "2026-12-30",
+   "fp": "klostergatan 5b|3|11787"
+  },
   "husherren:2282-2": {
    "first_seen": "2026-12-28",
    "fp": "storbackavägen 9|2|8970"
@@ -1456,6 +1481,18 @@
   "husherren:2383-2": {
    "first_seen": "2026-12-20",
    "fp": "storbackavägen 21|2|7804"
+  },
+  "husherren:2595-2": {
+   "first_seen": "2026-12-30",
+   "fp": "rudbecksgatan 123|3|13080"
+  },
+  "husherren:261-1": {
+   "first_seen": "2026-12-30",
+   "fp": "s a strandgatan 3a|2|8763"
+  },
+  "husherren:2695-2": {
+   "first_seen": "2026-12-30",
+   "fp": "rudbecksgatan 143|2|9569"
   },
   "husherren:2931-3": {
    "first_seen": "2026-12-20",
@@ -1528,6 +1565,10 @@
   "husherren:633-1": {
    "first_seen": "2026-12-20",
    "fp": "manillagatan 21b|1|4625"
+  },
+  "husherren:638-1": {
+   "first_seen": "2026-12-30",
+   "fp": "manillagatan 21b|1|7431"
   },
   "husherren:745-2": {
    "first_seen": "2026-12-20",
@@ -1668,6 +1709,14 @@
   "jebygg:5702": {
    "first_seen": "2026-12-23",
    "fp": "skolgatan 16b|3|?"
+  },
+  "jebygg:5724": {
+   "first_seen": "2026-12-30",
+   "fp": "rynningegatan 29|3|?"
+  },
+  "jebygg:5725": {
+   "first_seen": "2026-12-30",
+   "fp": "engelbrektsgatan 33b|1|?"
   },
   "k2a:7FVJ4Tc4gwGQ4RGxbjjYGcv8": {
    "first_seen": "2026-12-20",
@@ -3433,6 +3482,10 @@
    "first_seen": "2026-12-28",
    "fp": "varbergagatan 94|2|9273"
   },
+  "obo:AN-25259": {
+   "first_seen": "2026-12-30",
+   "fp": "varbergagatan 38|3|11074"
+  },
   "obo:AN-25264": {
    "first_seen": "2026-12-04",
    "fp": "varbergagatan 131|3|9565"
@@ -3600,6 +3653,10 @@
   "obo:AN-25353": {
    "first_seen": "2026-12-23",
    "fp": "hjalmar bergmans väg 52|2|8546"
+  },
+  "obo:AN-25354": {
+   "first_seen": "2026-12-30",
+   "fp": "versgatan 4b|2|7554"
   },
   "obo:AN-25355": {
    "first_seen": "2026-12-08",
@@ -4593,6 +4650,14 @@
    "first_seen": "2026-12-30",
    "fp": "höglundagatan 50|3|11079"
   },
+  "obo:AN-26250": {
+   "first_seen": "2026-12-30",
+   "fp": "örnsköldsgatan 127|2|6391"
+  },
+  "obo:AN-26255": {
+   "first_seen": "2026-12-30",
+   "fp": "lertagsgatan 58|3|12171"
+  },
   "op:136": {
    "first_seen": "2026-12-20",
    "fp": "längbrogatan 1a|2|8652"
@@ -4624,6 +4689,10 @@
   "op:146": {
    "first_seen": "2026-12-20",
    "fp": "bromsgatan 4|1|4311"
+  },
+  "pgj:04-01-033": {
+   "first_seen": "2026-12-30",
+   "fp": "gamlagatan 12a|2|7777"
   },
   "pgj:04-01-129": {
    "first_seen": "2026-12-20",
@@ -4657,6 +4726,10 @@
    "first_seen": "2026-12-20",
    "fp": "svartå bangatan 6|2|10501"
   },
+  "pgj:04-17-015": {
+   "first_seen": "2026-12-30",
+   "fp": "svartå bangatan 6|2|10706"
+  },
   "pgj:04-21-001": {
    "first_seen": "2026-12-20",
    "fp": "mäster larsgatan 4a|1|6008"
@@ -4688,6 +4761,10 @@
   "pgj:04-27-005": {
    "first_seen": "2026-12-20",
    "fp": "norrgatan 45|1|6986"
+  },
+  "pgj:04-28-011": {
+   "first_seen": "2026-12-30",
+   "fp": "norrgatan 43|2|8914"
   },
   "pgj:04-33-004": {
    "first_seen": "2026-12-20",
