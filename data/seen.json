@@ -1,11 +1,6 @@
 {
  "failures": {
-  "alvar": 1,
-  "gortz": 1,
-  "hermansson": 1,
-  "infrigore": 1,
-  "karaffen": 1,
-  "orhus": 16
+  "orhus": 17
  },
  "initialized_sources": [
   "alvar",
@@ -185,6 +180,10 @@
   "boio:asplunds-fastigheter-momentum:7jcRdqKkQhXXr4k7PjkbbTFf": {
    "first_seen": "2026-11-13",
    "fp": "universitetsgatan 11b|4|14751"
+  },
+  "boio:asplunds-fastigheter-momentum:8hJfDT9bfHwcVrRD8w6yT47m": {
+   "first_seen": "2026-12-30",
+   "fp": "björkbacken 6|2|10159"
   },
   "boio:asplunds-fastigheter-momentum:8jj8hCQCJDRfH8bcrW77FJxJ": {
    "first_seen": "2026-12-08",
@@ -566,6 +565,10 @@
    "first_seen": "2026-12-22",
    "fp": "wadköpingsvägen 23|1|4722"
   },
+  "boio:lansgarden-vitec:1003-0237": {
+   "first_seen": "2026-12-30",
+   "fp": "wadköpingsvägen 29|1|6168"
+  },
   "boio:lansgarden-vitec:1003-0320": {
    "first_seen": "2026-12-11",
    "fp": "wadköpingsvägen 33|1|4034"
@@ -577,6 +580,10 @@
   "boio:lundbergs-orebro:6b790a76-efe3-f111-84e8-70a8a57aa9e2": {
    "first_seen": "2026-11-20",
    "fp": "peppargatan 11|2|9417"
+  },
+  "boio:lundbergs-orebro:a4501728-c502-f211-b015-7c1e52361d93": {
+   "first_seen": "2026-12-30",
+   "fp": "termikgatan 57b|2|9915"
   },
   "boio:lundbergs-orebro:d36028ef-82f8-f111-a2d0-70a8a57dca2a": {
    "first_seen": "2026-12-16",
@@ -685,6 +692,10 @@
   "boio:soderberg-fastigheter-momentum:GhDHcr9PqWR6ygqGhHWWjV8r": {
    "first_seen": "2026-12-12",
    "fp": "tornfalkgatan 115|2|6822"
+  },
+  "boio:soderberg-fastigheter-momentum:HwHwPTT9FHMWPgtWVgxjbMyX": {
+   "first_seen": "2026-12-30",
+   "fp": "värngatan 12|2|11193"
   },
   "boio:soderberg-fastigheter-momentum:MbdGBMWFMbKKRYgx4h7JPPwY": {
    "first_seen": "2026-11-12",
@@ -885,6 +896,10 @@
   "hermansson:008-028": {
    "first_seen": "2026-12-23",
    "fp": "längbrotorg 9|1.5|9301"
+  },
+  "hermansson:009-004": {
+   "first_seen": "2026-12-30",
+   "fp": "kasten ottergatan 6|1|5279"
   },
   "homeq:213432": {
    "first_seen": "2026-12-20",
@@ -4334,6 +4349,10 @@
    "first_seen": "2026-12-15",
    "fp": "varbergagatan 132|2|7602"
   },
+  "obo:AN-25711": {
+   "first_seen": "2026-12-30",
+   "fp": "lyrikgatan 15b|4|11074"
+  },
   "obo:AN-25714": {
    "first_seen": "2026-12-16",
    "fp": "örnsköldsgatan 149|3|14609"
@@ -4553,6 +4572,26 @@
   "obo:AN-26200": {
    "first_seen": "2026-12-29",
    "fp": "halltorpsvägen 14|4|10633"
+  },
+  "obo:AN-26201": {
+   "first_seen": "2026-12-30",
+   "fp": "örnsköldsgatan 147|3|13016"
+  },
+  "obo:AN-26219": {
+   "first_seen": "2026-12-30",
+   "fp": "tallrisvägen 22p|2|6912"
+  },
+  "obo:AN-26222": {
+   "first_seen": "2026-12-30",
+   "fp": "granrisvägen 34f|2|6687"
+  },
+  "obo:AN-26223": {
+   "first_seen": "2026-12-30",
+   "fp": "höglundagatan 54|3|10787"
+  },
+  "obo:AN-26224": {
+   "first_seen": "2026-12-30",
+   "fp": "höglundagatan 50|3|11079"
   },
   "op:136": {
    "first_seen": "2026-12-20",
