@@ -1,6 +1,11 @@
 {
  "failures": {
-  "orhus": 15
+  "alvar": 1,
+  "gortz": 1,
+  "hermansson": 1,
+  "infrigore": 1,
+  "karaffen": 1,
+  "orhus": 16
  },
  "initialized_sources": [
   "alvar",
@@ -3045,6 +3050,10 @@
    "first_seen": "2026-12-28",
    "fp": "lyrikgatan 10b|2|9269"
   },
+  "obo:AN-24961": {
+   "first_seen": "2026-12-30",
+   "fp": "lyrikgatan 13b|2|8886"
+  },
   "obo:AN-24964": {
    "first_seen": "2026-11-29",
    "fp": "lyrikgatan 5c|4|10829"
@@ -4333,6 +4342,10 @@
    "first_seen": "2026-12-16",
    "fp": "örnsköldsgatan 151|3|12676"
   },
+  "obo:AN-25718": {
+   "first_seen": "2026-12-30",
+   "fp": "balladgatan 3c|3|7602"
+  },
   "obo:AN-25728": {
    "first_seen": "2026-12-16",
    "fp": "västra vintergatan 148|2|7668"
@@ -4481,6 +4494,10 @@
    "first_seen": "2026-12-21",
    "fp": "drottninggatan 54|2|7448"
   },
+  "obo:AN-25990": {
+   "first_seen": "2026-12-30",
+   "fp": "varbergagatan 106|3|9600"
+  },
   "obo:AN-26010": {
    "first_seen": "2026-12-29",
    "fp": "östra vintergatan 88|2|8179"
@@ -4520,6 +4537,10 @@
   "obo:AN-26110": {
    "first_seen": "2026-12-22",
    "fp": "tybblegatan 20|3|8062"
+  },
+  "obo:AN-26116": {
+   "first_seen": "2026-12-30",
+   "fp": "stånggatan 6c|3|11116"
   },
   "obo:AN-26127": {
    "first_seen": "2026-12-28",
