@@ -1,11 +1,11 @@
 {
  "failures": {
-  "alvar": 1,
-  "gortz": 1,
-  "hermansson": 1,
-  "infrigore": 1,
-  "karaffen": 1,
-  "orhus": 19
+  "alvar": 2,
+  "boio": 1,
+  "gortz": 2,
+  "infrigore": 2,
+  "karaffen": 2,
+  "orhus": 20
  },
  "initialized_sources": [
   "alvar",
@@ -2950,6 +2950,10 @@
    "first_seen": "2026-12-29",
    "fp": "hjalmar bergmans väg 52|2|8582"
   },
+  "obo:AN-24890": {
+   "first_seen": "2026-12-31",
+   "fp": "hjalmar bergmans väg 52|2|8327"
+  },
   "obo:AN-24891": {
    "first_seen": "2026-12-09",
    "fp": "versgatan 12c|2|7340"
@@ -4106,6 +4110,10 @@
    "first_seen": "2026-12-09",
    "fp": "krönikegatan 7c|2|8928"
   },
+  "obo:AN-25552": {
+   "first_seen": "2026-12-31",
+   "fp": "balladgatan 19a|2|6249"
+  },
   "obo:AN-25553": {
    "first_seen": "2026-12-09",
    "fp": "lertagsgatan 53|2|8803"
@@ -4590,6 +4598,10 @@
    "first_seen": "2026-12-28",
    "fp": "västra vintergatan 210|2|7553"
   },
+  "obo:AN-26042": {
+   "first_seen": "2026-12-31",
+   "fp": "granrisvägen 5k|2|7028"
+  },
   "obo:AN-26065": {
    "first_seen": "2026-12-22",
    "fp": "versgatan 22a|2|7375"
@@ -4925,13 +4937,13 @@
  },
  "version": 1,
  "warnings": {
-  "alvar": "2026-12-26T07:51:18+00:00",
+  "alvar": "2026-12-31T03:37:25+00:00",
   "boio": "2026-11-18T11:29:08+00:00",
-  "gortz": "2026-12-26T07:51:18+00:00",
+  "gortz": "2026-12-31T03:37:25+00:00",
   "hermansson": "2026-12-26T07:51:18+00:00",
-  "infrigore": "2026-12-26T07:51:18+00:00",
+  "infrigore": "2026-12-31T03:37:25+00:00",
   "jebygg": "2026-12-24T16:48:03+00:00",
-  "karaffen": "2026-12-26T07:51:18+00:00",
+  "karaffen": "2026-12-31T03:37:25+00:00",
   "orhus": "2026-12-30T22:56:18+00:00"
  }
 }
