@@ -1,11 +1,6 @@
 {
  "failures": {
-  "alvar": 2,
-  "boio": 1,
-  "gortz": 2,
-  "infrigore": 2,
-  "karaffen": 2,
-  "orhus": 20
+  "boio": 2
  },
  "initialized_sources": [
   "alvar",
@@ -3130,6 +3125,10 @@
    "first_seen": "2026-12-30",
    "fp": "lyrikgatan 13b|2|8886"
   },
+  "obo:AN-24962": {
+   "first_seen": "2026-12-31",
+   "fp": "lyrikgatan 5c|2|8900"
+  },
   "obo:AN-24964": {
    "first_seen": "2026-11-29",
    "fp": "lyrikgatan 5c|4|10829"
@@ -4938,7 +4937,7 @@
  "version": 1,
  "warnings": {
   "alvar": "2026-12-31T03:37:25+00:00",
-  "boio": "2026-11-18T11:29:08+00:00",
+  "boio": "2026-12-31T11:32:40+00:00",
   "gortz": "2026-12-31T03:37:25+00:00",
   "hermansson": "2026-12-26T07:51:18+00:00",
   "infrigore": "2026-12-31T03:37:25+00:00",
