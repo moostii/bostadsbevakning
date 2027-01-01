@@ -1,6 +1,6 @@
 {
  "failures": {
-  "boio": 5
+  "boio": 6
  },
  "initialized_sources": [
   "alvar",
@@ -4553,6 +4553,10 @@
    "first_seen": "2026-12-26",
    "fp": "tunnlandsgatan 18d|3|11563"
   },
+  "obo:AN-25879": {
+   "first_seen": "2027-01-01",
+   "fp": "visgatan 18c|3|10325"
+  },
   "obo:AN-25880": {
    "first_seen": "2026-12-18",
    "fp": "åbylundsgatan 2f|3|9737"
@@ -4953,7 +4957,7 @@
  "version": 1,
  "warnings": {
   "alvar": "2026-12-31T03:37:25+00:00",
-  "boio": "2026-12-31T11:32:40+00:00",
+  "boio": "2027-01-01T15:54:04+00:00",
   "gortz": "2026-12-31T03:37:25+00:00",
   "hermansson": "2026-12-26T07:51:18+00:00",
   "infrigore": "2026-12-31T03:37:25+00:00",
