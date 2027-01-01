@@ -1,7 +1,6 @@
 {
  "failures": {
-  "boio": 3,
-  "op": 1
+  "boio": 4
  },
  "initialized_sources": [
   "alvar",
@@ -3494,6 +3493,10 @@
    "first_seen": "2026-12-28",
    "fp": "varbergagatan 94|2|9273"
   },
+  "obo:AN-25257": {
+   "first_seen": "2027-01-01",
+   "fp": "varbergagatan 129|2|9425"
+  },
   "obo:AN-25259": {
    "first_seen": "2026-12-30",
    "fp": "varbergagatan 38|3|11074"
@@ -4589,6 +4592,10 @@
   "obo:AN-25988": {
    "first_seen": "2026-12-21",
    "fp": "drottninggatan 54|2|7448"
+  },
+  "obo:AN-25989": {
+   "first_seen": "2027-01-01",
+   "fp": "lyrikgatan 5c|4|11062"
   },
   "obo:AN-25990": {
    "first_seen": "2026-12-30",
