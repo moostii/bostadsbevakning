@@ -1,6 +1,6 @@
 {
  "failures": {
-  "boio": 7
+  "boio": 8
  },
  "initialized_sources": [
   "alvar",
@@ -3129,6 +3129,10 @@
    "first_seen": "2026-12-31",
    "fp": "lyrikgatan 5c|2|8900"
   },
+  "obo:AN-24963": {
+   "first_seen": "2027-01-02",
+   "fp": "lyrikgatan 5a|2|8946"
+  },
   "obo:AN-24964": {
    "first_seen": "2026-11-29",
    "fp": "lyrikgatan 5c|4|10829"
@@ -3680,6 +3684,10 @@
   "obo:AN-25355": {
    "first_seen": "2026-12-08",
    "fp": "poesigatan 2j|2|8503"
+  },
+  "obo:AN-25356": {
+   "first_seen": "2027-01-02",
+   "fp": "versgatan 10b|2|7606"
   },
   "obo:AN-25357": {
    "first_seen": "2026-12-03",
